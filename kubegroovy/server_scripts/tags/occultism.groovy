@@ -52,4 +52,9 @@ $ServerEvents.tags("item", (allthemods) -> {
 
 $ServerEvents.tags("entity_type", (allthemods) -> {
   allthemods.add("kubegroovy:entity_blacklist", "@occultism")
+  allthemods.add("occultism:deny_list_fracture_soul", [
+      "iceandfire:fire_dragon",
+      "iceandfire:ice_dragon",
+      "iceandfire:lightning_dragon",
+  ])
 })
