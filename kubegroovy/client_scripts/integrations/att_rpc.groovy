@@ -10,7 +10,6 @@ import dev.ftb.mods.ftbquests.client.ClientQuestFile
 import dev.wuffs.bcc.BetterCompatibilityChecker
 import net.allthemods.allthetweaks.api.ATTRpc
 import net.minecraft.client.resources.language.I18n
-import net.minecraft.util.Util
 import net.minecraft.world.level.Level
 
 def ARR_TAG = 'arr'
@@ -25,18 +24,9 @@ def sinceRecount = 0
 def recountQueued = false
 def hadLevel = false
 
-//static String dimensionName(Level level) {
-//	def id = level.dimension
-//	def key = Util.makeDescriptionId("dimension", id)
-//	if (I18n.exists(key)) return I18n.get(key)
-//
-//	def path = id.path
-//	return $StringUtils.snakeCaseToTitleCase(path)
-//}
-
 def dimensionName = { Level level ->
   def id = level.dimension
-  def key = Util.makeDescriptionId("dimension", id)
+  def key = id == null ? 'dimension.unregistered_sadface' : 'dimension.' + id.namespace + '.' + id.path.replace('/', '.')
   if (I18n.exists(key)) return I18n.get(key)
 
   def path = id.path

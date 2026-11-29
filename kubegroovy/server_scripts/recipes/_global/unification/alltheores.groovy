@@ -151,7 +151,8 @@ $ServerEvents.recipes((allthemods) -> {
       element.each { changed |= outputs(it) }
     } else if (element.isJsonObject()) {
       element.keySet().toList().each { String name ->
-        def value = element.get(name)
+		if (name == "neoforge:conditions") return
+		def value = element.get(name)
         if (value.isJsonPrimitive()) {
           def text = value.asString
           if (name in ["id", "result", "icon", "item"] && toTarget.containsKey(text)) {
