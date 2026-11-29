@@ -7,6 +7,8 @@
 package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
-  allthemods.shaped("8x moderndynamics:item_pipe", ["i", "g", "i"], [i: "minecraft:iron_ingot", g: "minecraft:glass"]).id("moderndynamics:item_pipe")
-  allthemods.shaped("8x moderndynamics:fluid_pipe", ["i", "g", "i"], [i: "minecraft:copper_ingot", g: "minecraft:glass"]).id("moderndynamics:fluid_pipe")
+  allthemods.shaped("8x moderndynamics:item_pipe", ["i", "g", "i"], [i: "minecraft:iron_ingot",
+      g: "minecraft:glass"]).id("moderndynamics:item_pipe")
+  allthemods.shaped("8x moderndynamics:fluid_pipe", ["i", "g", "i"], [i: "minecraft:copper_ingot",
+      g: "minecraft:glass"]).id("moderndynamics:fluid_pipe")
 })

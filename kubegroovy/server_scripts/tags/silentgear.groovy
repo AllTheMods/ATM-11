@@ -7,6 +7,6 @@
 package server_scripts.tags
 
 $ServerEvents.tags("item", (allthemods) -> {
-  allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_crimson_iron')
-  allthemods.add('c:storage_blocks', '#c:storage_blocks/raw_azure_silver')
+  allthemods.add("c:storage_blocks", "#c:storage_blocks/raw_crimson_iron")
+  allthemods.add("c:storage_blocks", "#c:storage_blocks/raw_azure_silver")
 })

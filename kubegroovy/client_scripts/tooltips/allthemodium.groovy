@@ -10,20 +10,20 @@ $ItemEvents.modifyTooltips((allthemods) -> {
   // AllTheModium
 
   allthemods.add(
-      ["allthemodium:allthemodium_ore", "allthemodium:deepslate_allthemodium_ore"],
-      [
-          $Text.of("§7Needs at least Netherite to be mined"),
-          $Text.of("§6Found in the Deep Dark Biome and will always spawn air exposed"),
-          $Text.of("§6Also found in the Deep Slate Layer of Mining Dimension")
-      ]
+    ["allthemodium:allthemodium_ore", "allthemodium:deepslate_allthemodium_ore"],
+    [
+      $Text.of("§7Needs at least Netherite to be mined"),
+      $Text.of("§6Found in the Deep Dark Biome and will always spawn air exposed"),
+      $Text.of("§6Also found in the Deep Slate Layer of Mining Dimension")
+    ]
   )
   allthemods.add(
-      ["allthemodium:vibranium_ore", "allthemodium:other_vibranium_ore"],
-      [
-          $Text.of("§7Needs at least AllTheModium to be mined"),
-          $Text.of("§bFound in any Nether biome"),
-          $Text.of("§bAlso found in The Other")
-      ]
+    ["allthemodium:vibranium_ore", "allthemodium:other_vibranium_ore"],
+    [
+      $Text.of("§7Needs at least AllTheModium to be mined"),
+      $Text.of("§bFound in any Nether biome"),
+      $Text.of("§bAlso found in The Other")
+    ]
   )
   allthemods.add("allthemodium:unobtainium_ore", [
       $Text.of("§7Needs at least Vibranium to be mined"),

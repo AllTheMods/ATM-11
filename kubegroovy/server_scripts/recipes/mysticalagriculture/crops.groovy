@@ -12,7 +12,7 @@ $ServerEvents.recipes((allthemods) -> {
   def JsonExport = [enabled: [], disabled: []]
   def CropRegistryInstance = CropRegistry.getInstance()
   def CropList = CropRegistryInstance.getCrops()
-  for (def Crop : CropList) {
+  for (def Crop: CropList) {
     def CropName = Crop.getName()
     if (Crop.isEnabled()) {
       JsonExport.enabled.push(CropName)
@@ -27,28 +27,28 @@ $ServerEvents.recipes((allthemods) -> {
     JsonExport.enabled.forEach((cropName) -> {
       def Crop = CropRegistryInstance.getCropByName(cropName)
       allthemods
-          .custom([
-              type   : "immersiveengineering:cloche",
-              results: [
-                  [
-                      basePredicate: [
-                          item: Crop.getEssenceItem().getId()
-                      ],
-                      count        : 2
-                  ]
+      .custom([
+          type: "immersiveengineering:cloche",
+          results: [
+            [
+              basePredicate: [
+                item: Crop.getEssenceItem().getId()
               ],
-              input  : $Ingredient.of(Crop.getSeedsItem()).toJson(),
-              soil   : $Ingredient.of(
-                  Crop.getCruxBlock() ?:
-                      "#kubegroovy:farmland/${Crop.getTier().getFarmlandBlock().getIdLocation().getPath().replace("_farmland", "")}"
-              ).toJson(),
-              time   : 250 + 750 * Crop.getTier().getValue(),
-              render : [
-                  type : "immersiveengineering:crop",
-                  block: Crop.getCropBlock().idLocation.toString()
-              ]
-          ])
-          .id("allthemods:immersiveengineering/cloche/mysticalagriculture/${cropName}")
+              count: 2
+            ]
+          ],
+          input: $Ingredient.of(Crop.getSeedsItem()).toJson(),
+          soil: $Ingredient.of(
+            Crop.getCruxBlock() ?:
+            "#kubegroovy:farmland/${Crop.getTier().getFarmlandBlock().getIdLocation().getPath().replace("_farmland", "")}"
+          ).toJson(),
+          time: 250 + 750 * Crop.getTier().getValue(),
+          render: [
+            type: "immersiveengineering:crop",
+            block: Crop.getCropBlock().idLocation.toString()
+          ]
+      ])
+      .id("allthemods:immersiveengineering/cloche/mysticalagriculture/${cropName}")
     })
   }
 })

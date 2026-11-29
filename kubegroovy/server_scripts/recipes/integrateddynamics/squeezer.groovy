@@ -16,9 +16,11 @@ $ServerEvents.recipes((allthemods) -> {
     input = input as Ingredient
     output = output as ItemStackTemplate
     if (output.count() > 1) {
-      mechSqueezer(input, 40, [[item: output]]).id("integrateddynamics:kgy/mechanical_squeezer/${output.item().value().id.replace(':','_')}")
+      mechSqueezer(input, 40,
+        [[item: output]]).id("integrateddynamics:kgy/mechanical_squeezer/${output.item().value().id.replace(':','_')}")
     } else {
-      mechSqueezer(input, 40, [[item: output.withCount(3)],[item: output, chance: 0.5],[item: output, chance: 0.5]]).id("integrateddynamics:kgy/mechanical_squeezer/${output.item().value().id.replace(':','_')}")
+      mechSqueezer(input, 40, [[item: output.withCount(3)],[item: output, chance: 0.5],[item: output,
+            chance: 0.5]]).id("integrateddynamics:kgy/mechanical_squeezer/${output.item().value().id.replace(':','_')}")
     }
   }
 
@@ -51,9 +53,12 @@ $ServerEvents.recipes((allthemods) -> {
   // squeezer('#c:ores/uraninite', 'powah:uraninite_raw');
 
   if ($Platform.isLoaded("powah")) {
-    squeezer("#c:ores/uraninite_poor", "2x powah:uraninite_raw").id("integrateddynamics:kgy/mechanical_squeezer/powah_uraninite_raw_from_poor")
-    squeezer("#c:ores/uraninite_regular", "4x powah:uraninite_raw").id("integrateddynamics:kgy/mechanical_squeezer/powah_uraninite_raw_from_regular")
-    squeezer("#c:ores/uraninite_dense", "6x powah:uraninite_raw").id("integrateddynamics:kgy/mechanical_squeezer/powah_uraninite_raw_from_dense")
+    squeezer("#c:ores/uraninite_poor",
+      "2x powah:uraninite_raw").id("integrateddynamics:kgy/mechanical_squeezer/powah_uraninite_raw_from_poor")
+    squeezer("#c:ores/uraninite_regular",
+      "4x powah:uraninite_raw").id("integrateddynamics:kgy/mechanical_squeezer/powah_uraninite_raw_from_regular")
+    squeezer("#c:ores/uraninite_dense",
+      "6x powah:uraninite_raw").id("integrateddynamics:kgy/mechanical_squeezer/powah_uraninite_raw_from_dense")
   }
 
   allthemods.remove([output: "minecraft:lapis_lazuli", type: "integrateddynamics:mechanical_squeezer"])

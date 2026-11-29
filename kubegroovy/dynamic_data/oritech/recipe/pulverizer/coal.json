@@ -1,8 +1,6 @@
 {
   "type": "oritech:pulverizer",
-  "itemInputs": [
-    "minecraft:coal"
-  ],
+  "itemInputs": ["minecraft:coal"],
   "itemResults": [
     {
       "id": "oritech:coal_dust"

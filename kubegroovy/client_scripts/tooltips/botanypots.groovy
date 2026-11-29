@@ -9,28 +9,28 @@ package client_scripts.tooltips
 $ItemEvents.modifyTooltips((allthemods) -> {
   // Botany Pot Sculk
   allthemods.add(
-      [
-          "minecraft:sculk",
-          "minecraft:sculk_sensor",
-          "minecraft:sculk_catalyst",
-          "minecraft:sculk_vein",
-          "minecraft:sculk_shrieker"
-      ],
-      [$Text.of("§9In a Botany Pot: Requires a hoe enchanted with Silk Touch to be harvested")]
+    [
+      "minecraft:sculk",
+      "minecraft:sculk_sensor",
+      "minecraft:sculk_catalyst",
+      "minecraft:sculk_vein",
+      "minecraft:sculk_shrieker"
+    ],
+    [$Text.of("§9In a Botany Pot: Requires a hoe enchanted with Silk Touch to be harvested")]
   )
   if ($Platform.isLoaded("deeperdarker")) {
     allthemods.add(
-        [
-            "deeperdarker:gloomy_sculk",
-            "deeperdarker:gloomy_grass",
-            "deeperdarker:glowing_flowers",
-            "deeperdarker:sculk_vines",
-            "deeperdarker:glowing_roots",
-            "deeperdarker:bloom_berries",
-            "deeperdarker:glowing_grass",
-            "deeperdarker:sculk_tendrils"
-        ],
-        [$Text.of("§9In a Botany Pot: Requires a hoe enchanted with Silk Touch to be harvested")]
+      [
+        "deeperdarker:gloomy_sculk",
+        "deeperdarker:gloomy_grass",
+        "deeperdarker:glowing_flowers",
+        "deeperdarker:sculk_vines",
+        "deeperdarker:glowing_roots",
+        "deeperdarker:bloom_berries",
+        "deeperdarker:glowing_grass",
+        "deeperdarker:sculk_tendrils"
+      ],
+      [$Text.of("§9In a Botany Pot: Requires a hoe enchanted with Silk Touch to be harvested")]
     )
   }
 })

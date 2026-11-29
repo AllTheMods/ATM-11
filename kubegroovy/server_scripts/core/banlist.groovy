@@ -12,7 +12,6 @@ package server_scripts.core
 // instance/kubejs/server_scripts/Tweaks/remove_recipes_from_banlist.js
 // instance/kubejs/server_scripts/banlist_script.js
 
-
 import groovy.transform.Field
 import net.minecraft.core.BlockPos
 import net.minecraft.world.level.Level
@@ -31,13 +30,13 @@ static List<String> bannedBlockEntities
 
 def addSignToPos = { Level level, BlockPos pos ->
   def beRL = level.getBlock(pos).entityId
-  level.getBlock(pos).set($Block.getBlock("minecraft:oak_sign"), [:], 18)
+  level.getBlock(pos).set($Block.getBlock("minecraft:oak_sign"), [: ], 18)
   def oakSignBlockEntity = level.getBlockEntity(pos)
   def namespace = "'${$ID.namespace(beRL)}:'"
   def path = $ID.path(beRL)
   def nbt = [
-      is_waxed  : 1,
-      front_text: [has_glowing_text: 1, color: "black", messages: [namespace, path, '"is banned on this"', "server"]]
+    is_waxed: 1,
+    front_text: [has_glowing_text: 1, color: "black", messages: [namespace, path, "\"is banned on this\"", "server"]]
   ]
   oakSignBlockEntity.loadWithComponents($NBT.toValueInput(nbt))
 }
@@ -69,23 +68,23 @@ def removeBlockEntities = { Load event ->
 def sendMessageAndCancel = { event, type ->
   switch (type) {
     case "item":
-      event.player.setStatusMessage($Text.red("This server does not allow you to use this item!"))
-      event.cancel()
-      break
+    event.player.setStatusMessage($Text.red("This server does not allow you to use this item!"))
+    event.cancel()
+    break
     default:
-      break
+    break
   }
 }
 
 if (!$Platform.isClientEnvironment()) {
   def configPath = "server_banlist_config.json"
   def defaultConfig = [
-      server: [
-          banned_block_entities: (List<String>) $Utils.newList(),
-          banned_items         : (List<String>) $Utils.newList(),
-          banned_entities      : (List<String>) $Utils.newList(),
-          remove_recipes_by    : (List<String>) $Utils.newList()
-      ]
+    server: [
+      banned_block_entities: (List<String>) $Utils.newList(),
+      banned_items: (List<String>) $Utils.newList(),
+      banned_entities: (List<String>) $Utils.newList(),
+      remove_recipes_by: (List<String>) $Utils.newList()
+    ]
   ]
 
   config = (Map<String, Map<String, List<String>>>) $JsonIO.read(configPath)
@@ -102,9 +101,9 @@ if (!$Platform.isClientEnvironment()) {
     $NativeEvents.onEvent(EntityJoinLevelEvent, (event) -> {
       if (bannedEntities.contains(event.entity.type)) {
         event.level.server.tell(
-            $Text.red(
-                "Removed banned entity: " + event.entity.type + " at " + event.entity.blockPosition().toShortString()
-            )
+          $Text.red(
+            "Removed banned entity: " + event.entity.type + " at " + event.entity.blockPosition().toShortString()
+          )
         )
         event.setCanceled(true)
       }
@@ -129,7 +128,7 @@ if (!$Platform.isClientEnvironment()) {
       console.log("Banned items: " + data)
       console.log("Sending banned items to " + event.player.username)
       event.player.sendData("banned_items", [ banned_items:
-      data ])
+          data ])
     })
   }
   if (!bannedBlockEntities.isEmpty()) {

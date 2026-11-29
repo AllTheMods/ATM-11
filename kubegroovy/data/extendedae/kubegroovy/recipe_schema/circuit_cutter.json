@@ -15,7 +15,5 @@
       "type": "long"
     }
   ],
-  "unique": [
-    "output"
-  ]
+  "unique": ["output"]
 }

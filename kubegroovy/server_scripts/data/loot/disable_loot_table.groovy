@@ -10,12 +10,12 @@ import com.google.gson.JsonArray
 $ServerEvents.generateData("after_mods", (allthemods) -> {
   def ids = (JsonArray) $JsonIO.read("kubegroovy/server_scripts/data/loot/disable_loot_table_ids.json").ids
 
-  for (def id : ids) {
+  for (def id: ids) {
     allthemods.json(id.asString + ".json", [
         "neoforge:conditions": [
-            [
-                type: "neoforge:never"
-            ]
+          [
+            type: "neoforge:never"
+          ]
         ]
     ])
   }

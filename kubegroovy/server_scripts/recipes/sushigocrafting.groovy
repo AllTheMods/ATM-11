@@ -9,17 +9,17 @@ package server_scripts.recipes
 $ServerEvents.recipes((allthemods) -> {
   // soy sauce from unified tag
   allthemods.custom([
-      type  : "sushigocrafting:fermenting_barrel",
-      fluid : [
-          amount: 250,
-          id    : "minecraft:water"
+      type: "sushigocrafting:fermenting_barrel",
+      fluid: [
+        amount: 250,
+        id: "minecraft:water"
       ],
-      input : [
-          tag: "c:crops/soybean"
+      input: [
+        tag: "c:crops/soybean"
       ],
       output: [
-          count: 1,
-          id   : "sushigocrafting:soy_sauce"
+        count: 1,
+        id: "sushigocrafting:soy_sauce"
       ]
   ])
 })

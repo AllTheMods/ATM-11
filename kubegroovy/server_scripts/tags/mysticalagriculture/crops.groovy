@@ -18,7 +18,7 @@ $ServerEvents.tags("item", (allthemods) -> {
   def CropRegistryInstance = CropRegistry.getInstance()
   def cropTiers = CropRegistryInstance.getTiers()
   def tiers = new Block[cropTiers.size()]
-  for (def CropTier : cropTiers) {
+  for (def CropTier: cropTiers) {
     tiers[CropTier.getValue() - 1] = CropTier.getFarmlandBlock()
     if (CropTier.getValue() >= TierSecondaryCutoff) {
       CropTier.setSecondarySeedDrop(false)

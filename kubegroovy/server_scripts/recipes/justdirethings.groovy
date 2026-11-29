@@ -9,8 +9,8 @@ package server_scripts.recipes
 $ServerEvents.recipes((allthemods) -> {
   // This is the same recipe as the one on dire's github. It currently just overrides the old one to make EMI recognize it
   allthemods
-      .smithing("justdirethings:celestigem_paxel", "justdirethings:celestigem_axe", "justdirethings:celestigem_shovel")
-      .template("justdirethings:celestigem_pickaxe")
+  .smithing("justdirethings:celestigem_paxel", "justdirethings:celestigem_axe", "justdirethings:celestigem_shovel")
+  .template("justdirethings:celestigem_pickaxe")
 
   allthemods.remove([id: "justdirethings:upgrade_orexray"])
   allthemods.shaped("justdirethings:upgrade_orexray", ["ABA", "CDC", "ABA"], [

@@ -71,68 +71,67 @@ abstract class AlchemicalDerivativeItemType extends ItemBuilder {
     if (this.sourceItem != null) {
       var item = (Holder<Item>) BuiltInRegistries.ITEM.wrapAsHolder($Item.getItem(this.sourceItem))
       properties.component(
-          DataComponentRegistry.SOURCE_ITEM,
-          item
+        DataComponentRegistry.SOURCE_ITEM,
+        item
       )
     } else if (this.sourceTag != null) {
       properties.component(
-          DataComponentRegistry.SOURCE_TAG,
-          ItemTags.create(this.sourceTag)
+        DataComponentRegistry.SOURCE_TAG,
+        ItemTags.create(this.sourceTag)
       )
     }
-    return properties;
+    return properties
   }
 
   ItemBuilder generateTooltipLangEntry(boolean value) {
-    this.generateTooltipLangEntry = value;
-    return this;
+    this.generateTooltipLangEntry = value
+    return this
   }
 
   ItemBuilder generateNameLangEntry(boolean value) {
-    this.generateNameLangEntry = value;
-    return this;
+    this.generateNameLangEntry = value
+    return this
   }
 
   ItemBuilder provideDerivativeInformationAsTooltipParam(boolean value) {
-    this.provideDerivativeInformationAsTooltipParam = value;
-    return this;
+    this.provideDerivativeInformationAsTooltipParam = value
+    return this
   }
 
   ItemBuilder provideDerivativeInformationAsNameParam(boolean value) {
-    this.provideDerivativeInformationAsNameParam = value;
-    return this;
+    this.provideDerivativeInformationAsNameParam = value
+    return this
   }
 
   ItemBuilder jarIcon(Identifier id) {
-    this.jarIcon = id;
-    return this;
+    this.jarIcon = id
+    return this
   }
 
   ItemBuilder sourceItem(Identifier id) {
-    this.sourceItem = id;
-    return this;
+    this.sourceItem = id
+    return this
   }
 
   ItemBuilder sourceTag(Identifier id) {
-    this.sourceTag = id;
-    return this;
+    this.sourceTag = id
+    return this
   }
 
   ItemBuilder sourceName(String name) {
-    this.sourceName = name;
-    return this;
+    this.sourceName = name
+    return this
   }
 
-
   ItemBuilder derivativeTier(AlchemicalDerivativeTier tier) {
-    this.derivativeTier = tier;
-    return this;
+    this.derivativeTier = tier
+    return this
   }
 
   @Override
   void generateLang(LangKubeEvent lang) {
     // call super as we still use the display name for the 'upgrade description'
     // we don't use a custom lang key for that as vanillas format depends on it being an upgrade or trim, and we don't know which it is
-    super.generateLang(lang);
+    super.generateLang(lang)
   }
 }

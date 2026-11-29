@@ -8,7 +8,7 @@ package startup_scripts.items
 
 $StartupEvents.registry("item") {allthemods ->
   def shards = ["atm_star_shard_1", "atm_star_shard_2", "atm_star_shard_3", "atm_star_shard_4", "atm_star_shard_5"]
-  for (var shard : shards) {
+  for (var shard: shards) {
     allthemods.create(shard).displayName("ATM Star Fragment")
     allthemods.addAlias("kubejs:$shard", "kubegroovy:$shard")
   }

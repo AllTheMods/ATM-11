@@ -38,37 +38,37 @@ class InfinityCellItemBuilder extends ItemBuilder {
     TO_REGISTER_MODEL.forEach(Runnable::run)
   }
 
-  private static final List<Runnable> TO_REGISTER_MODEL = new ArrayList<>();
-  private Supplier<AEKey> aeKey;
-  private Identifier model;
+  private static final List<Runnable> TO_REGISTER_MODEL = new ArrayList<>()
+  private Supplier<AEKey> aeKey
+  private Identifier model
 
   InfinityCellItemBuilder type(Supplier<AEKey> key) {
-    this.aeKey = key;
-    return this;
+    this.aeKey = key
+    return this
   }
 
   InfinityCellItemBuilder itemType(Identifier id) {
     this.aeKey = () -> AEItemKey.of($Item.getItem(id))
-    return this;
+    return this
   }
 
   InfinityCellItemBuilder fluidType(Identifier id) {
     this.aeKey = () -> AEFluidKey.of($Fluid.getType(id))
-    return this;
+    return this
   }
 
   InfinityCellItemBuilder cellModel(Identifier model) {
-    this.model = model;
-    return this;
+    this.model = model
+    return this
   }
 
   @Override
   @NonNull
   Item createObject() {
-    var cell = new ItemInfinityCell(this.aeKey, this.createItemProperties().stacksTo(1));
+    var cell = new ItemInfinityCell(this.aeKey, this.createItemProperties().stacksTo(1))
     if (this.model != null) {
-      TO_REGISTER_MODEL.add(() -> StorageCellModels.registerModel(cell, this.model));
+      TO_REGISTER_MODEL.add(() -> StorageCellModels.registerModel(cell, this.model))
     }
-    return cell;
+    return cell
   }
 }

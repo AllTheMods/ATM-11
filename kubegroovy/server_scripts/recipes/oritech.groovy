@@ -16,15 +16,17 @@ $ServerEvents.recipes((allthemods) -> {
       A: "oritech:carbon_fibre_strands",
       B: "oritech:fluxite_block"
   ])
-  allthemods.remove([id: 'oritech:crafting/extender'])
-  allthemods.remove([id: 'minecraft:crafting/extender'])
+  allthemods.remove([id: "oritech:crafting/extender"])
+  allthemods.remove([id: "minecraft:crafting/extender"])
   allthemods.shaped($Item.of("oritech:machine_extender", 1), ["AAA", "ABA", "AAA"], [
       A: "oritech:carbon_plating",
       B: "oritech:machine_core_3"
   ])
   // Oil compatibility
-  allthemods.replaceInput([id: "oritech:refinery/oilalt"], $Fluid.sizedIngredientOf("#c:oil", 1_000), $Fluid.sizedIngredientOf("#c:crude_oil", 1_000))
-  allthemods.replaceInput([id: "oritech:refinery/oilbase"], $Fluid.sizedIngredientOf("#c:oil", 1_000), $Fluid.sizedIngredientOf("#c:crude_oil", 1_000))
+  allthemods.replaceInput([id: "oritech:refinery/oilalt"], $Fluid.sizedIngredientOf("#c:oil", 1_000),
+    $Fluid.sizedIngredientOf("#c:crude_oil", 1_000))
+  allthemods.replaceInput([id: "oritech:refinery/oilbase"], $Fluid.sizedIngredientOf("#c:oil", 1_000),
+    $Fluid.sizedIngredientOf("#c:crude_oil", 1_000))
   // Remove enchanting stuff
   // allthemods.remove({ id: "oritech:crafting/catalyst_alt" })
   // allthemods.remove({ id: "oritech:crafting/catalyst" })

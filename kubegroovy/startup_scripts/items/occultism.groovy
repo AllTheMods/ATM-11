@@ -7,6 +7,6 @@
 package startup_scripts.items
 
 $StartupEvents.registry("item") { allthemods ->
-  allthemods.create('occultism:ritual_dummy/crystalline_infusion').texture('occultism:item/ritual_dummy_craft').displayName('Ritual: Crystalline Infusion')
-  allthemods.create('occultism:ritual_dummy/meteoric_infusion').texture('occultism:item/ritual_dummy_craft').displayName('Ritual: Meteoric Infusion')
+  allthemods.create("occultism:ritual_dummy/crystalline_infusion").texture("occultism:item/ritual_dummy_craft").displayName("Ritual: Crystalline Infusion")
+  allthemods.create("occultism:ritual_dummy/meteoric_infusion").texture("occultism:item/ritual_dummy_craft").displayName("Ritual: Meteoric Infusion")
 }

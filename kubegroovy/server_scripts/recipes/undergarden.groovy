@@ -7,6 +7,8 @@
 package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
-  allthemods.replaceInput([id: "undergarden:depthrock_bricks"], "undergarden:depthrock", "undergarden:polished_depthrock")
-  allthemods.replaceInput([id: "undergarden:sediment_stone_bricks"], "undergarden:sediment_stone", "undergarden:polished_sediment_stone")
+  allthemods.replaceInput([id: "undergarden:depthrock_bricks"], "undergarden:depthrock",
+    "undergarden:polished_depthrock")
+  allthemods.replaceInput([id: "undergarden:sediment_stone_bricks"], "undergarden:sediment_stone",
+    "undergarden:polished_sediment_stone")
 })

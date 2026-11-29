@@ -7,16 +7,16 @@
 package server_scripts.tags.mysticalagriculture
 
 def seedID = [
-    "mysticalagriculture:darkstone_seeds",
-    "mysticalagriculture:kivi_seeds",
-    "mysticalagriculture:unexplored_wood_seeds",
-    "mysticalagriculture:crimson_iron_seeds",
-    "mysticalagriculture:azure_silver_seeds",
-    "mysticalagriculture:entro_seeds"
+  "mysticalagriculture:darkstone_seeds",
+  "mysticalagriculture:kivi_seeds",
+  "mysticalagriculture:unexplored_wood_seeds",
+  "mysticalagriculture:crimson_iron_seeds",
+  "mysticalagriculture:azure_silver_seeds",
+  "mysticalagriculture:entro_seeds"
 ]
 
 $ServerEvents.tags("item", (allthemods) -> {
-  for (def seeds : seedID) {
+  for (def seeds: seedID) {
     allthemods.add("c:seeds", seeds)
     allthemods.add("mysticalagriculture:seeds", seeds)
     allthemods.add("extended_industrialization:farmer_plantable", seeds)
@@ -69,7 +69,7 @@ $ServerEvents.tags("item", (allthemods) -> {
 })
 
 $ServerEvents.tags("block", (allthemods) -> {
-  for (def seeds : seedID) {
+  for (def seeds: seedID) {
     allthemods.add("cucumber:mineable/sickle", seeds.replace("seeds", "crop"))
     allthemods.add("silentgear:mineable/sickle", seeds.replace("seeds", "crop"))
     allthemods.add("minecraft:crops", seeds.replace("seeds", "crop"))

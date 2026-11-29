@@ -54,18 +54,10 @@
   "recipe_factory": "kubegroovy:shaped",
   "constructors": [
     {
-      "keys": [
-        "result",
-        "pattern",
-        "key",
-        "source",
-        "copy_components"
-      ]
+      "keys": ["result", "pattern", "key", "source", "copy_components"]
     }
   ],
-  "unique": [
-    "result"
-  ],
+  "unique": ["result"],
   "post_processors": [
     {
       "type": "kubegroovy:key_pattern_cleanup"

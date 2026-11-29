@@ -8,8 +8,8 @@ package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
   allthemods.replaceInput(
-      [output: "crafting_on_a_stick:crafting_table"],
-      "minecraft:crafting_table",
-      "#c:player_workstations/crafting_tables"
+    [output: "crafting_on_a_stick:crafting_table"],
+    "minecraft:crafting_table",
+    "#c:player_workstations/crafting_tables"
   )
 })

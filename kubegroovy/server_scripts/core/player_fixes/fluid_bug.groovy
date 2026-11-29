@@ -7,7 +7,7 @@ package server_scripts.core.player_fixes
 
 import net.minecraft.world.phys.Vec3
 
-def stuckPlayers = [:]
+def stuckPlayers = [: ]
 
 $PlayerEvents.tick((allthemods) -> {
   def player = allthemods.getPlayer()

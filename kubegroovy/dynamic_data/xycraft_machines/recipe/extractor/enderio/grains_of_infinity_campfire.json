@@ -37,7 +37,5 @@
     "predicate_type": "xycraft_core:block_rule"
   },
   "ticks": 200,
-  "valid_directions": [
-    "down"
-  ]
+  "valid_directions": ["down"]
 }

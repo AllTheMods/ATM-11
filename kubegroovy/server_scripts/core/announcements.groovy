@@ -18,15 +18,18 @@ def currentVersion = null
 
 def addAnnouncement = { String version, MutableComponent component ->
   announcements
-      .computeIfAbsent(new DefaultArtifactVersion(version), (key) -> new ArrayList<>())
-      .addLast(component)
+  .computeIfAbsent(new DefaultArtifactVersion(version), (key) -> new ArrayList<>())
+  .addLast(component)
 }
 
 def initAnnouncements = {
-  addAnnouncement("0.13.0-beta", $Text.of("KubeJS was replaced with KubeGroovy, items and blocks should migrate automatically"))
+  addAnnouncement("0.13.0-beta",
+    $Text.of("KubeJS was replaced with KubeGroovy, items and blocks should migrate automatically"))
   addAnnouncement("0.13.0-beta", $Text.of("But some AE2 recipe patterns might need to be created again"))
-  addAnnouncement("0.15.0-beta", $Text.red("Mod DeepNull Reforged will be removed! Prepare for it or you will lose all your items!"))
-  addAnnouncement("0.16.0-beta", $Text.red("Mod BBL Strainers will be removed! Prepare for it or you will lose all your items!"))
+  addAnnouncement("0.15.0-beta",
+    $Text.red("Mod DeepNull Reforged will be removed! Prepare for it or you will lose all your items!"))
+  addAnnouncement("0.16.0-beta",
+    $Text.red("Mod BBL Strainers will be removed! Prepare for it or you will lose all your items!"))
 }
 
 $ServerEvents.loaded((event) -> {
@@ -37,7 +40,8 @@ $ServerEvents.loaded((event) -> {
 
 $PlayerEvents.loggedIn((event) -> {
   if (currentVersion == null) return
-  def currentDismissed = (String) event.player.kgy$getPersistentData().getStringOr("LastDismissedAnnouncementVersion", null)
+  def currentDismissed = (String) event.player.kgy$getPersistentData().getStringOr("LastDismissedAnnouncementVersion",
+    null)
   if (currentDismissed == null) {
     currentDismissed = new DefaultArtifactVersion("0.0.0")
   } else {
@@ -50,11 +54,11 @@ $PlayerEvents.loggedIn((event) -> {
       ableToDismiss = true
       if (printHeader) {
         event.player.tell(
-            $Text.translatable("=====[  %s  ]=====", $Text.yellow("All The Mods Announcements").bold()).gold().bold()
+          $Text.translatable("=====[  %s  ]=====", $Text.yellow("All The Mods Announcements").bold()).gold().bold()
         )
         printHeader = false
       }
-      for (def component : listComponents) {
+      for (def component: listComponents) {
         def message = $Text.translatable("[%s] - %s", $Text.gold(key.toString()), component).yellow()
         event.player.tell(message)
       }
@@ -63,9 +67,9 @@ $PlayerEvents.loggedIn((event) -> {
 
   if (ableToDismiss) {
     def message = $Text.translatable("announcements.atm.dismiss_up_to_version", $Text.blue(currentVersion.toString()))
-        .green()
-        .hover($Text.translatable("kubegroovy.atm.click_here"))
-        .clickRunCommand("/dismiss_announcements")
+    .green()
+    .hover($Text.translatable("kubegroovy.atm.click_here"))
+    .clickRunCommand("/dismiss_announcements")
 
     event.player.tell(message)
   }
@@ -86,7 +90,7 @@ $ServerEvents.basicPublicCommand("dismiss_announcements", (event) -> {
       } else {
         pData.putString("LastDismissedAnnouncementVersion", currentVersion.toString())
         event.respond(
-            $Text.translatable("announcements.atm.dismissed_up_to_version", currentVersion.toString()).yellow()
+          $Text.translatable("announcements.atm.dismissed_up_to_version", currentVersion.toString()).yellow()
         )
       }
     }

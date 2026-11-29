@@ -10,39 +10,39 @@ $ServerEvents.recipes((allthemods) -> {
   def addAACrusher = { input, output, num, bonus ->
     if (bonus !== 0) {
       allthemods.custom([
-          type      : "actuallyadditions:crushing",
+          type: "actuallyadditions:crushing",
           ingredient: $Ingredient.of(input).toJson(),
-          result    : [
-              [
-                  result: [
-                      count: num,
-                      id   : output
-                  ]
-              ],
-              [
-                  chance: bonus,
-                  result: [
-                      count: 1,
-                      id   : output
-                  ]
+          result: [
+            [
+              result: [
+                count: num,
+                id: output
               ]
+            ],
+            [
+              chance: bonus,
+              result: [
+                count: 1,
+                id: output
+              ]
+            ]
           ]
       ])
     } else {
       allthemods.custom([
-          type      : "actuallyadditions:crushing",
+          type: "actuallyadditions:crushing",
           ingredient: $Ingredient.of(input).toJson(),
-          result    : [
-              [
-                  result: [
-                      count: num,
-                      id   : output
-                  ]
-              ],
-              [
-                  chance: bonus,
-                  result: [:]
+          result: [
+            [
+              result: [
+                count: num,
+                id: output
               ]
+            ],
+            [
+              chance: bonus,
+              result: [: ]
+            ]
           ]
       ])
     }

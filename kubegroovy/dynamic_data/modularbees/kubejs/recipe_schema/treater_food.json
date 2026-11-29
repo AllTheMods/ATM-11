@@ -8,9 +8,7 @@
       "excluded": true,
       "allow_empty": true,
       "always_write": true,
-      "function_names": [
-        "remains"
-      ]
+      "function_names": ["remains"]
     },
     {
       "name": "food",

@@ -9,22 +9,22 @@ $ServerEvents.recipes((allthemods) -> {
   if ($Platform.isLoaded("powah") && $Platform.isLoaded("ae2") && $Platform.isLoaded("megacells")) {
     // AE2
     allthemods
-        .custom([
-            type       : "powah:energizing",
-            energy     : 2147483647,
-            ingredients: [
-                $Ingredient.of("megacells:mega_energy_cell").toJson(),
-                $Ingredient.of("megacells:mega_energy_cell").toJson(),
-                $Ingredient.of("allthetweaks:atm_star").toJson(),
-                $Ingredient.of("megacells:mega_energy_cell").toJson(),
-                $Ingredient.of("megacells:mega_energy_cell").toJson()
-            ],
-            result     : [
-                count: 1,
-                id   : "ae2:creative_energy_cell"
-            ]
-        ])
-        .id("allthemods:energizing/ae2_creative_energy_cell")
+    .custom([
+        type: "powah:energizing",
+        energy: 2147483647,
+        ingredients: [
+          $Ingredient.of("megacells:mega_energy_cell").toJson(),
+          $Ingredient.of("megacells:mega_energy_cell").toJson(),
+          $Ingredient.of("allthetweaks:atm_star").toJson(),
+          $Ingredient.of("megacells:mega_energy_cell").toJson(),
+          $Ingredient.of("megacells:mega_energy_cell").toJson()
+        ],
+        result: [
+          count: 1,
+          id: "ae2:creative_energy_cell"
+        ]
+    ])
+    .id("allthemods:energizing/ae2_creative_energy_cell")
   }
 
   if ($Platform.isLoaded("ars_nouveau") && $Platform.isLoaded("allthearcanistgear") && $Platform.isLoaded("occultism")) {
@@ -41,27 +41,27 @@ $ServerEvents.recipes((allthemods) -> {
 
   if ($Platform.isLoaded("ars_nouveau")) {
     allthemods
-        .custom([
-            type            : "ars_nouveau:enchanting_apparatus",
-            keepNbtOfReagent: false,
-            pedestalItems   : [
-                $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
-                $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson(),
-                $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
-                $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson(),
-                $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
-                $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson(),
-                $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
-                $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson()
-            ],
-            reagent         : [$Ingredient.of("allthetweaks:atm_star").toJson()],
-            result          : [
-                count: 1,
-                id   : "ars_nouveau:creative_source_jar"
-            ],
-            sourceCost      : 0
-        ])
-        .id("allthemods:enchanting_apparatus/creative_source_jar")
+    .custom([
+        type: "ars_nouveau:enchanting_apparatus",
+        keepNbtOfReagent: false,
+        pedestalItems: [
+          $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
+          $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson(),
+          $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
+          $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson(),
+          $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
+          $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson(),
+          $Ingredient.of("ars_nouveau:source_gem_block").toJson(),
+          $Ingredient.of("allthemodium:allthemodium_source_jar[ars_nouveau:block_fill_contents=100000]").toJson()
+        ],
+        reagent: [$Ingredient.of("allthetweaks:atm_star").toJson()],
+        result: [
+          count: 1,
+          id: "ars_nouveau:creative_source_jar"
+        ],
+        sourceCost: 0
+    ])
+    .id("allthemods:enchanting_apparatus/creative_source_jar")
   }
 
   if ($Platform.isLoaded("evilcraft")) {
@@ -70,10 +70,10 @@ $ServerEvents.recipes((allthemods) -> {
     allthemods.shaped("evilcraft:creative_blood_drop", ["BCB", "DAE", "BFB"], [
         A: "allthetweaks:atm_star",
         B: "evilcraft:promise_tier_3",
-        C: 'evilcraft:flesh_rejuvenated[cyclopscore:fluid_content={amount:10000,id:"evilcraft:blood"}]',
-        D: 'evilcraft:mace_of_distortion[cyclopscore:fluid_content={amount:4000,id:"evilcraft:blood"}]',
-        E: 'evilcraft:necromancer_staff[cyclopscore:fluid_content={amount:10000,id:"evilcraft:blood"}]',
-        F: 'evilcraft:broom[cyclopscore:fluid_content={amount:10000,id:"evilcraft:blood"}]'
+        C: "evilcraft:flesh_rejuvenated[cyclopscore:fluid_content={amount:10000,id:\"evilcraft:blood\"}]",
+        D: "evilcraft:mace_of_distortion[cyclopscore:fluid_content={amount:4000,id:\"evilcraft:blood\"}]",
+        E: "evilcraft:necromancer_staff[cyclopscore:fluid_content={amount:10000,id:\"evilcraft:blood\"}]",
+        F: "evilcraft:broom[cyclopscore:fluid_content={amount:10000,id:\"evilcraft:blood\"}]"
     ])
   }
 
@@ -85,113 +85,113 @@ $ServerEvents.recipes((allthemods) -> {
         "allthetweaks:atm_star",
         "integrateddynamics:energy_battery",
         "integrateddynamics:energy_battery"
-    ], 2147483647)
-        .id("allthemods:energizing/integrateddynamics_energy_battery_creative")
+      ], 2147483647)
+    .id("allthemods:energizing/integrateddynamics_energy_battery_creative")
   }
 
   if ($Platform.isLoaded("ironjetpacks") && $Platform.isLoaded("powah")) {
     // Iron Jetpacks
 
     allthemods.shaped(
-        'ironjetpacks:cell[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-        [" A ", "BCB", " A "],
-        [
-            A: "#c:storage_blocks/redstone",
-            B: "allthemodium:unobtainium_block",
-            C: "powah:battery_nitro"
-        ]
+      "ironjetpacks:cell[ironjetpacks:jetpack_id=\"ironjetpacks:creative\",rarity=\"epic\"]",
+      [" A ", "BCB", " A "],
+      [
+        A: "#c:storage_blocks/redstone",
+        B: "allthemodium:unobtainium_block",
+        C: "powah:battery_nitro"
+      ]
     )
-        .id("allthemods:ironjetpacks_creative_cell")
+    .id("allthemods:ironjetpacks_creative_cell")
   }
 
   if ($Platform.isLoaded("ironfurnaces") && $Platform.isLoaded("ironjetpacks") && $Platform.isLoaded("powah")) {
     allthemods.shaped(
-        'ironjetpacks:thruster[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-        ["ABA", "BCB", "ADA"],
-        [
-            A: "allthemodium:unobtainium_block",
-            B: "powah:nitro_crystal_block",
-            C: 'ironjetpacks:cell[ironjetpacks:jetpack_id="ironjetpacks:creative"]',
-            D: "ironfurnaces:unobtainium_furnace"
-        ]
+      "ironjetpacks:thruster[ironjetpacks:jetpack_id=\"ironjetpacks:creative\",rarity=\"epic\"]",
+      ["ABA", "BCB", "ADA"],
+      [
+        A: "allthemodium:unobtainium_block",
+        B: "powah:nitro_crystal_block",
+        C: "ironjetpacks:cell[ironjetpacks:jetpack_id=\"ironjetpacks:creative\"]",
+        D: "ironfurnaces:unobtainium_furnace"
+      ]
     )
-        .id("allthemods:ironjetpacks_creative_thruster")
+    .id("allthemods:ironjetpacks_creative_thruster")
   }
   if ($Platform.isLoaded("ironjetpacks") && $Platform.isLoaded("powah")) {
     allthemods.shaped(
-        'ironjetpacks:capacitor[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-        ["ACA", "BDB", "AEA"],
-        [
-            A: "allthemodium:unobtainium_block",
-            B: "powah:capacitor_nitro",
-            C: "powah:reactor_nitro",
-            D: "powah:energy_cell_nitro",
-            E: "powah:reactor_nitro"
-        ]
+      "ironjetpacks:capacitor[ironjetpacks:jetpack_id=\"ironjetpacks:creative\",rarity=\"epic\"]",
+      ["ACA", "BDB", "AEA"],
+      [
+        A: "allthemodium:unobtainium_block",
+        B: "powah:capacitor_nitro",
+        C: "powah:reactor_nitro",
+        D: "powah:energy_cell_nitro",
+        E: "powah:reactor_nitro"
+      ]
     )
-        .id("allthemods:ironjetpacks_creative_capacitor")
+    .id("allthemods:ironjetpacks_creative_capacitor")
   }
 
   if ($Platform.isLoaded("ironjetpacks") && $Platform.isLoaded("mysticalagradditions") && $Platform.isLoaded("powah")) {
     allthemods.shaped(
-        'ironjetpacks:jetpack[ironjetpacks:jetpack_id="ironjetpacks:creative",rarity="epic"]',
-        ["ACA", "BFB", "DED"],
-        [
-            A: "mysticalagradditions:creative_essence",
-            B: "allthemodium:vibranium_allthemodium_block",
-            C: 'ironjetpacks:capacitor[ironjetpacks:jetpack_id="ironjetpacks:creative"]',
-            D: 'ironjetpacks:thruster[ironjetpacks:jetpack_id="ironjetpacks:creative"]',
-            E: "allthetweaks:atm_star",
-            F: 'ironjetpacks:jetpack[ironjetpacks:jetpack_id="ironjetpacks:unobtainium"]'
-        ]
+      "ironjetpacks:jetpack[ironjetpacks:jetpack_id=\"ironjetpacks:creative\",rarity=\"epic\"]",
+      ["ACA", "BFB", "DED"],
+      [
+        A: "mysticalagradditions:creative_essence",
+        B: "allthemodium:vibranium_allthemodium_block",
+        C: "ironjetpacks:capacitor[ironjetpacks:jetpack_id=\"ironjetpacks:creative\"]",
+        D: "ironjetpacks:thruster[ironjetpacks:jetpack_id=\"ironjetpacks:creative\"]",
+        E: "allthetweaks:atm_star",
+        F: "ironjetpacks:jetpack[ironjetpacks:jetpack_id=\"ironjetpacks:unobtainium\"]"
+      ]
     )
-        .id("allthemods:ironjetpacks_creative_jetpack")
+    .id("allthemods:ironjetpacks_creative_jetpack")
   }
 
-//   if ($Platform.isLoaded("mekanism")) {
-//     // Mekanism
+  //   if ($Platform.isLoaded("mekanism")) {
+  //     // Mekanism
 
-//     allthemods.shaped("mekanism:creative_chemical_tank", ["TUT", "USU", "TUT"], [
-//         T: "mekanism:ultimate_chemical_tank",
-//         U: "allthemodium:unobtainium_ingot",
-//         S: "allthetweaks:atm_star_block"
-//     ])
-//         .id("allthemods:mekanism/creative_chemical_tank")
+  //     allthemods.shaped("mekanism:creative_chemical_tank", ["TUT", "USU", "TUT"], [
+  //         T: "mekanism:ultimate_chemical_tank",
+  //         U: "allthemodium:unobtainium_ingot",
+  //         S: "allthetweaks:atm_star_block"
+  //     ])
+  //         .id("allthemods:mekanism/creative_chemical_tank")
 
-//     allthemods.shaped("mekanism:creative_fluid_tank", ["TUT", "USU", "TUT"], [
-//         T: "mekanism:ultimate_fluid_tank",
-//         U: "allthemodium:unobtainium_ingot",
-//         S: "allthetweaks:atm_star_block"
-//     ])
-//         .id("allthemods:mekanism/creative_fluid_tank")
+  //     allthemods.shaped("mekanism:creative_fluid_tank", ["TUT", "USU", "TUT"], [
+  //         T: "mekanism:ultimate_fluid_tank",
+  //         U: "allthemodium:unobtainium_ingot",
+  //         S: "allthetweaks:atm_star_block"
+  //     ])
+  //         .id("allthemods:mekanism/creative_fluid_tank")
 
-//     allthemods.shaped("mekanism:creative_energy_cube", ["ATA", "UCU", "ATA"], [
-//         A: "mekanism:alloy_atomic",
-//         T: "mekanism:energy_tablet",
-//         U: "allthemodium:unobtainium_block",
-//         C: "mekanism:ultimate_energy_cube"
-//     ])
-//         .id("allthemods:mekanism/creative_energy_cube")
+  //     allthemods.shaped("mekanism:creative_energy_cube", ["ATA", "UCU", "ATA"], [
+  //         A: "mekanism:alloy_atomic",
+  //         T: "mekanism:energy_tablet",
+  //         U: "allthemodium:unobtainium_block",
+  //         C: "mekanism:ultimate_energy_cube"
+  //     ])
+  //         .id("allthemods:mekanism/creative_energy_cube")
 
-//     if ($Platform.isLoaded("powah")) {
-//       allthemods
-//           .custom([
-//               type       : "powah:energizing",
-//               energy     : 2147483647,
-//               ingredients: [
-//                   $Ingredient.of("mekanism:creative_energy_cube").toJson(),
-//                   $Ingredient.of("mekanism:creative_energy_cube").toJson(),
-//                   $Ingredient.of("allthetweaks:atm_star").toJson(),
-//                   $Ingredient.of("mekanism:creative_energy_cube").toJson(),
-//                   $Ingredient.of("mekanism:creative_energy_cube").toJson()
-//               ],
-//               result     : $Item.of(
-//                   "mekanism:creative_energy_cube[mekanism:energy={energy_containers:[L;9223372036854775807L]}]"
-//               ).toJson()
-//           ])
-//           .id("allthemods:energizing/mekanism_creative_energy_cube")
-//     }
-//   }
+  //     if ($Platform.isLoaded("powah")) {
+  //       allthemods
+  //           .custom([
+  //               type       : "powah:energizing",
+  //               energy     : 2147483647,
+  //               ingredients: [
+  //                   $Ingredient.of("mekanism:creative_energy_cube").toJson(),
+  //                   $Ingredient.of("mekanism:creative_energy_cube").toJson(),
+  //                   $Ingredient.of("allthetweaks:atm_star").toJson(),
+  //                   $Ingredient.of("mekanism:creative_energy_cube").toJson(),
+  //                   $Ingredient.of("mekanism:creative_energy_cube").toJson()
+  //               ],
+  //               result     : $Item.of(
+  //                   "mekanism:creative_energy_cube[mekanism:energy={energy_containers:[L;9223372036854775807L]}]"
+  //               ).toJson()
+  //           ])
+  //           .id("allthemods:energizing/mekanism_creative_energy_cube")
+  //     }
+  //   }
 
   if ($Platform.isLoaded("powah")) {
     // Powah
@@ -201,23 +201,23 @@ $ServerEvents.recipes((allthemods) -> {
         "allthetweaks:atm_star",
         "powah:energy_cell_nitro",
         "powah:energy_cell_nitro"
-    ], 2147483647)
-        .id("allthemods:energizing/powah_creative_energy_cell")
+      ], 2147483647)
+    .id("allthemods:energizing/powah_creative_energy_cell")
   }
   def pressureChamber = { psi, output, outcount, inputs ->
     allthemods
-        .custom([
-            type    : "pneumaticcraft:pressure_chamber",
-            inputs  : inputs,
-            pressure: psi,
-            results : [
-                [
-                    count: outcount,
-                    id   : output
-                ]
-            ]
-        ])
-        .id("allthemods:pressure/${output.replace(":", "/")}")
+    .custom([
+        type: "pneumaticcraft:pressure_chamber",
+        inputs: inputs,
+        pressure: psi,
+        results: [
+          [
+            count: outcount,
+            id: output
+          ]
+        ]
+    ])
+    .id("allthemods:pressure/${output.replace(": ", "/")}")
   }
 
   if ($Platform.isLoaded("pneumaticcraft")) {
@@ -262,72 +262,72 @@ $ServerEvents.recipes((allthemods) -> {
   }
 
   if (
-      $Platform.isLoaded("create") &&
-          $Platform.isLoaded("pamhc2foodextended") &&
-          $Platform.isLoaded("pamhc2foodcore") &&
-          $Platform.isLoaded("create_enchantment_industry") &&
-          $Platform.isLoaded("createaddition")
+    $Platform.isLoaded("create") &&
+    $Platform.isLoaded("pamhc2foodextended") &&
+    $Platform.isLoaded("pamhc2foodcore") &&
+    $Platform.isLoaded("create_enchantment_industry") &&
+    $Platform.isLoaded("createaddition")
   ) {
     // Create
     allthemods
-        .custom([
-            type             : "create:mechanical_crafting",
-            accept_mirrored  : false,
-            category         : "misc",
-            key              : [
-                A: [
-                    item: "pamhc2foodextended:lemondrizzlecakeitem"
-                ],
-                B: [
-                    item: "pamhc2foodcore:pumpkincheesecakeitem"
-                ],
-                C: [
-                    item: "pamhc2foodextended:fruitcakeitem"
-                ],
-                D: [
-                    item: "pamhc2foodextended:chocolatesprinklecakeitem"
-                ],
-                E: [
-                    item: "pamhc2foodextended:holidaycakeitem"
-                ],
-                F: [
-                    item: "pamhc2foodextended:mochicakeitem"
-                ],
-                G: [
-                    item: "pamhc2foodcore:chocolatecakeitem"
-                ],
-                H: [
-                    item: "allthetweaks:atm_star"
-                ],
-                I: [
-                    item: "pamhc2foodcore:carrotcakeitem"
-                ],
-                J: [
-                    item: "pamhc2foodcore:cheesecakeitem"
-                ],
-                K: [
-                    item: "pamhc2foodextended:pineappleupsidedowncakeitem"
-                ],
-                L: [
-                    item: "create_enchantment_industry:experience_cake"
-                ],
-                M: [
-                    item: "createaddition:honey_cake"
-                ],
-                N: [
-                    item: "createaddition:chocolate_cake"
-                ],
-                O: [
-                    item: "create:blaze_cake"
-                ]
-            ],
-            pattern          : ["ABCDE", "FGHIJ", "KLMNO"],
-            result           : [
-                count: 1,
-                id   : "create:creative_blaze_cake"
-            ],
-            show_notification: false
-        ])
-        .id("allthemods:create/creative_blaze_cake")
+    .custom([
+        type: "create:mechanical_crafting",
+        accept_mirrored: false,
+        category: "misc",
+        key: [
+          A: [
+            item: "pamhc2foodextended:lemondrizzlecakeitem"
+          ],
+          B: [
+            item: "pamhc2foodcore:pumpkincheesecakeitem"
+          ],
+          C: [
+            item: "pamhc2foodextended:fruitcakeitem"
+          ],
+          D: [
+            item: "pamhc2foodextended:chocolatesprinklecakeitem"
+          ],
+          E: [
+            item: "pamhc2foodextended:holidaycakeitem"
+          ],
+          F: [
+            item: "pamhc2foodextended:mochicakeitem"
+          ],
+          G: [
+            item: "pamhc2foodcore:chocolatecakeitem"
+          ],
+          H: [
+            item: "allthetweaks:atm_star"
+          ],
+          I: [
+            item: "pamhc2foodcore:carrotcakeitem"
+          ],
+          J: [
+            item: "pamhc2foodcore:cheesecakeitem"
+          ],
+          K: [
+            item: "pamhc2foodextended:pineappleupsidedowncakeitem"
+          ],
+          L: [
+            item: "create_enchantment_industry:experience_cake"
+          ],
+          M: [
+            item: "createaddition:honey_cake"
+          ],
+          N: [
+            item: "createaddition:chocolate_cake"
+          ],
+          O: [
+            item: "create:blaze_cake"
+          ]
+        ],
+        pattern: ["ABCDE", "FGHIJ", "KLMNO"],
+        result: [
+          count: 1,
+          id: "create:creative_blaze_cake"
+        ],
+        show_notification: false
+    ])
+    .id("allthemods:create/creative_blaze_cake")
   }
 })

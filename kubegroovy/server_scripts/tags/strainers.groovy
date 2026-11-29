@@ -6,6 +6,6 @@
 // requires strainers
 package server_scripts.tags
 
-$ServerEvents.tags('item', allthemods -> {
-  allthemods.add('strainers:tier_12_meshes', 'kubegroovy:allthemodium_mesh')
+$ServerEvents.tags("item", allthemods -> {
+  allthemods.add("strainers:tier_12_meshes", "kubegroovy:allthemodium_mesh")
 })

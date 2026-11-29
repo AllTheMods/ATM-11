@@ -8,17 +8,17 @@ package server_scripts.recipes
 
 $ServerEvents.generateData("after_mods", (allthemods) -> {
   def woodTypes = [
-      "jungle",
-      "mangrove",
-      "warped",
-      "birch",
-      "bamboo",
-      "crimson",
-      "dark_oak",
-      "oak",
-      "cherry",
-      "spruce",
-      "acacia"
+    "jungle",
+    "mangrove",
+    "warped",
+    "birch",
+    "bamboo",
+    "crimson",
+    "dark_oak",
+    "oak",
+    "cherry",
+    "spruce",
+    "acacia"
   ]
 
   woodTypes.forEach((wood) -> {

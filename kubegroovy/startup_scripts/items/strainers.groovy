@@ -7,6 +7,6 @@
 package startup_scripts.items
 
 $StartupEvents.registry("item") { allthemods ->
-  allthemods.create('allthemodium_mesh').unstackable()
+  allthemods.create("allthemodium_mesh").unstackable()
   allthemods.addAlias("kubejs:allthemodium_mesh", "kubegroovy:allthemodium_mesh")
 }

@@ -8,18 +8,18 @@ package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
   def toRemoveRecipes = [
-      "railcraft:lead_gear",
-      "railcraft:nickel_gear",
-      "railcraft:silver_gear",
-      "railcraft:tin_gear",
-      "railcraft:zinc_gear",
-      "railcraft:steel_gear",
-      "railcraft:invar_gear",
-      "railcraft:bronze_gear",
-      "railcraft:iron_gear",
-      "railcraft:gold_gear",
-      "railcraft:copper_gear",
-      "railcraft:brass_gear"
+    "railcraft:lead_gear",
+    "railcraft:nickel_gear",
+    "railcraft:silver_gear",
+    "railcraft:tin_gear",
+    "railcraft:zinc_gear",
+    "railcraft:steel_gear",
+    "railcraft:invar_gear",
+    "railcraft:bronze_gear",
+    "railcraft:iron_gear",
+    "railcraft:gold_gear",
+    "railcraft:copper_gear",
+    "railcraft:brass_gear"
   ]
   toRemoveRecipes.each { allthemods.remove([id: it]) }
 
@@ -32,5 +32,5 @@ $ServerEvents.recipes((allthemods) -> {
   // }
 
   allthemods.replaceInput([id: "minecraft:name_tag"], "#minecraft:metal_nuggets",
-      $Ingredient.of("#minecraft:metal_nuggets").except("#c:nuggets/gold"))
+    $Ingredient.of("#minecraft:metal_nuggets").except("#c:nuggets/gold"))
 })

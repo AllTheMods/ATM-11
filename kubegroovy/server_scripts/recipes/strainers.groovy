@@ -8,13 +8,13 @@ package server_scripts.recipes
 
 $ServerEvents.recipes(allthemods -> {
   allthemods.recipes.bblcoreShapedComponentCopy(
-      "kubegroovy:allthemodium_mesh",
-      [" A ", "ABA", " A "],
-      [
-        A: "allthemodium:allthemodium_ingot",
-        B: "strainers:netherite_mesh",
-      ],
-      "strainers:netherite_mesh",
-      ["minecraft:enchantments"]
+    "kubegroovy:allthemodium_mesh",
+    [" A ", "ABA", " A "],
+    [
+      A: "allthemodium:allthemodium_ingot",
+      B: "strainers:netherite_mesh"
+    ],
+    "strainers:netherite_mesh",
+    ["minecraft:enchantments"]
   )
 })

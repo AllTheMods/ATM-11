@@ -10,9 +10,9 @@ $ServerEvents.recipes((allthemods) -> {
   allthemods.remove([id: "pneumaticcraft:compressed_iron_gear"])
 
   allthemods
-      .shaped("pneumaticcraft:compressed_iron_gear", [" C ", "CNC", " C "], [
-          C: "pneumaticcraft:ingot_iron_compressed",
-          N: "minecraft:iron_nugget"
-      ])
-      .id("allthemods:pneumaticcraft/compressed_iron_gear")
+  .shaped("pneumaticcraft:compressed_iron_gear", [" C ", "CNC", " C "], [
+      C: "pneumaticcraft:ingot_iron_compressed",
+      N: "minecraft:iron_nugget"
+  ])
+  .id("allthemods:pneumaticcraft/compressed_iron_gear")
 })

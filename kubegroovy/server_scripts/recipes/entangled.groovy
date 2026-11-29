@@ -14,7 +14,7 @@ $ServerEvents.recipes((allthemods) -> {
       E: "generatorgalore:ender_generator_8x",
       F: "alltheores:enderium_block",
       G: "allthecompressed:ender_pearl_block_2x",
-      H: 'productivebees:configurable_comb[productivebees:bee_type="productivebees:enderium"]',
+      H: "productivebees:configurable_comb[productivebees:bee_type=\"productivebees:enderium\"]",
       C: "rftoolspower:dimensionalcell_advanced"
   ])
   allthemods.shaped("entangled:item", [" EC", " UE", "U  "], [

@@ -10,48 +10,48 @@ $ServerEvents.recipes((allthemods) -> {
 
   if ($Platform.isLoaded("allthemodium") || $Platform.isLoaded("aether_ii")) {
     allthemods.replaceInput([id: "minecraft:bookshelf"], "#minecraft:planks",
-        $Ingredient.of("#minecraft:planks").except("#allthemods:planks_with_bookshelf"))
+      $Ingredient.of("#minecraft:planks").except("#allthemods:planks_with_bookshelf"))
   }
   if ($Platform.isLoaded("twilightforest") || $Platform.isLoaded("aether_ii")) {
     allthemods.replaceInput([id: "minecraft:chest"], "#minecraft:planks",
-        $Ingredient.of("#minecraft:planks").except("#allthemods:planks_with_chest"))
+      $Ingredient.of("#minecraft:planks").except("#allthemods:planks_with_chest"))
   }
   if ($Platform.isLoaded("twilightforest")) {
     allthemods.replaceInput([id: "minecraft:chiseled_bookshelf"], "#minecraft:planks",
-        $Ingredient.of("#minecraft:planks").except("#allthemods:planks_with_chiseled_bookshelf"))
+      $Ingredient.of("#minecraft:planks").except("#allthemods:planks_with_chiseled_bookshelf"))
     allthemods.replaceInput([id: "minecraft:trapped_chest"], "#c:chests/wooden",
-        $Ingredient.of("#c:chests/wooden").except("#c:chests/trapped").except("#allthemods:chests_with_trapped_chest"))
+      $Ingredient.of("#c:chests/wooden").except("#c:chests/trapped").except("#allthemods:chests_with_trapped_chest"))
   }
 
   allthemods.shaped(
-      $Item.of("minecraft:sculk", 1), // arg 1: output
-      ["OOO", "OOO", "OOO"],
-      [
-          O: "minecraft:echo_shard"
-      ]
+    $Item.of("minecraft:sculk", 1), // arg 1: output
+    ["OOO", "OOO", "OOO"],
+    [
+      O: "minecraft:echo_shard"
+    ]
   )
 
   allthemods.shaped(
-      $Item.of("minecraft:sculk_sensor", 1), // arg 1: output
-      ["   ", "VCV", "SSS"],
-      [
-          V: "minecraft:twisting_vines",
-          C: "minecraft:comparator",
-          S: "minecraft:sculk"
-      ]
+    $Item.of("minecraft:sculk_sensor", 1), // arg 1: output
+    ["   ", "VCV", "SSS"],
+    [
+      V: "minecraft:twisting_vines",
+      C: "minecraft:comparator",
+      S: "minecraft:sculk"
+    ]
   )
 
   def enchanting_apparatus = { output, pedestalItems, reagent, nbt, sourceCost, id ->
     def recipe = [
-        type            : "ars_nouveau:enchanting_apparatus",
-        keepNbtOfReagent: nbt,
-        pedestalItems   : [],
-        reagent         : [:],
-        result          : [
-            count: output.count ?: 1,
-            id   : output.item
-        ],
-        sourceCost      : sourceCost
+      type: "ars_nouveau:enchanting_apparatus",
+      keepNbtOfReagent: nbt,
+      pedestalItems: [],
+      reagent: [: ],
+      result: [
+        count: output.count ?: 1,
+        id: output.item
+      ],
+      sourceCost: sourceCost
     ]
 
     if (reagent.tag) {
@@ -61,7 +61,7 @@ $ServerEvents.recipes((allthemods) -> {
     }
 
     pedestalItems.forEach((input) -> {
-      def ingredients = [:]
+      def ingredients = [: ]
 
       if (input.tag) {
         ingredients.tag = input.tag
@@ -77,21 +77,21 @@ $ServerEvents.recipes((allthemods) -> {
 
   if ($Platform.isLoaded("ars_nouveau") && $Platform.isLoaded("deeperdarker")) {
     enchanting_apparatus(
-        [item: "minecraft:sculk_shrieker"],
-        [
-            [item: "minecraft:sculk_catalyst"],
-            [item: "minecraft:sculk"],
-            [item: "minecraft:sculk_catalyst"],
-            [item: "minecraft:sculk"],
-            [item: "minecraft:sculk_catalyst"],
-            [item: "minecraft:sculk"],
-            [item: "minecraft:sculk_catalyst"],
-            [item: "minecraft:sculk"]
-        ],
-        [item: "deeperdarker:heart_of_the_deep"],
-        false,
-        1000,
-        "sculk_shrieker"
+      [item: "minecraft:sculk_shrieker"],
+      [
+        [item: "minecraft:sculk_catalyst"],
+        [item: "minecraft:sculk"],
+        [item: "minecraft:sculk_catalyst"],
+        [item: "minecraft:sculk"],
+        [item: "minecraft:sculk_catalyst"],
+        [item: "minecraft:sculk"],
+        [item: "minecraft:sculk_catalyst"],
+        [item: "minecraft:sculk"]
+      ],
+      [item: "deeperdarker:heart_of_the_deep"],
+      false,
+      1000,
+      "sculk_shrieker"
     )
   }
 })

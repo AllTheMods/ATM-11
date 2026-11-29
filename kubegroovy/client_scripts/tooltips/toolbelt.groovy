@@ -9,6 +9,6 @@ package client_scripts.tooltips
 $ItemEvents.modifyTooltips((allthemods) -> {
   allthemods.add("toolbelt:belt", [
       $Text.of("§7Has it's own slot to be placed in"),
-      $Text.of('§7Check your Keybinds for "Open Belt Slot Inventory"')
+      $Text.of("§7Check your Keybinds for \"Open Belt Slot Inventory\"")
   ])
 })

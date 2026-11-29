@@ -7,7 +7,8 @@
 package server_scripts.tags
 
 $ServerEvents.tags("item", (allthemods) -> {
-  allthemods.add("allthemods:planks_with_bookshelf", ["aether_ii:skyroot_planks", "aether_ii:greatroot_planks", "aether_ii:wisproot_planks"])
+  allthemods.add("allthemods:planks_with_bookshelf", ["aether_ii:skyroot_planks", "aether_ii:greatroot_planks",
+      "aether_ii:wisproot_planks"])
   allthemods.add("allthemods:planks_with_crafting_table", "#aether_ii:planks_crafting")
   allthemods.add("allthemods:planks_with_chest", "#aether_ii:planks_crafting")
 

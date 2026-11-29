@@ -9,32 +9,32 @@ package startup_scripts.items
 $StartupEvents.registry("item") { allthemods ->
 
   def georeCat = [
-      'copper',
-      'iron',
-      'tin',
-      'gold',
-      'nickel',
-      'coal',
-      'zinc',
-      'lead',
-      'silver',
-      'redstone',
-      'lapis',
-      'osmium',
-      'quartz',
-      'aluminum',
-      'uraninite',
-	  'uranium',
-      'platinum',
-      'diamond',
-      'emerald',
-      'ancient_debris',
-      'allthemodium',
-      'vibranium',
-      'unobtainium'
+    "copper",
+    "iron",
+    "tin",
+    "gold",
+    "nickel",
+    "coal",
+    "zinc",
+    "lead",
+    "silver",
+    "redstone",
+    "lapis",
+    "osmium",
+    "quartz",
+    "aluminum",
+    "uraninite",
+    "uranium",
+    "platinum",
+    "diamond",
+    "emerald",
+    "ancient_debris",
+    "allthemodium",
+    "vibranium",
+    "unobtainium"
   ]
 
-  for (def mat : georeCat) {
+  for (def mat: georeCat) {
     allthemods.create("${mat}_catalyst").with {
       texture("geore:item/${mat}_shard")
       glow(true)
@@ -42,17 +42,17 @@ $StartupEvents.registry("item") { allthemods ->
     allthemods.addAlias("kubejs:${mat}_catalyst", "kubegroovy:${mat}_catalyst")
   }
 
-  allthemods.create('crystalline_wand').with {
-    displayName('Imperfect Crystalline Resonance Wand')
+  allthemods.create("crystalline_wand").with {
+    displayName("Imperfect Crystalline Resonance Wand")
     unstackable()
   }
   allthemods.addAlias("kubejs:crystalline_wand", "kubegroovy:crystalline_wand")
 
-  allthemods.create('perfected_crystalline_wand').with {
+  allthemods.create("perfected_crystalline_wand").with {
     glow(true)
-    texture('kubegroovy:item/crystalline_wand')
+    texture("kubegroovy:item/crystalline_wand")
     unstackable()
-    displayName('Perfected Crystalline Resonance Wand')
+    displayName("Perfected Crystalline Resonance Wand")
   }
   allthemods.addAlias("kubejs:perfected_crystalline_wand", "kubegroovy:perfected_crystalline_wand")
 }

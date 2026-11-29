@@ -15,10 +15,10 @@ $ServerEvents.recipes((allthemods) -> {
     sagMill([[item: "ae2:fluix_dust"]], "ae2:fluix_crystal", 2400)
     sagMill([[item: "ae2:sky_dust"]], "ae2:sky_stone_block", 2400)
     sagMill([[item: "ae2:ender_dust"]], "#c:ender_pearls", 2400)
-//      sagMill("#ae2:all_certus_quartz", 2400, [ item: "ae2:certus_quartz_dust", count: 1 ])
-//      sagMill("ae2:fluix_crystal", 2400, [ item: "ae2:fluix_dust", count: 1 ])
-//      sagMill("ae2:sky_stone_block", 2400, [ item: "ae2:sky_dust", count: 1 ])
-//      sagMill("#c:ender_pearls", 2400, [ item: "ae2:ender_dust", count: 1 ])
+    //      sagMill("#ae2:all_certus_quartz", 2400, [ item: "ae2:certus_quartz_dust", count: 1 ])
+    //      sagMill("ae2:fluix_crystal", 2400, [ item: "ae2:fluix_dust", count: 1 ])
+    //      sagMill("ae2:sky_stone_block", 2400, [ item: "ae2:sky_dust", count: 1 ])
+    //      sagMill("#c:ender_pearls", 2400, [ item: "ae2:ender_dust", count: 1 ])
   }
 
   if ($Platform.isLoaded("irons_spellbooks")) {
@@ -29,9 +29,12 @@ $ServerEvents.recipes((allthemods) -> {
     sagMill([[item: "2x actuallyadditions:black_quartz"]], "#c:ores/black_quartz", 2400)
   }
   if ($Platform.isLoaded("powah")) {
-    sagMill([[item: "2x powah:uraninite_raw"]], "#c:ores/uraninite_poor", 2400)//.id("enderio:kgy/powah_uraninite_raw_from_poor")
-    sagMill([[item: "4x powah:uraninite_raw"]], "#c:ores/uraninite_regular", 2400)//.id("enderio:kgy/powah_uraninite_raw_from_regular")
-    sagMill([[item: "6x powah:uraninite_raw"]], "#c:ores/uraninite_dense", 2400)//.id("enderio:kgy/powah_uraninite_raw_from_dense")
+    sagMill([[item: "2x powah:uraninite_raw"]], "#c:ores/uraninite_poor",
+      2400)//.id("enderio:kgy/powah_uraninite_raw_from_poor")
+    sagMill([[item: "4x powah:uraninite_raw"]], "#c:ores/uraninite_regular",
+      2400)//.id("enderio:kgy/powah_uraninite_raw_from_regular")
+    sagMill([[item: "6x powah:uraninite_raw"]], "#c:ores/uraninite_dense",
+      2400)//.id("enderio:kgy/powah_uraninite_raw_from_dense")
   }
   if ($Platform.isLoaded("silentgear")) {
     sagMill([[item: "3x silentgear:bort"]], "#c:ores/bort", 2400)

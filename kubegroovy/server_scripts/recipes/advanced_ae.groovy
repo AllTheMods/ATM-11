@@ -8,30 +8,30 @@ package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
   allthemods.replaceInput(
-      [id: "advanced_ae:quantum_helmet"],
-      "minecraft:netherite_helmet",
-      "allthemodium:unobtainium_helmet"
+    [id: "advanced_ae:quantum_helmet"],
+    "minecraft:netherite_helmet",
+    "allthemodium:unobtainium_helmet"
   )
   allthemods.replaceInput(
-      [id: "advanced_ae:quantum_chestplate"],
-      "minecraft:netherite_chestplate",
-      "allthemodium:unobtainium_chestplate"
+    [id: "advanced_ae:quantum_chestplate"],
+    "minecraft:netherite_chestplate",
+    "allthemodium:unobtainium_chestplate"
   )
   allthemods.replaceInput(
-      [id: "advanced_ae:quantum_leggings"],
-      "minecraft:netherite_leggings",
-      "allthemodium:unobtainium_leggings"
+    [id: "advanced_ae:quantum_leggings"],
+    "minecraft:netherite_leggings",
+    "allthemodium:unobtainium_leggings"
   )
   allthemods.replaceInput(
-      [id: "advanced_ae:quantum_boots"],
-      "minecraft:netherite_boots",
-      "allthemodium:unobtainium_boots"
+    [id: "advanced_ae:quantum_boots"],
+    "minecraft:netherite_boots",
+    "allthemodium:unobtainium_boots"
   )
 
   allthemods.replaceInput(
-      [id: "advanced_ae:strength_card"],
-      "minecraft:netherite_sword",
-      "allthemodium:vibranium_sword"
+    [id: "advanced_ae:strength_card"],
+    "minecraft:netherite_sword",
+    "allthemodium:vibranium_sword"
   )
 
   if ($Platform.isLoaded("ae2wtlib")) {

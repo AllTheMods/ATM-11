@@ -62,8 +62,8 @@ $ItemEvents.modifyTooltips((allthemods) -> {
   ])
   allthemods.add("/forbidden_arcanus:runic_[sd]/", [$Text.of("§7Spawns at the bottom of the world up to Y 2")])
   allthemods.add(
-      ["forbidden_arcanus:arcane_crystal_ore", "forbidden_arcanus:deepslate_arcane_crystal_ore"],
-      [$Text.of("§7Very rarely spawns between Y -40 and Y 14"), $Text.of("§7Most common at Y -13")]
+    ["forbidden_arcanus:arcane_crystal_ore", "forbidden_arcanus:deepslate_arcane_crystal_ore"],
+    [$Text.of("§7Very rarely spawns between Y -40 and Y 14"), $Text.of("§7Most common at Y -13")]
   )
   allthemods.add("forbidden_arcanus:artisan_relic", [
       $Text.of("§aFound in the Armorer, Toolsmith, or Weaponsmith villager buildings")

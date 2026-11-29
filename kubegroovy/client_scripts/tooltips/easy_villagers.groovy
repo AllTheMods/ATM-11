@@ -9,7 +9,7 @@ package client_scripts.tooltips
 $ItemEvents.modifyTooltips((allthemods) -> {
   // Easy Villagers
   allthemods.add(
-      ["easy_villagers:trader", "easy_villagers:auto_trader"],
-      [$Text.of("§aRight click with job site block to put it inside and allow trade restocking")]
+    ["easy_villagers:trader", "easy_villagers:auto_trader"],
+    [$Text.of("§aRight click with job site block to put it inside and allow trade restocking")]
   )
 })

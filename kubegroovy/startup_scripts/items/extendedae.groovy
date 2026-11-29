@@ -39,25 +39,25 @@ $StartupEvents.registry("item", (allthemods) -> {
 
   // Basic stone / terrain / misc cells
   [
-      dirt             : "minecraft:dirt",
-      moss             : "minecraft:moss_block",
-      andesite         : "minecraft:andesite",
-      diorite          : "minecraft:diorite",
-      granite          : "minecraft:granite",
-      tuff             : "minecraft:tuff",
-      gravel           : "minecraft:gravel",
-      sand             : "minecraft:sand",
-      red_sand         : "minecraft:red_sand",
-      end_stone        : "minecraft:end_stone",
-      netherrack       : "minecraft:netherrack",
-      clay             : "minecraft:clay",
-      blackstone       : "minecraft:blackstone",
-      basalt           : "minecraft:basalt",
-      calcite          : "minecraft:calcite",
-      cobbled_deepslate: "minecraft:cobbled_deepslate",
-      soul_sand        : "minecraft:soul_sand",
-      sky_stone        : "ae2:sky_stone_block",
-      ancient_stone    : "allthemodium:ancient_stone",
+    dirt: "minecraft:dirt",
+    moss: "minecraft:moss_block",
+    andesite: "minecraft:andesite",
+    diorite: "minecraft:diorite",
+    granite: "minecraft:granite",
+    tuff: "minecraft:tuff",
+    gravel: "minecraft:gravel",
+    sand: "minecraft:sand",
+    red_sand: "minecraft:red_sand",
+    end_stone: "minecraft:end_stone",
+    netherrack: "minecraft:netherrack",
+    clay: "minecraft:clay",
+    blackstone: "minecraft:blackstone",
+    basalt: "minecraft:basalt",
+    calcite: "minecraft:calcite",
+    cobbled_deepslate: "minecraft:cobbled_deepslate",
+    soul_sand: "minecraft:soul_sand",
+    sky_stone: "ae2:sky_stone_block",
+    ancient_stone: "allthemodium:ancient_stone"
   ].each { name, item ->
     registerItemCell(allthemods, "${name}_cell", item)
     allthemods.addAlias("kubejs:${name}_cell", "kubegroovy:${name}_cell")
@@ -71,7 +71,7 @@ $StartupEvents.registry("item", (allthemods) -> {
 
   // Dye cells (cell name is the color, item is <color>_dye)
   ["white", "light_gray", "gray", "black", "brown", "red", "orange", "yellow",
-   "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink"].each { color ->
+    "lime", "green", "cyan", "light_blue", "blue", "purple", "magenta", "pink"].each { color ->
     registerItemCell(allthemods, "${color}_cell", "minecraft:${color}_dye")
     allthemods.addAlias("kubejs:${color}_cell", "kubegroovy:${color}_cell")
   }

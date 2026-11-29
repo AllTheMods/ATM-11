@@ -11,7 +11,5 @@
       "role": "input"
     }
   ],
-  "unique": [
-    "higher_input"
-  ]
+  "unique": ["higher_input"]
 }

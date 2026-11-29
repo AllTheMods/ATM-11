@@ -10,23 +10,23 @@ import com.google.gson.JsonObject
 import net.minecraft.resources.Identifier
 import java.nio.file.Path
 
-$ServerEvents.generateData('after_mods') { event ->
-  def index = $JsonIO.readJson('kubegroovy/dynamic_data/index.json' as Object)
+$ServerEvents.generateData("after_mods") { event ->
+  def index = $JsonIO.readJson("kubegroovy/dynamic_data/index.json" as Object)
   if (index instanceof JsonObject indexObject) {
-    def entries = indexObject.getAsJsonArray('index')
+    def entries = indexObject.getAsJsonArray("index")
     if (entries == null) return
     for (int i = 0; i < entries.size(); i++) {
       def file = entries.get(i).asJsonPrimitive.asString
-      def slash = file.indexOf('/')
+      def slash = file.indexOf("/")
       if (slash < 0) continue
       def modId = file.substring(0, slash)
-      if (modId != 'atm' && !$Platform.isLoaded(modId)) continue
-      def rl = (modId + ':' + file.substring(slash + 1)) as Identifier
-      def data = $JsonIO.readJson(('kubegroovy/dynamic_data/' + file) as Path)
+      if (modId != "atm" && !$Platform.isLoaded(modId)) continue
+      def rl = (modId + ":" + file.substring(slash + 1)) as Identifier
+      def data = $JsonIO.readJson(("kubegroovy/dynamic_data/" + file) as Path)
       if (data == null || !data.isJsonObject()) continue
       def obj = data.getAsJsonObject()
-      if (rl.path.contains('tags/')) {
-        def values = obj.getAsJsonArray('values')
+      if (rl.path.contains("tags/")) {
+        def values = obj.getAsJsonArray("values")
         if (values != null) {
           def fixed = new JsonArray()
           def changed = false
@@ -34,15 +34,15 @@ $ServerEvents.generateData('after_mods') { event ->
             def value = values.get(j)
             if (value.isJsonPrimitive() && value.getAsJsonPrimitive().isString()) {
               def entry = new JsonObject()
-              entry.addProperty('id', value.getAsString())
-              entry.addProperty('required', false)
+              entry.addProperty("id", value.getAsString())
+              entry.addProperty("required", false)
               fixed.add(entry)
               changed = true
             } else {
               fixed.add(value)
             }
           }
-          if (changed) obj.add('values', fixed)
+          if (changed) obj.add("values", fixed)
         }
       }
       event.json(rl, data)

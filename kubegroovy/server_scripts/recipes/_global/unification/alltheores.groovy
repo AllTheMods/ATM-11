@@ -14,7 +14,8 @@ def UNITS = [
   "ingots/lead": ["railcraft:lead_ingot"],
   "ingots/nickel": ["oritech:nickel_ingot", "railcraft:nickel_ingot"],
   "ingots/platinum": ["oritech:platinum_ingot"],
-  "ingots/silver": ["iceandfire:silver_ingot", "occultism:silver_ingot", "railcraft:silver_ingot", "silentgems:silver_ingot"],
+  "ingots/silver": ["iceandfire:silver_ingot", "occultism:silver_ingot", "railcraft:silver_ingot",
+    "silentgems:silver_ingot"],
   "ingots/steel": ["energizedpower:steel_ingot", "mffs:steel_ingot", "oritech:steel_ingot", "railcraft:steel_ingot"],
   "ingots/tin": ["energizedpower:tin_ingot", "railcraft:tin_ingot"],
   "ingots/zinc": ["railcraft:zinc_ingot"],
@@ -24,19 +25,23 @@ def UNITS = [
   "nuggets/lead": ["railcraft:lead_nugget"],
   "nuggets/nickel": ["oritech:nickel_nugget", "railcraft:nickel_nugget"],
   "nuggets/platinum": ["oritech:platinum_nugget"],
-  "nuggets/silver": ["iceandfire:silver_nugget", "occultism:silver_nugget", "railcraft:silver_nugget", "silentgems:silver_nugget"],
+  "nuggets/silver": ["iceandfire:silver_nugget", "occultism:silver_nugget", "railcraft:silver_nugget",
+    "silentgems:silver_nugget"],
   "nuggets/steel": ["energizedpower:steel_nugget", "railcraft:steel_nugget"],
   "nuggets/tin": ["energizedpower:tin_nugget", "railcraft:tin_nugget"],
   "nuggets/zinc": ["railcraft:zinc_nugget"],
   "dusts/aluminum": ["neovitae:aluminum_dust"],
   "dusts/cinnabar": ["neovitae:cinnabar_dust"],
-  "dusts/copper": ["enderio:powdered_copper", "energizedpower:copper_dust", "neovitae:copper_dust", "occultism:copper_dust", "oritech:copper_dust"],
+  "dusts/copper": ["enderio:powdered_copper", "energizedpower:copper_dust", "neovitae:copper_dust",
+    "occultism:copper_dust", "oritech:copper_dust"],
   "dusts/diamond": ["neovitae:diamond_dust"],
   "dusts/electrum": ["oritech:electrum_dust"],
   "dusts/fluorite": ["neovitae:fluorite_dust"],
-  "dusts/gold": ["enderio:powdered_gold", "energizedpower:gold_dust", "neovitae:gold_dust", "occultism:gold_dust", "oritech:gold_dust"],
+  "dusts/gold": ["enderio:powdered_gold", "energizedpower:gold_dust", "neovitae:gold_dust", "occultism:gold_dust",
+    "oritech:gold_dust"],
   "dusts/iridium": ["neovitae:iridium_dust"],
-  "dusts/iron": ["enderio:powdered_iron", "energizedpower:iron_dust", "neovitae:iron_dust", "occultism:iron_dust", "oritech:iron_dust"],
+  "dusts/iron": ["enderio:powdered_iron", "energizedpower:iron_dust", "neovitae:iron_dust", "occultism:iron_dust",
+    "oritech:iron_dust"],
   "dusts/lead": ["neovitae:lead_dust"],
   "dusts/netherite": ["occultism:netherite_dust"],
   "dusts/nickel": ["neovitae:nickel_dust", "oritech:nickel_dust"],
@@ -103,11 +108,13 @@ def UNITS = [
   "storage_blocks/raw_uranium": ["oritech:raw_uranium_block"],
   "storage_blocks/ruby": ["silentgems:ruby_block"],
   "storage_blocks/sapphire": ["iceandfire:sapphire_block", "silentgems:sapphire_block"],
-  "storage_blocks/silver": ["iceandfire:silver_block", "occultism:silver_block", "railcraft:silver_block", "silentgems:silver_block"],
+  "storage_blocks/silver": ["iceandfire:silver_block", "occultism:silver_block", "railcraft:silver_block",
+    "silentgems:silver_block"],
   "storage_blocks/steel": ["energizedpower:steel_block", "oritech:steel", "railcraft:steel_block"],
   "storage_blocks/tin": ["energizedpower:tin_block", "railcraft:tin_block"],
   "storage_blocks/zinc": ["railcraft:zinc_block"],
-  "silicon": ["enderio:silicon", "energizedpower:silicon", "oritech:silicon", "refinedstorage:silicon", "stellaris:silicon"],
+  "silicon": ["enderio:silicon", "energizedpower:silicon", "oritech:silicon", "refinedstorage:silicon",
+    "stellaris:silicon"],
   "storage_blocks/silicon": ["energizedpower:silicon_block", "oritech:silicon_block"],
   "gems/topaz": ["irons_jewelry:topaz", "silentgems:topaz"],
   "storage_blocks/topaz": ["silentgems:topaz_block"]
@@ -136,8 +143,8 @@ $ServerEvents.recipes((allthemods) -> {
     }
   }
 
-  Map<String, String> toTarget = [:]
-  Map<String, String> toTag = [:]
+  Map<String, String> toTarget = [: ]
+  Map<String, String> toTag = [: ]
   UNITS.each { String tag, List<String> strays ->
     def unified = target(tag)
     toTag[unified] = "#c:${tag}".toString()
@@ -151,8 +158,8 @@ $ServerEvents.recipes((allthemods) -> {
       element.each { changed |= outputs(it) }
     } else if (element.isJsonObject()) {
       element.keySet().toList().each { String name ->
-		if (name == "neoforge:conditions") return
-		def value = element.get(name)
+        if (name == "neoforge:conditions") return
+        def value = element.get(name)
         if (value.isJsonPrimitive()) {
           def text = value.asString
           if (name in ["id", "result", "icon", "item"] && toTarget.containsKey(text)) {
@@ -493,7 +500,7 @@ $ServerEvents.recipes((allthemods) -> {
 
   if ($Platform.isLoaded("mysticalagriculture")) {
     allthemods.shaped("8x ae2:silicon", ["EEE"], [E: "mysticalagriculture:silicon_essence"])
-        .id("mysticalagriculture:essence/common/silicon")
+    .id("mysticalagriculture:essence/common/silicon")
   }
 
   allthemods.forEachRecipe(ids.collect { [id: it] }, (recipe) -> {

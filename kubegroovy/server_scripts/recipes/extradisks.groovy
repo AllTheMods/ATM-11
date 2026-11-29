@@ -7,8 +7,8 @@
 package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
-  allthemods.remove([id: $Utils.regex(/extradisks:blocks\/infinite_.*/)])
-  allthemods.remove([id: $Utils.regex(/extradisks:disk\/shaped\/infinite_.*/)])
-  allthemods.remove([id: $Utils.regex(/extradisks:disk\/shapeless\/infinite_.*/)])
-  allthemods.remove([id: $Utils.regex(/extradisks:part\/infinite_.*/)])
+  allthemods.remove([id: $Utils.regex(/extradisks: blocks\/infinite_.*/)])
+  allthemods.remove([id: $Utils.regex(/extradisks: disk\/shaped\/infinite_.*/)])
+  allthemods.remove([id: $Utils.regex(/extradisks: disk\/shapeless\/infinite_.*/)])
+  allthemods.remove([id: $Utils.regex(/extradisks: part\/infinite_.*/)])
 })

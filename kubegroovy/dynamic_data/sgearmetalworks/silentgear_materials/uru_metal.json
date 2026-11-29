@@ -3,12 +3,7 @@
   "parent": "silentgear:empty",
   "crafting": {
     "can_salvage": false,
-    "categories": [
-      "metal",
-      "endgame",
-      "casting",
-      "infusing"
-    ],
+    "categories": ["metal", "endgame", "casting", "infusing"],
     "gear_type_blacklist": [],
     "ingredient": "#c:ingots/uru_metal",
     "part_substitutes": {}

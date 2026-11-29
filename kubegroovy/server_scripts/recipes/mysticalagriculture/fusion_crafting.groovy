@@ -10,8 +10,8 @@ $ServerEvents.recipes((allthemods) -> {
   // essence crafting for custom seeds
   def essenceCircle = { result, essenceType ->
     allthemods
-        .shaped(result, ["aaa", "a a", "aaa"], [a: "mysticalagriculture:${essenceType}_essence"])
-        .id("kubejs:mysticalagriculture/${essenceType}_essence_crafting")
+    .shaped(result, ["aaa", "a a", "aaa"], [a: "mysticalagriculture:${essenceType}_essence"])
+    .id("kubejs:mysticalagriculture/${essenceType}_essence_crafting")
   }
 
   if ($Platform.isLoaded("xycraft_world")) {

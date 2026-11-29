@@ -7,5 +7,6 @@
 package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
-  allthemods.shaped("2x stellaris:iron_pillar", ["P", "P"], [P: "stellaris:iron_plating_block"]).id("stellaris:iron_pillar")
+  allthemods.shaped("2x stellaris:iron_pillar", ["P", "P"],
+    [P: "stellaris:iron_plating_block"]).id("stellaris:iron_pillar")
 })

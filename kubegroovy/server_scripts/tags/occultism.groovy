@@ -24,7 +24,7 @@ $ServerEvents.tags("block", (allthemods) -> {
       "ae2:quartz_vibrant_glass",
       "occultism:otherstone_pedestal",
       "ae2:not_so_mysterious_cube",
-      "ae2:dense_energy_cell",
+      "ae2:dense_energy_cell"
   ])
 })
 
@@ -46,7 +46,7 @@ $ServerEvents.tags("item", (allthemods) -> {
       "ae2:quartz_vibrant_glass",
       "occultism:otherstone_pedestal",
       "ae2:not_so_mysterious_cube",
-      "ae2:dense_energy_cell",
+      "ae2:dense_energy_cell"
   ])
 })
 
@@ -55,6 +55,6 @@ $ServerEvents.tags("entity_type", (allthemods) -> {
   allthemods.add("occultism:deny_list_fracture_soul", [
       "iceandfire:fire_dragon",
       "iceandfire:ice_dragon",
-      "iceandfire:lightning_dragon",
+      "iceandfire:lightning_dragon"
   ])
 })

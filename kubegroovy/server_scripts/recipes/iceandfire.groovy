@@ -13,8 +13,8 @@ $ServerEvents.recipes((allthemods) -> {
 
   // To avoid conflicts with the Utrem Jar's recipe
   allthemods.replaceInput(
-      [id: "iceandfire:jar_empty"],
-      "#minecraft:planks",
-      $Ingredient.of(["allthemodium:demonic_planks", "allthemodium:soul_planks", "allthemodium:ancient_planks"])
+    [id: "iceandfire:jar_empty"],
+    "#minecraft:planks",
+    $Ingredient.of(["allthemodium:demonic_planks", "allthemodium:soul_planks", "allthemodium:ancient_planks"])
   )
 })

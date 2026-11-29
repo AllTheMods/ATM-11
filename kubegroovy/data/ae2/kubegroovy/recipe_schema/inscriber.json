@@ -12,10 +12,10 @@
     },
     {
       "name": "mode",
-	  "type": {
-	    "type": "enum",
-	    "enum": "appeng.recipes.handlers.InscriberProcessType"
-	  },
+      "type": {
+        "type": "enum",
+        "enum": "appeng.recipes.handlers.InscriberProcessType"
+      },
       "optional": "inscribe",
       "always_write": true
     }

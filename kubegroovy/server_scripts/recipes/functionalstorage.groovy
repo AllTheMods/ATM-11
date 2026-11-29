@@ -10,7 +10,8 @@ import net.minecraft.world.item.ItemStackTemplate
 
 $ServerEvents.recipes((allthemods) -> {
   def compacting = { LowerItem, HigherItem ->
-    allthemods.recipes.functionalstorageCustomCompacting(LowerItem as ItemStackTemplate, HigherItem as ItemStackTemplate)
+    allthemods.recipes.functionalstorageCustomCompacting(LowerItem as ItemStackTemplate,
+      HigherItem as ItemStackTemplate)
   }
   compacting("8x utilitarian:tiny_charcoal", "minecraft:charcoal")
   compacting("8x utilitarian:tiny_coal", "minecraft:coal")

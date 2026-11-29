@@ -11,29 +11,29 @@ import net.minecraft.world.item.crafting.Ingredient
 $ServerEvents.recipes((event) -> {
   def incubation = { String output, sulfur ->
     event.recipes.theurgyIncubation([
-        type : "theurgy:item",
+        type: "theurgy:item",
         count: 1,
-        id   : output
-    ],
-        "theurgy:mercury_shard",
-        "theurgy:alchemical_salt_mineral",
-        sulfur as Ingredient,
-        100
-    ).id("theurgy:kgy/incubation/" + output.replace(':', '_'))
-//      def json = [
-//          type    : "theurgy:incubation",
-//          category: "misc",
-//          mercury : "theurgy:mercury_shard",
-//          result  : [
-//              type : "theurgy:item",
-//              count: 1,
-//              id   : output
-//          ],
-//          salt    : "theurgy:alchemical_salt_mineral",
-//          sulfur  : sulfur,
-//          time    : 100
-//      ]
-//      event.custom(json)
+        id: output
+      ],
+      "theurgy:mercury_shard",
+      "theurgy:alchemical_salt_mineral",
+      sulfur as Ingredient,
+      100
+    ).id("theurgy:kgy/incubation/" + output.replace(":", "_"))
+    //      def json = [
+    //          type    : "theurgy:incubation",
+    //          category: "misc",
+    //          mercury : "theurgy:mercury_shard",
+    //          result  : [
+    //              type : "theurgy:item",
+    //              count: 1,
+    //              id   : output
+    //          ],
+    //          salt    : "theurgy:alchemical_salt_mineral",
+    //          sulfur  : sulfur,
+    //          time    : 100
+    //      ]
+    //      event.custom(json)
   }
 
   if ($Platform.isLoaded("forbidden_arcanus")) {

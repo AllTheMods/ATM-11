@@ -21,7 +21,7 @@
     },
     {
       "name": "sound",
-      "type": {"type": "registry_element","registry": "minecraft:sound_event"},
+      "type": { "type": "registry_element", "registry": "minecraft:sound_event" },
       "default_optional": true
     }
   ],

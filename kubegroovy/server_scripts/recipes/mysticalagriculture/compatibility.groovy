@@ -15,74 +15,74 @@ import net.neoforged.bus.api.EventPriority
 
 // ingots to be switched to tags
 def ingots = [
-    [resource: "aluminum", essence: "prudentium"],
-    [resource: "copper", essence: "tertium"],
-    [resource: "iron", essence: "tertium"],
-    [resource: "zinc", essence: "tertium"],
-    [resource: "silver", essence: "tertium"],
-    [resource: "lead", essence: "tertium"],
-    // [resource: 'brass', essence: 'tertium'],
-    // [resource: 'bronze', essence: 'tertium'],
-    [resource: "tin", essence: "tertium"],
-    [resource: "nickel", essence: "imperium"],
-    [resource: "uranium", essence: "imperium"],
-    [resource: "gold", essence: "imperium"],
-    [resource: "osmium", essence: "imperium"],
-    // [resource: 'invar', essence: 'imperium'],
-    [resource: "iridium", essence: "supremium"],
-    [resource: "platinum", essence: "supremium"]
+  [resource: "aluminum", essence: "prudentium"],
+  [resource: "copper", essence: "tertium"],
+  [resource: "iron", essence: "tertium"],
+  [resource: "zinc", essence: "tertium"],
+  [resource: "silver", essence: "tertium"],
+  [resource: "lead", essence: "tertium"],
+  // [resource: 'brass', essence: 'tertium'],
+  // [resource: 'bronze', essence: 'tertium'],
+  [resource: "tin", essence: "tertium"],
+  [resource: "nickel", essence: "imperium"],
+  [resource: "uranium", essence: "imperium"],
+  [resource: "gold", essence: "imperium"],
+  [resource: "osmium", essence: "imperium"],
+  // [resource: 'invar', essence: 'imperium'],
+  [resource: "iridium", essence: "supremium"],
+  [resource: "platinum", essence: "supremium"]
 ]
 
 // resources to use blocks instead of ingots
 def useBlocks = [
-    [resource: "steel", essence: "imperium"],
-    [resource: "bronze", essence: "tertium"],
-    [resource: "brass", essence: "tertium", block: "alltheores:brass_block"],
-    [resource: "nitro_crystal", essence: "insanium"],
-    [resource: "spirited_crystal", essence: "supremium"],
-    [resource: "niotic_crystal", essence: "supremium"],
-    [resource: "blazing_crystal", essence: "imperium"],
-    [resource: "energized_steel", essence: "imperium"],
-    [resource: "certus_quartz", essence: "tertium", block: "ae2:quartz_block"],
-    [resource: "fluix", essence: "imperium", block: "ae2:fluix_block"],
-    [resource: "soularium", essence: "imperium"],
-    [resource: "conductive_alloy", essence: "tertium"],
-    [resource: "copper_alloy", essence: "tertium"],
-    [resource: "end_steel", essence: "supremium"],
-    [resource: "redstone_alloy", essence: "tertium"],
-    [resource: "vibrant_alloy", essence: "supremium"],
-    [resource: "dark_steel", essence: "imperium"],
-    [resource: "pulsating_alloy", essence: "imperium"],
-    [resource: "energetic_alloy", essence: "imperium"],
-    [resource: "refined_glowstone", essence: "imperium", block: "mekanism:block_refined_glowstone"],
-    [resource: "refined_obsidian", essence: "imperium", block: "mekanism:block_refined_obsidian"],
-    [resource: "constantan", essence: "imperium"],
-    [resource: "cyanite", essence: "supremium", block: "bigreactors:cyanite_block"],
-    [resource: "graphite", essence: "tertium", block: "bigreactors:graphite_block"],
-    [resource: "compressed_iron", essence: "imperium"],
-    [resource: "electrum", essence: "imperium"],
-    [resource: "invar", essence: "imperium"]
+  [resource: "steel", essence: "imperium"],
+  [resource: "bronze", essence: "tertium"],
+  [resource: "brass", essence: "tertium", block: "alltheores:brass_block"],
+  [resource: "nitro_crystal", essence: "insanium"],
+  [resource: "spirited_crystal", essence: "supremium"],
+  [resource: "niotic_crystal", essence: "supremium"],
+  [resource: "blazing_crystal", essence: "imperium"],
+  [resource: "energized_steel", essence: "imperium"],
+  [resource: "certus_quartz", essence: "tertium", block: "ae2:quartz_block"],
+  [resource: "fluix", essence: "imperium", block: "ae2:fluix_block"],
+  [resource: "soularium", essence: "imperium"],
+  [resource: "conductive_alloy", essence: "tertium"],
+  [resource: "copper_alloy", essence: "tertium"],
+  [resource: "end_steel", essence: "supremium"],
+  [resource: "redstone_alloy", essence: "tertium"],
+  [resource: "vibrant_alloy", essence: "supremium"],
+  [resource: "dark_steel", essence: "imperium"],
+  [resource: "pulsating_alloy", essence: "imperium"],
+  [resource: "energetic_alloy", essence: "imperium"],
+  [resource: "refined_glowstone", essence: "imperium", block: "mekanism:block_refined_glowstone"],
+  [resource: "refined_obsidian", essence: "imperium", block: "mekanism:block_refined_obsidian"],
+  [resource: "constantan", essence: "imperium"],
+  [resource: "cyanite", essence: "supremium", block: "bigreactors:cyanite_block"],
+  [resource: "graphite", essence: "tertium", block: "bigreactors:graphite_block"],
+  [resource: "compressed_iron", essence: "imperium"],
+  [resource: "electrum", essence: "imperium"],
+  [resource: "invar", essence: "imperium"]
 ]
 
 // dusts to be switched to tags
 def dusts = [
-    [resource: "sulfur", essence: "prudentium"],
-    [resource: "saltpeter", essence: "prudentium"]
+  [resource: "sulfur", essence: "prudentium"],
+  [resource: "saltpeter", essence: "prudentium"]
 ]
 
 // gems to be switched to tags
 def gems = [
-    [resource: "quartz", essence: "tertium", seed: "nether_quartz"],
-    [resource: "fluorite", essence: "imperium", seed: null],
-    [resource: "peridot", essence: "imperium", seed: null],
-    [resource: "ruby", essence: "imperium", seed: null],
-    [resource: "sapphire", essence: "imperium", seed: null]
+  [resource: "quartz", essence: "tertium", seed: "nether_quartz"],
+  [resource: "fluorite", essence: "imperium", seed: null],
+  [resource: "peridot", essence: "imperium", seed: null],
+  [resource: "ruby", essence: "imperium", seed: null],
+  [resource: "sapphire", essence: "imperium", seed: null]
 ]
 
 // ingredients in a different format to use tags
 def different = [
-    [tag: "minecraft:logs", essence: "inferium", seed: "wood"],
-    [tag: "c:silicon", essence: "prudentium", seed: "silicon"]
+  [tag: "minecraft:logs", essence: "inferium", seed: "wood"],
+  [tag: "c:silicon", essence: "prudentium", seed: "silicon"]
 ]
 
 $ServerEvents.recipes((allthemods) -> {
@@ -112,7 +112,8 @@ $ServerEvents.recipes((allthemods) -> {
     }
 
     //console.log("Checking recipe output for \"${recipeSeed}\"")
-    allthemods.forEachRecipe([type: "mysticalagriculture:infusion", output: recipeSeed as ItemStack] as RecipeFilter, r -> {
+    allthemods.forEachRecipe([type: "mysticalagriculture:infusion", output: recipeSeed as ItemStack] as RecipeFilter,
+      r -> {
       console.log("Removing recipe: \"${r.id}\"")
       r.remove()
     })
@@ -195,7 +196,7 @@ $NativeEvents.onEvent(EventPriority.HIGH, RecipeManagerLoadingEvent) {event ->
   seeds.addAll(useBlocks.collect { it.get("resource")})
   seeds.addAll(different.collect { it.get("seed")})
   seeds = new HashSet(seeds)
-  for (var crop :CropRegistry.getInstance().getCrops()) {
+  for (var crop: CropRegistry.getInstance().getCrops()) {
     if (seeds.contains(crop.name)) {
       console.log("Disabling seed infusion recipe for crop \"${crop.name}\"")
       crop.getRecipeConfig().setSeedInfusionRecipeEnabled(false)

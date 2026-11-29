@@ -10,29 +10,29 @@ $ItemEvents.modifyTooltips((allthemods) -> {
   // Apotheosis Gateway Warning
   if ($Platform.isLoaded("twilightforest")) {
     allthemods.add(
-        [
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/frontier"]',
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/ascent"]',
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/summit"]',
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/pinnacle"]'
-        ],
-        [
-            $Text.of("§cWARNING: Will implode at wave 3 outside of the following dimensions:"),
-            $Text.of("§cOverworld, The Nether, The End, The Twilight Forest")
-        ]
+      [
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/frontier\"]",
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/ascent\"]",
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/summit\"]",
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/pinnacle\"]"
+      ],
+      [
+        $Text.of("§cWARNING: Will implode at wave 3 outside of the following dimensions:"),
+        $Text.of("§cOverworld, The Nether, The End, The Twilight Forest")
+      ]
     )
   } else {
     allthemods.add(
-        [
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/frontier"]',
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/ascent"]',
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/summit"]',
-            'gateways:gate_pearl[gateways:gateway="apotheosis:tiered/pinnacle"]'
-        ],
-        [
-            $Text.of("§cWARNING: Will implode at wave 3 outside of the following dimensions:"),
-            $Text.of("§cOverworld, The Nether, The End")
-        ]
+      [
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/frontier\"]",
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/ascent\"]",
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/summit\"]",
+        "gateways:gate_pearl[gateways:gateway=\"apotheosis:tiered/pinnacle\"]"
+      ],
+      [
+        $Text.of("§cWARNING: Will implode at wave 3 outside of the following dimensions:"),
+        $Text.of("§cOverworld, The Nether, The End")
+      ]
     )
   }
 })

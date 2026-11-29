@@ -7,8 +7,9 @@
 package server_scripts.recipes
 
 $ServerEvents.recipes((allthemods) -> {
-  def ownPlanter = ["acacia", "bamboo", "birch", "cherry", "crimson", "dark_oak", "jungle", "mangrove", "pale_oak", "spruce", "warped"]
-      .collect { "minecraft:${it}_planks".toString() }
+  def ownPlanter = ["acacia", "bamboo", "birch", "cherry", "crimson", "dark_oak", "jungle", "mangrove", "pale_oak",
+    "spruce", "warped"]
+  .collect { "minecraft:${it}_planks".toString() }
   allthemods.replaceInput([id: "agritechevolved:zzz_basic_planter_from_any_wood"], "#minecraft:planks",
-      $Ingredient.of("#minecraft:planks").except($Ingredient.of(ownPlanter)))
+    $Ingredient.of("#minecraft:planks").except($Ingredient.of(ownPlanter)))
 })

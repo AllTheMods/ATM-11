@@ -20,7 +20,5 @@
       "type": "long"
     }
   ],
-  "unique": [
-    "result"
-  ]
+  "unique": ["result"]
 }

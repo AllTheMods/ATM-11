@@ -14,5 +14,5 @@ $ServerEvents.recipes((allthemods) -> {
 
   allthemods.remove([id: "minecraft:yellow_bioshroom_from_tall_yellow_bioshroom"])
   allthemods.replaceInput([id: "minecraft:bamboo_planks"], "#minecraft:bamboo_blocks",
-      $Ingredient.of("#minecraft:bamboo_blocks").except("#regions_unexplored:bamboo_logs"))
+    $Ingredient.of("#minecraft:bamboo_blocks").except("#regions_unexplored:bamboo_logs"))
 })

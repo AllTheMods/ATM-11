@@ -12,15 +12,15 @@ $ServerEvents.recipes((allthemods) -> {
     def fluidStack = $Fluid.of(input)
     def itemStack = $Item.of(output)
     allthemods.custom([
-        type       : "integrateddynamics:drying_basin",
+        type: "integrateddynamics:drying_basin",
         input_fluid: [
-            id    : fluidStack.id,
-            amount: fluidStack.amount
+          id: fluidStack.id,
+          amount: fluidStack.amount
         ],
-        duration   : duration,
+        duration: duration,
         output_item: [
-            id   : itemStack.id,
-            count: itemStack.count
+          id: itemStack.id,
+          count: itemStack.count
         ]
     ])
   }
@@ -29,15 +29,15 @@ $ServerEvents.recipes((allthemods) -> {
     def fluidStack = $Fluid.of(input)
     def itemStack = $Item.of(output)
     allthemods.custom([
-        type       : "integrateddynamics:mechanical_drying_basin",
+        type: "integrateddynamics:mechanical_drying_basin",
         input_fluid: [
-            id    : fluidStack.id,
-            amount: fluidStack.amount
+          id: fluidStack.id,
+          amount: fluidStack.amount
         ],
-        duration   : duration ?: 30,
+        duration: duration ?: 30,
         output_item: [
-            id   : itemStack.id,
-            count: itemStack.count
+          id: itemStack.id,
+          count: itemStack.count
         ]
     ])
   }

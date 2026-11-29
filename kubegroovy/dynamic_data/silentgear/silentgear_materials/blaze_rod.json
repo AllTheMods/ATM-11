@@ -3,9 +3,7 @@
   "parent": "silentgear:empty",
   "crafting": {
     "can_salvage": true,
-    "categories": [
-      "metal"
-    ],
+    "categories": ["metal"],
     "gear_type_blacklist": [],
     "part_substitutes": {
       "silentgear:rod": "#c:rods/blaze"

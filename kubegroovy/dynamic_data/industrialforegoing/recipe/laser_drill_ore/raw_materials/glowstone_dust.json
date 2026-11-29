@@ -15,13 +15,13 @@
   "rarity": [
     {
       "biome_filter": {
-          "blacklist": [],
-          "whitelist": ["atm10:vibranium_spawnable"]
-        },
-        "dimension_filter": {
-          "blacklist": [],
-          "whitelist": []
-        },
+        "blacklist": [],
+        "whitelist": ["atm10:vibranium_spawnable"]
+      },
+      "dimension_filter": {
+        "blacklist": [],
+        "whitelist": []
+      },
       "depth_min": 100,
       "depth_max": 123,
       "weight": 99

@@ -9,7 +9,7 @@ package client_scripts.tooltips
 $ItemEvents.modifyTooltips((allthemods) -> {
   // Eternal Starlight
   allthemods.add(
-      'eternal_starlight:loot_bag[eternal_starlight:loot_table="eternal_starlight:bosses/lunar_monstrosity"]',
-      [$Text.of('This loot bag is from the \"Lunar Monstrosity\".')]
+    "eternal_starlight:loot_bag[eternal_starlight:loot_table=\"eternal_starlight:bosses/lunar_monstrosity\"]",
+    [$Text.of("This loot bag is from the \"Lunar Monstrosity\".")]
   )
 })

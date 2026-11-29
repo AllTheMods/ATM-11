@@ -11,11 +11,11 @@ if ($Platform.isLoaded("justdirethings")) {
     // ID Squeezers
     if ($Platform.isLoaded("integrateddynamics")) {
       allthemods.recipes
-          .integrateddynamicsSqueezer("mysticalagriculture:experience_droplet")
-          .outputFluid("250x justdirethings:xp_fluid_source").id("integrateddynamics:kgy/squeezer/experience_droplet")
+      .integrateddynamicsSqueezer("mysticalagriculture:experience_droplet")
+      .outputFluid("250x justdirethings:xp_fluid_source").id("integrateddynamics:kgy/squeezer/experience_droplet")
       allthemods.recipes
-          .integrateddynamicsMechanicalSqueezer("mysticalagriculture:experience_droplet", 20)
-          .outputFluid("250x justdirethings:xp_fluid_source").id("integrateddynamics:kgy/mechanical_squeezer/experience_droplet")
+      .integrateddynamicsMechanicalSqueezer("mysticalagriculture:experience_droplet", 20)
+      .outputFluid("250x justdirethings:xp_fluid_source").id("integrateddynamics:kgy/mechanical_squeezer/experience_droplet")
     }
   })
 }

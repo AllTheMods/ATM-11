@@ -10,97 +10,97 @@ $ServerEvents.recipes((allthemods) -> {
   if ($Platform.isLoaded("herbsandharvest")) {
     // Saplings
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:avocado_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:avocado_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:cherry_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:cherry_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:lemon_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:lemon_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:lime_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:lime_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:orange_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:orange_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:peach_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:peach_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:pear_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:pear_fruit_sapling"
         ]
     ])
 
     allthemods.custom([
-        type    : "farmingforblockheads:market",
+        type: "farmingforblockheads:market",
         category: "farmingforblockheads:saplings",
-        preset  : "herbsandharvest:saplings",
-        result  : [
-            count: 1,
-            item : "herbsandharvest:plum_fruit_sapling"
+        preset: "herbsandharvest:saplings",
+        result: [
+          count: 1,
+          item: "herbsandharvest:plum_fruit_sapling"
         ]
     ])
   }
 
   if ($Platform.isLoaded("silentgear")) {
     allthemods.recipes
-        .farmingforblockheadsMarket(
-            "silentgear:fluffy_seeds",
-            "selling.seed_crops.silentgear.fluffy_seeds"
-        ).category("farmingforblockheads:seeds")
+    .farmingforblockheadsMarket(
+      "silentgear:fluffy_seeds",
+      "selling.seed_crops.silentgear.fluffy_seeds"
+    ).category("farmingforblockheads:seeds")
 
     allthemods.recipes
-        .farmingforblockheadsMarket(
-            "silentgear:flax_seeds",
-            "selling.seed_crops.silentgear.flax_seeds"
-        ).category("farmingforblockheads:seeds")
+    .farmingforblockheadsMarket(
+      "silentgear:flax_seeds",
+      "selling.seed_crops.silentgear.flax_seeds"
+    ).category("farmingforblockheads:seeds")
   }
 })

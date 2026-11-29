@@ -26,7 +26,5 @@
       "optional": false
     }
   ],
-  "unique": [
-    "result"
-  ]
+  "unique": ["result"]
 }
