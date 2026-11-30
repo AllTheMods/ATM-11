@@ -14,6 +14,9 @@ $ServerEvents.recipes((allthemods) -> {
 
   allthemods.remove([id: "utilitarian:tiny_fuel/coal"])
   allthemods.remove([id: "utilitarian:tiny_fuel/charcoal"])
+  if ($Platform.isLoaded("dyenamicsandfriends")) {
+    allthemods.remove([id: "utilitarian:utility/green_dye"])
+  }
 
   def colours = ["white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
     "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"]

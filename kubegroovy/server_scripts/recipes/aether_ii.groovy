@@ -10,18 +10,22 @@ $ServerEvents.recipes((allthemods) -> {
   def colours = ["white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
     "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"]
   def without = { String tag, items -> $Ingredient.of(tag).except($Ingredient.of(items)) }
-  def ids = { Closure<String> id -> colours.collect { [id: id(it).toString()] } }
+  def ids = { Closure<String> id, List<String> names = colours -> names.collect { [id: id(it).toString()] } }
+  def wool = without("#minecraft:wool", ["aether_ii:cloudwool"] + colours.collect { "aether_ii:${it}_cloudwool".toString() })
+  def carpets = without("#minecraft:wool_carpets",
+    ["aether_ii:cloudwool_carpet"] + colours.collect { "aether_ii:${it}_cloudwool_carpet".toString() })
 
-  allthemods.replaceInput(ids { "minecraft:dye_${it}_wool" }, "#minecraft:wool",
-    without("#minecraft:wool", ["aether_ii:cloudwool"] + colours.collect { "aether_ii:${it}_cloudwool".toString() }))
-  allthemods.replaceInput(ids { "minecraft:dye_${it}_carpet" }, "#minecraft:wool_carpets",
-    without("#minecraft:wool_carpets",
-      ["aether_ii:cloudwool_carpet"] + colours.collect { "aether_ii:${it}_cloudwool_carpet".toString() }))
+  allthemods.replaceInput(ids { "minecraft:dye_${it}_wool" }, "#minecraft:wool", wool)
+  allthemods.replaceInput(ids { "minecraft:dye_${it}_carpet" }, "#minecraft:wool_carpets", carpets)
   allthemods.replaceInput(ids { "minecraft:dye_${it}_bed" }, "#minecraft:beds",
     without("#minecraft:beds", ["aether_ii:skyroot_bed",
         "aether_ii:cloudwool_bedroll"] + colours.collect { "aether_ii:${it}_skyroot_bed".toString() }))
-  allthemods.replaceInput(ids { "aether_ii:dyed_${it}_arilum_lantern" }, "#aether_ii:arilum_lantern",
-    without("#aether_ii:arilum_lantern", ["aether_ii:pink_cloudwool"]))
+  if ($Platform.isLoaded("dyenamics")) {
+    def dyenamics = ["honey", "mint", "lavender", "navy", "bubblegum", "amber", "conifer", "icy_blue", "ultramarine",
+      "maroon", "wine", "rose", "fluorescent", "spring_green", "peach", "cherenkov", "aquamarine", "persimmon"]
+    allthemods.replaceInput(ids({ "dyenamics:${it}_wool" }, dyenamics), "#minecraft:wool", wool)
+    allthemods.replaceInput(ids({ "dyenamics:dye_${it}_carpet" }, dyenamics), "#minecraft:wool_carpets", carpets)
+  }
 
   allthemods.replaceInput([id: "minecraft:barrel"], "#minecraft:planks", without("#minecraft:planks",
       "#aether_ii:planks_crafting"))
