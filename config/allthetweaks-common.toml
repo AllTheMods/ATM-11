@@ -26,3 +26,14 @@
 		#32x32 window icon, read from the allthetweaks folder next to this file
 		#Leave blank to use the bundled icon
 		icon_32 = ""
+
+[update_notifier]
+	#CurseForge project ID of the pack, checked for a newer file when the game starts
+	#0 turns the update check off
+	# Default: 0
+	# Range: 0 ~ 999999999
+	cf_mod_id = 1148445
+	#Matched against the newest file's name after it is lowercased and ".zip" is removed
+	#The first group is the version, compared with the pack version from Better Compatibility Checker
+	#Example: "all the mods 11-(.*)". Leave blank to turn the update check off
+	regex = "all the mods 11-(.*)"
