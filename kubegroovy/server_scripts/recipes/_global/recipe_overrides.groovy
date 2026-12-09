@@ -110,6 +110,15 @@ $ServerEvents.generateData("after_mods", (allthemods) -> {
     })
   }
 
+  if ($Platform.getInfo("railcraft").version == "1.4.13") { // bump if needed
+    def recipes = [
+      "railcraft:recipe/patchouli_book_crafting"
+    ]
+    recipes.forEach(recipe -> {
+      allthemods.json(recipe + ".json", jsonDisable)
+    })
+  }
+
   if ($Platform.getInfo("advanced_ae").version == "26.1.6") { // bump if needed
     json = [
       "type": "ae2wtlib:combine",
