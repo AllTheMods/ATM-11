@@ -1,7 +1,7 @@
 {
   id: "4EBB2171D5A3AAAC",
   group: "02FE661031A105D8",
-  order_index: 3,
+  order_index: 2,
   icon: {
     id: "forbidden_arcanus:hephaestus_forge",
     count: 1,
@@ -41,7 +41,7 @@
           id: "3E9F25BFE28D3AE6",
           type: "item",
           item: {
-            id: "minecraft:iron_pickaxe",
+            id: "minecraft:stone_pickaxe",
             count: 1,
           },
         },
@@ -53,7 +53,7 @@
         count: 1,
       },
       x: 4.5,
-      y: -1.0,
+      y: -1.5,
       shape: "square",
       hide_dependent_lines: true,
       dependencies: [
@@ -120,7 +120,7 @@
         count: 1,
       },
       x: 4.5,
-      y: 0.0,
+      y: -0.5,
       shape: "square",
       hide_dependent_lines: true,
       dependencies: [
@@ -156,7 +156,7 @@
         count: 1,
       },
       x: 4.5,
-      y: -2.0,
+      y: -2.5,
       shape: "square",
       dependencies: [
         "092BB595F75D5536",
@@ -186,39 +186,11 @@
       ],
     },
     {
-      x: 8.5,
-      y: -3.5,
-      size: 1.0,
-      id: "2D3C8905B783A212",
-      tasks: [
-        {
-          id: "091F7BA371F7F81B",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:mundabitur_dust",
-            count: 1,
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "6635EC3C8AA2977E",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:mundabitur_dust",
-            count: 1,
-          },
-          count: 4,
-        },
-      ],
-    },
-    {
       x: 8.0,
-      y: -2.5,
+      y: 1.5,
       shape: "square",
       dependencies: [
-        "49D0B6D3ED3DCCCD",
-        "2D3C8905B783A212",
+        "4707FB01F15F6E1F",
       ],
       size: 1.0,
       id: "29434DB0CC2E30E6",
@@ -238,36 +210,6 @@
           type: "item",
           item: {
             id: "forbidden_arcanus:deorum_ingot",
-            count: 1,
-          },
-          count: 3,
-        },
-      ],
-    },
-    {
-      x: 7.5,
-      y: -3.5,
-      dependencies: [
-        "62C60FF24B2F7290",
-      ],
-      size: 1.0,
-      id: "49D0B6D3ED3DCCCD",
-      tasks: [
-        {
-          id: "538BFD91AE600398",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:arcane_crystal_dust",
-            count: 1,
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "19C0B51A79011166",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:arcane_crystal",
             count: 1,
           },
           count: 3,
@@ -381,6 +323,13 @@
       ],
     },
     {
+      icon: {
+        id: "ftbquests:custom_icon",
+        count: 1,
+        components: {
+          "ftbquests:icon": "forbidden_arcanus:icon/aureal",
+        },
+      },
       x: 10.0,
       y: -2.5,
       size: 1.2,
@@ -408,6 +357,13 @@
       ],
     },
     {
+      icon: {
+        id: "ftbquests:custom_icon",
+        count: 1,
+        components: {
+          "ftbquests:icon": "forbidden_arcanus:icon/ectoplasm",
+        },
+      },
       x: 12.0,
       y: -2.5,
       dependencies: [
@@ -422,8 +378,17 @@
           id: "39A26499C8B0FC86",
           type: "item",
           item: {
-            id: "forbidden_arcanus:soul",
+            id: "ftbfiltersystem:smart_filter",
             count: 1,
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:or(ftbfiltersystem:item(forbidden_arcanus:corrupt_soul) ftbfiltersystem:item(forbidden_arcanus:ecto_blaster) ftbfiltersystem:item(forbidden_arcanus:ectoplasm_bottle) ftbfiltersystem:item(forbidden_arcanus:enchanted_soul) ftbfiltersystem:item(forbidden_arcanus:soul))",
+              "minecraft:custom_name": {
+                translate: "ftbfiltersystem.message.or_filter",
+                with: [
+                  5,
+                ],
+              },
+            },
           },
         },
       ],
@@ -440,6 +405,13 @@
       ],
     },
     {
+      icon: {
+        id: "ftbquests:custom_icon",
+        count: 1,
+        components: {
+          "ftbquests:icon": "forbidden_arcanus:icon/blood",
+        },
+      },
       x: 10.0,
       y: 0.5,
       dependencies: [
@@ -476,6 +448,13 @@
       ],
     },
     {
+      icon: {
+        id: "ftbquests:custom_icon",
+        count: 1,
+        components: {
+          "ftbquests:icon": "forbidden_arcanus:icon/experience",
+        },
+      },
       x: 12.0,
       y: 0.5,
       dependencies: [
@@ -1079,6 +1058,7 @@
       dependencies: [
         "67CCEFEBA4D79429",
         "6BA2BC09E23B34A9",
+        "02F2DF9D9DA7833A",
       ],
       size: 1.0,
       id: "5ED0DA95BAE43D88",
@@ -1298,9 +1278,6 @@
       y: -4.0,
       shape: "diamond",
       hide_dependency_lines: true,
-      dependencies: [
-        "5CD0E6F349F2F32D",
-      ],
       size: 1.0,
       id: "4A564E8FE587C7E4",
       tasks: [
@@ -1378,6 +1355,7 @@
       shape: "rsquare",
       dependencies: [
         "230EEE4671B46D0C",
+        "1EF134266CDE03ED",
       ],
       size: 1.5,
       id: "4707FB01F15F6E1F",
@@ -1474,7 +1452,6 @@
       y: 3.0,
       shape: "square",
       dependencies: [
-        "2002AB7D061007FA",
         "4707FB01F15F6E1F",
       ],
       size: 1.0,
@@ -1582,7 +1559,6 @@
       shape: "rsquare",
       dependencies: [
         "6F57BE412A7BE84E",
-        "79C9875A1A494762",
       ],
       dependency_requirement: "one_completed",
       size: 1.3,
@@ -1638,8 +1614,8 @@
       ],
     },
     {
-      x: 7.0,
-      y: -2.5,
+      x: 9.0,
+      y: 1.5,
       shape: "diamond",
       dependencies: [
         "29434DB0CC2E30E6",
@@ -1666,10 +1642,10 @@
       ],
     },
     {
-      x: 17.0,
-      y: 3.0,
+      x: 23.25,
+      y: 1.5,
       shape: "hexagon",
-      size: 1.5,
+      size: 1.25,
       id: "02F2DF9D9DA7833A",
       tasks: [
         {
@@ -1694,10 +1670,15 @@
       ],
     },
     {
+      icon: {
+        id: "minecraft:cauldron",
+        count: 1,
+      },
       x: 15.5,
       y: 3.0,
+      hide_dependency_lines: true,
       dependencies: [
-        "02F2DF9D9DA7833A",
+        "539266A1C03C2EBA",
       ],
       size: 1.0,
       id: "6F57BE412A7BE84E",
@@ -1706,8 +1687,19 @@
           id: "2396418B708F23AF",
           type: "item",
           item: {
-            id: "forbidden_arcanus:corrupt_soul",
+            id: "minecraft:cauldron",
             count: 1,
+          },
+        },
+        {
+          id: "79849C8EA55CF7C9",
+          type: "item",
+          item: {
+            id: "ftbfiltersystem:smart_filter",
+            count: 1,
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(forbidden_arcanus:essence_transform/growing_edelwood_ingredient)",
+            },
           },
         },
       ],
@@ -1716,45 +1708,7 @@
           id: "2C709C60A8D8070F",
           type: "item",
           item: {
-            id: "minecraft:oak_sapling",
-            count: 1,
-          },
-        },
-        {
-          id: "59AAB4076D6B5F3D",
-          type: "item",
-          item: {
-            id: "forbidden_arcanus:corrupt_soul",
-            count: 1,
-          },
-          count: 2,
-        },
-      ],
-    },
-    {
-      x: 14.0,
-      y: 1.5,
-      size: 1.0,
-      id: "79C9875A1A494762",
-      tasks: [
-        {
-          id: "0B79080463C860ED",
-          type: "item",
-          item: {
-            id: "ftbfiltersystem:smart_filter",
-            count: 1,
-            components: {
-              "ftbfiltersystem:filter": "or(item(utilitarian:white_soliciting_carpet)item(utilitarian:orange_soliciting_carpet)item(utilitarian:magenta_soliciting_carpet)item(utilitarian:light_blue_soliciting_carpet)item(utilitarian:yellow_soliciting_carpet)item(utilitarian:lime_soliciting_carpet)item(utilitarian:pink_soliciting_carpet)item(utilitarian:gray_soliciting_carpet)item(utilitarian:light_gray_soliciting_carpet)item(utilitarian:cyan_soliciting_carpet)item(utilitarian:purple_soliciting_carpet)item(utilitarian:blue_soliciting_carpet)item(utilitarian:brown_soliciting_carpet)item(utilitarian:green_soliciting_carpet)item(utilitarian:red_soliciting_carpet)item(utilitarian:black_soliciting_carpet))",
-            },
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "53DDDA79FB756C15",
-          type: "item",
-          item: {
-            id: "minecraft:emerald",
+            id: "minecraft:dark_oak_sapling",
             count: 1,
           },
         },
@@ -1775,6 +1729,14 @@
           id: "3DBE6E5DFF071416",
           type: "biome",
           biome: "minecraft:dark_forest",
+        },
+        {
+          id: "2893393A524D2388",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:soul",
+            count: 1,
+          },
         },
       ],
       rewards: [
@@ -2286,8 +2248,12 @@
           id: "05535B8C94E70C5F",
           type: "item",
           item: {
-            id: "kubejs:liquid_souls_bucket",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "kubejs:liquid_souls_bucket",
+              "ftbquests:missing_item_count": 1,
+            },
           },
         },
       ],
@@ -2296,8 +2262,12 @@
           id: "700180CD975AFD38",
           type: "item",
           item: {
-            id: "kubejs:liquid_souls_bucket",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "kubejs:liquid_souls_bucket",
+              "ftbquests:missing_item_count": 1,
+            },
           },
           count: 3,
         },
@@ -2320,8 +2290,12 @@
           id: "181E5AEEFBB79CBD",
           type: "item",
           item: {
-            id: "kubejs:liquid_aureal_bucket",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "kubejs:liquid_aureal_bucket",
+              "ftbquests:missing_item_count": 1,
+            },
           },
         },
       ],
@@ -2330,8 +2304,12 @@
           id: "27C6BCF98F13A5D7",
           type: "item",
           item: {
-            id: "kubejs:liquid_aureal_bucket",
+            id: "ftbquests:missing_item",
             count: 1,
+            components: {
+              "ftbquests:missing_item": "kubejs:liquid_aureal_bucket",
+              "ftbquests:missing_item_count": 1,
+            },
           },
           count: 3,
         },
@@ -2546,6 +2524,66 @@
         },
       ],
     },
+    {
+      x: 4.5,
+      y: 0.5,
+      shape: "square",
+      dependencies: [
+        "092BB595F75D5536",
+      ],
+      size: 1.0,
+      id: "1EF134266CDE03ED",
+      tasks: [
+        {
+          id: "0BBAA351D6018EB0",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:asterite_chunk",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "616EE2FC4A63995C",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:asterite_chunk",
+            count: 1,
+          },
+          count: 7,
+        },
+      ],
+    },
+    {
+      x: 12.0,
+      y: 4.5,
+      shape: "rsquare",
+      dependencies: [
+        "3999AE0921641E60",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "3853DA84F98E511A",
+      tasks: [
+        {
+          id: "66E51937C80C7469",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:containment_capsule",
+            count: 1,
+          },
+        },
+        {
+          id: "5C4C19C70A0F7201",
+          type: "item",
+          item: {
+            id: "forbidden_arcanus:encapsulated_black_hole",
+            count: 1,
+          },
+        },
+      ],
+    },
   ],
   quest_links: [
   ],
@@ -2597,7 +2635,7 @@
     },
     {
       x: 8.0,
-      y: 1.5,
+      y: 5.0,
       width: 4.168539325842697,
       height: 1.0,
       rotation: 0.0,
