@@ -1,0 +1,7 @@
+# Keep Twilight Forest's magic saplings as exploration loot.
+excludedGroups = [
+  "selling.saplings.twilightforest.sorting_sapling",
+  "selling.saplings.twilightforest.time_sapling",
+  "selling.saplings.twilightforest.mining_sapling",
+  "selling.saplings.twilightforest.transformation_sapling"
+]
