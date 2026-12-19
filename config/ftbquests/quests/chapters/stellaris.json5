@@ -457,8 +457,11 @@
           id: "64AF0A3A0D279755",
           type: "item",
           item: {
-            id: "stellaris:silicon",
+            id: "ftbfiltersystem:smart_filter",
             count: 1,
+            components: {
+              "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:silicon)",
+            },
           },
           count: 9,
         },
