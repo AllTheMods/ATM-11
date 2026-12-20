@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:assembling_machine",
+  "ingredients": [
+    {
+      "ingredient": "allthemodium:unobtainium_allthemodium_block",
+      "count": 28
+    }
+  ],
+  "result": {
+    "id": "kubegroovy:atm_star_shard_1"
+  }
+}

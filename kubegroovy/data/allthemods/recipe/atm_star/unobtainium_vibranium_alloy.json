@@ -1,0 +1,24 @@
+{
+  "type": "energizedpower:assembling_machine",
+  "ingredients": [
+    {
+      "ingredient": "#c:ingots/unobtainium",
+      "count": 1
+    },
+    {
+      "ingredient": "#c:ingots/vibranium",
+      "count": 1
+    },
+    {
+      "ingredient": "allthemodium:piglich_heart",
+      "count": 2
+    },
+    {
+      "ingredient": "evilcraft:dark_gem",
+      "count": 4
+    }
+  ],
+  "result": {
+    "id": "allthemodium:unobtainium_vibranium_alloy_ingot"
+  }
+}

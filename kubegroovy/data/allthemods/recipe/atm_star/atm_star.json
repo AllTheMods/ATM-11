@@ -1,0 +1,43 @@
+{
+  "type": "thaumaturge:infusion",
+  "catalyst": "allthetweaks:patrick_star",
+  "components": [
+    "kubegroovy:atm_star_shard_1",
+    "kubegroovy:atm_star_shard_2",
+    "kubegroovy:atm_star_shard_3",
+    "kubegroovy:atm_star_shard_4",
+    "kubegroovy:atm_star_shard_5",
+    "allthetweaks:dimensional_seed",
+    "mysticalagradditions:creative_essence"
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 128
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 128
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 128
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 128
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 128
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 128
+    }
+  ],
+  "instability": 8,
+  "result": {
+    "id": "allthetweaks:atm_star"
+  }
+}

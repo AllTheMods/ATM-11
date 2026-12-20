@@ -1,0 +1,12 @@
+{
+  "type": "energizedpower:assembling_machine",
+  "ingredients": [
+    {
+      "ingredient": "allthecompressed:nether_star_block_3x",
+      "count": 15
+    }
+  ],
+  "result": {
+    "id": "kubegroovy:atm_star_shard_2"
+  }
+}

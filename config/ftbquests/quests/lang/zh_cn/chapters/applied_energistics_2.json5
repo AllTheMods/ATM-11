@@ -18,7 +18,6 @@
     "",
     "没有&bME控制器&f的网络被称为“临时网络”，最多支持8个通道。",
   ],
-  "quest.460A8F17F3ED6CAF.quest_subtitle": "第一个兆字节。",
   "quest.7EFBAF3E281D2EBE.quest_desc": [
     "当&bME存储总线&f面对某个外部存储容器时，它将允许该容器被使用，就像它是ME网络的一部分一样，允许从容器中取出物品或插入物品。",
     "",
@@ -26,7 +25,6 @@
   ],
   "quest.51236544BFEF487B.quest_subtitle": "'COMIC #42: shearching 4 bobby [Fischer]'",
   "quest.79D2617E01481281.title": "赛特斯石英",
-  "quest.0E809747193ED3A9.title": "16M存储组件",
   "task.7E0D9E6342295AB0.title": "关于频道的前言",
   "quest.22C4318523A43B49.title": "终端",
   "quest.4597D3B3BDC2BED5.quest_desc": [
@@ -59,7 +57,7 @@
   "quest.5233A447BAA4593C.quest_desc": [
     "&bME智能线缆&f和&b致密智能线缆&f在通道分配方面与包层线缆功能相同，但会以彩色线条的形式在自身上显示所使用的通道数量。",
   ],
-  "quest.0F03E75CF79BADD7.quest_subtitle": "大宗和切割",
+  "quest.0F03E75CF79BADD7.quest_subtitle": "&c&o<WIP>",
   "quest.140DE53DC0FCD9F4.quest_desc": [
     "&bME湮灭平面&f可以自动破坏其前面的任何方块，并将方块掉落物直接返回到ME网络。 ",
     "",
@@ -102,11 +100,7 @@
   "quest.523853C1C4E688BA.quest_subtitle": "x4^3",
   "quest.6431A384DDFBF439.title": "网络工具",
   "quest.523853C1C4E688BA.title": "64k存储组件",
-  "quest.0F03E75CF79BADD7.quest_desc": [
-    "MEGA单元提供了定制的&b大宗物品存储单元&f，每个单元最多只能存储一种物品类型，但可以存储几乎&o无限&r*数量的该物品类型。在它能够接受物品类型之前，必须使用单元工作台提前过滤。",
-    "",
-    "*o技术上是“最大长”。如果你知道，你就知道。r",
-  ],
+  "quest.0F03E75CF79BADD7.quest_desc": ["&c&o<WIP>"],
   "quest.5AA3E5DFECB4AC4D.quest_desc": [
     "自然地，AE2提供了自己的方法来显著加速晶体生长。",
     "",
@@ -170,9 +164,7 @@
     "",
     "对于流体，1字节等于8个水桶（8000mb）。",
   ],
-  "quest.3CE3D9245F8EC005.title": "64M存储组件",
   "task.64EAD3DE84E94F02.title": "ME包层线缆",
-  "quest.3CE3D9245F8EC005.quest_subtitle": "x4^3",
   "quest.51DE3157DE3E57B8.title": "自动合成",
   "quest.5233A447BAA4593C.quest_subtitle": "'S.M.R.T.'",
   "quest.16299B9AE87257DC.quest_subtitle": "这就是你在这里的原因",
@@ -224,12 +216,8 @@
     "当一个单元插入左侧的输入槽时，IO端口可以切换为将单元清空到其他ME存储中，或填充（理想情况下，分区的）单元，从其他存储中分散某些物品。",
   ],
   "quest.51DE3157DE3E57B8.quest_subtitle": "下单",
-  "quest.25DBA00422301EDC.quest_desc": [
-    "第二级MEGA存储组件，提供&e4194304&f（4096k）字节的存储。",
-  ],
-  "quest.0F03E75CF79BADD7.title": "大宗物品存储",
+  "quest.0F03E75CF79BADD7.title": "无限存储元件",
   "quest.2077D64428E9C067.title": "忘记提及",
-  "quest.25DBA00422301EDC.quest_subtitle": "x4",
   "quest.4E8A05C3BFA80540.quest_desc": [
     "应用能源2最重要的方面之一是其存储系统，使用数字&e存储单元&f。这些单元可以通过&eME箱子&r访问单个单元，或通过&eME驱动器&r访问多个单元。",
     "",
@@ -237,7 +225,6 @@
     "",
     "&bME驱动器&f可以在一个方块和一个ME通道的空间内容纳多达10个不同的存储单元。然而，它本身不提供终端屏幕，需要网络上的其他终端进行存储访问。",
   ],
-  "quest.51A57E142C686C8F.title": "256M存储组件",
   "quest.5E7E35CCAF1C88EE.quest_desc": [
     "&bME输入总线&f会定期从总线面对的外部存储中吸取物品。可以选择性地过滤，以仅从该库存中获取某些物品。",
   ],
@@ -248,13 +235,9 @@
     "",
     "所有线缆也可以用染料制作以着色。未着色的（“福鲁伊克斯水晶”）线缆可以连接到任何其他颜色的线缆，但否则不同颜色的线缆将永远不会相互连接。",
   ],
-  "quest.51A57E142C686C8F.quest_subtitle": "x4^4",
   "task.7241918F270CA402.title": "ME接口",
   "quest.3E3DF8E967D95DB0.title": "超冷凝物质",
   "quest.68B0B3DAF1145191.quest_subtitle": "首先要做的是",
-  "quest.0E809747193ED3A9.quest_desc": [
-    "第三级存储组件，提供&e16777216&f（16384k）字节的存储。",
-  ],
   "quest.1B686954D34A0F23.title": "石英扳手",
   "quest.30E853CE699E669B.quest_subtitle": "下载更多RAM",
   "quest.68B0B3DAF1145191.title": "首先要做的是",
@@ -269,9 +252,6 @@
   "quest.083D458032F0325C.quest_desc": [
     "&bME输出总线&f定期将白名单过滤器中的物品输出到总线所面对的任何外部存储中。与输入总线不同，输出总线在没有过滤器的情况下无法工作。",
   ],
-  "quest.3CE3D9245F8EC005.quest_desc": [
-    "第四级MEGA存储组件，提供&e67108864&f（65536k）字节的存储。",
-  ],
   "task.4C5435BE5560E71B.title": "保留所有权利",
   "quest.69B7DE2283B4EE6C.quest_desc": [
     "&b合成共处理单元&f通过允许模式提供者更快地将物品发送到其连接的设备，或同时制作多个所需材料，来加快合成任务。",
@@ -279,7 +259,6 @@
     "基础AE2共处理器提供一个共处理器“线程”来协助此操作，而来自&dMEGA单元&f的共处理单元在一个这样的方块中提供4个线程。",
   ],
   "quest.5E7E35CCAF1C88EE.quest_subtitle": "输入",
-  "quest.25DBA00422301EDC.title": "4M存储组件",
   "quest.51236544BFEF487B.title": "陨石狩猎",
   "quest.5BB887411B8B38FA.title": "冷凝物质",
   "quest.1B686954D34A0F23.quest_subtitle": "做你期望的事情",
@@ -327,9 +306,6 @@
   ],
   "quest.22C4318523A43B49.quest_subtitle": "[Linux用户笑话在这里]",
   "quest.6F3D0A248B5A9CA2.title": "空间存储单元",
-  "quest.51A57E142C686C8F.quest_desc": [
-    "第五和最后一个MEGA存储组件，提供&e268435456&f（262144k）字节的存储。",
-  ],
   "quest.1F7DFA5AA65F2812.quest_desc": [
     "&b加速卡&f，根据升级的设备不同，要么会增加设备的操作速度，要么允许设备一次执行更多的操作。",
     "",
@@ -402,12 +378,6 @@
     "&eME合成终端&f是ME终端的扩展，它还提供内置的合成网格，允许使用终端屏幕上可见的网络中的任何物品进行方便的合成。",
   ],
   "quest.2077D64428E9C067.quest_subtitle": "这个在制作电缆之外有用途。",
-  "quest.460A8F17F3ED6CAF.quest_desc": [
-    "在任何大型模组包的游戏中，总会有一个时刻，即使最高标准的存储单元也无法满足你积累的物品和资源的数量。",
-    "",
-    "这就是&dMEGA单元&f插件的作用，它将存储容量扩展到兆字节级别。这些新级别的第一个是&b1M MEGA存储组件&f，提供1024&o千&r字节，或&e1048576&f字节的存储。",
-  ],
-  "quest.460A8F17F3ED6CAF.title": "1M存储组件",
   "task.7FC3DAA1BD5016A0.title": "ME智能线缆",
   "quest.68B0B3DAF1145191.quest_desc": [
     "在AE2中，你需要最先获取的两样东西是&b充能器&f和&b压印器&f。",
@@ -416,7 +386,6 @@
     "",
     "&b压印器&f可以用于将AE2中的各种石英晶体转化为它们的粉末形式，但更重要的是用于制造特殊的&e印刷电路&r和&e处理器&r，这将在下一个任务中变得更加清晰。",
   ],
-  "quest.0E809747193ED3A9.quest_subtitle": "x4^2",
   "quest.2C04B3BA507D5673.quest_desc": [
     "&b模式&f是存储编码配方的载体，由模式提供者执行。要将配方编码到模式上，必须使用&bME模式编码终端&f。",
     "",

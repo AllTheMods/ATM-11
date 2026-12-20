@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:infusion",
+  "catalyst": "#c:ingots/unobtainium",
+  "components": [
+    "#c:ingots/allthemodium",
+    "allthemodium:piglich_heart",
+    "allthemodium:piglich_heart"
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 16
+    }
+  ],
+  "instability": 4,
+  "result": {
+    "id": "allthemodium:unobtainium_allthemodium_alloy_ingot"
+  }
+}

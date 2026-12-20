@@ -6,7 +6,6 @@
     "The &bEnergy Cell&f allows for an ME network to hold significantly more energy, adding another 200kAE per regular Energy Cell and 1.6MAE per &bDense&f Energy Cell. These can also be placed anywhere in the network to provide the increased energy buffer.",
   ],
   "quest.6F3D0A248B5A9CA2.title": "Spatial Storage Cell",
-  "quest.51A57E142C686C8F.title": "256M Storage Component",
   "quest.5E7E35CCAF1C88EE.quest_desc": [
     "The &bME Import Bus&f periodically sucks items in from whatever external storage the bus is facing. It can optionally be filtered to only take in certain items from said inventory.",
   ],
@@ -26,14 +25,8 @@
     "",
     "Wireless terminals can also be upgraded with &eEnergy Cards&f to provide a larger internal battery.",
   ],
-  "quest.0E809747193ED3A9.quest_desc": [
-    "The third MEGA tier of storage component, providing &e16777216&f (16384k) bytes of storage.",
-  ],
   "quest.140DE53DC0FCD9F4.title": "ME Annhilation Plane",
   "quest.234DC1702333EB18.title": "AEInfinityBooster",
-  "quest.51A57E142C686C8F.quest_desc": [
-    "The fifth and final MEGA tier of storage component, providing &e268435456&f (262144k) bytes of storage.",
-  ],
   "quest.3B42CCC19D23EC6D.quest_desc": [
     "The second tier of storage component, providing &e4096&f bytes of storage.",
   ],
@@ -69,7 +62,6 @@
   ],
   "quest.3E3DF8E967D95DB0.quest_subtitle": "Not quite antimatter",
   "quest.18DFB25DC48D8BF7.title": "Spatial Pylon",
-  "quest.460A8F17F3ED6CAF.quest_subtitle": "The first MEGAbyte.",
   "quest.7EFBAF3E281D2EBE.quest_desc": [
     "The &bME Storage Bus&f, when facing some external storage container, will allow the container to be used as though it were part of the ME network, allowing items to be taken out from the container or inserted into it purely via ME. ",
     "",
@@ -77,7 +69,6 @@
   ],
   "quest.3DDB0DDA7571B2C1.title": "ME Level Emitter",
   "quest.51236544BFEF487B.quest_subtitle": "'COMIC #42: shearching 4 bobby [Fischer]'",
-  "quest.0E809747193ED3A9.title": "16M Storage Component",
   "quest.01F3F0C25BA72BDA.title": "Spatial IO",
   "quest.22C4318523A43B49.title": "Terminals",
   "quest.5CD8D169181C7339.quest_subtitle": "Too hot for the ATF",
@@ -101,9 +92,6 @@
     "The &bME Formation Plane&f acts similarly to the Storage Bus, but treats the world itself as its storage medium. In other words, it will place down any block in its filter directly in front of itself. ",
     "",
     "This can be useful for situations where a block can be processed simply by placing it and breaking it with a certain tool.",
-  ],
-  "quest.3CE3D9245F8EC005.quest_desc": [
-    "The fourth MEGA tier of storage component, providing &e67108864&f (65536k) bytes of storage.",
   ],
   "quest.74FC0DDDB91DB172.title": "The IO",
   "quest.219932CB19258C16.quest_desc": [
@@ -168,11 +156,9 @@
   "quest.5233A447BAA4593C.quest_desc": [
     "The &bME Smart Cable&f and &bDense Smart Cable&f function identically to the covered cables in terms of channel distribution, but will also visibly display the amount of channels they are using as coloured lines along themselves.",
   ],
-  "quest.25DBA00422301EDC.title": "4M Storage Component",
-  "quest.3CE3D9245F8EC005.title": "64M Storage Component",
   "quest.2F556E7919582D2D.title": "Cell Workbench",
   "quest.51236544BFEF487B.title": "Meteorite hunting",
-  "quest.0F03E75CF79BADD7.quest_subtitle": "Bulk and cut",
+  "quest.0F03E75CF79BADD7.quest_subtitle": "&c&o<WIP>",
   "quest.140DE53DC0FCD9F4.quest_desc": [
     "The &bME Annihilation Plane&f can be used to automatically break any blocks in front of it and return anything dropped by the block directly to the ME network. ",
     "",
@@ -263,12 +249,6 @@
   ],
   "quest.2077D64428E9C067.quest_subtitle": "This has a use outside of crafting cables.",
   "quest.1348995F64A94396.title": "Crafting Monitor",
-  "quest.460A8F17F3ED6CAF.quest_desc": [
-    "There comes a point in any playthrough of a large modpack where even the highest standard tier of storage cell doesn't cut it for the amount of items and resources that you may be accumulating. ",
-    "",
-    "This is where the &dMEGA Cells&f add-on comes in, extending the available tiers of storage into the megabyte territory. The first of these new tiers is given by the &b1M MEGA Storage Component&f, providing 1024 &okilo&rbytes, or &e1048576&f bytes, of storage.",
-  ],
-  "quest.460A8F17F3ED6CAF.title": "1M Storage Component",
   "quest.523853C1C4E688BA.quest_subtitle": "x4^3",
   "quest.1710B3D05215A71E.title": "P2P Tunnels",
   "quest.6431A384DDFBF439.title": "Network Tools",
@@ -335,13 +315,7 @@
   "quest.2893F483C10293E6.title": "Applied Energistics 2",
   "quest.3B42CCC19D23EC6D.quest_subtitle": "x4",
   "quest.523853C1C4E688BA.title": "64k Storage Component",
-  "quest.0F03E75CF79BADD7.quest_desc": [
-    "Aside from DISKs, you can also use netherite to craft what is effectively the complete opposite of the DISK. ",
-    "",
-    "&dMEGA Cells&f offers the bespoke &bBulk Item Storage Cell&f, which is limited to no more than &oone&r type of item storeable per cell but can store a practically &o&lINFINITE&r* number of that item type. Before it can accept an item type, it must be filtered in advance using a Cell Workbench. ",
-    "",
-    "*&oTechnically 'max long'. If you know then you know.&r",
-  ],
+  "quest.0F03E75CF79BADD7.quest_desc": ["&c&o<WIP>"],
   "quest.234DC1702333EB18.quest_subtitle": "I'm not writing the Toy Story line",
   "quest.00611844AFD5C31E.title": "Energy Acceptor",
   "quest.4E8A05C3BFA80540.quest_subtitle": "Items as a file system",
@@ -450,15 +424,12 @@
     "The &bCapacity Card&f allows a bus upgraded with it to carry a larger filter. Import and Export buses upgraded with capacity cards can go from supporting only one filtered item each to their maximum nine-slot filter, while Storage buses will go from 18 slots to a maximum of 63.",
   ],
   "quest.51DE3157DE3E57B8.quest_subtitle": "Order up",
-  "quest.25DBA00422301EDC.quest_desc": [
-    "The second MEGA tier of storage component, providing &e4194304&f (4096k) bytes of storage.",
-  ],
   "quest.6431A384DDFBF439.quest_desc": [
     "The &bNetwork Tool&f is an important tool throughout AE2, which is used to display various details of a network on-screen such as overall power consumption and storage. ",
     "",
     "As an added bonus, it also provides its own small inventory used to hold &eupgrade cards&f, which can be accessed when looking at any upgradeable device's screen for easy replacement. However, it cannot rotate blocks attached to the ME network like a regular wrench, only dismantle them when sneaking.",
   ],
-  "quest.0F03E75CF79BADD7.title": "Bulk Item Storage",
+  "quest.0F03E75CF79BADD7.title": "Uendelige lagringsceller",
   "quest.2077D64428E9C067.title": "Forgot to Mention",
   "quest.4E8A05C3BFA80540.quest_desc": [
     "Arguably the most important aspect of Applied Energistics 2 is its storage system, making use of digital &eStorage Cells&f. These cells are accessible through either an &eME Chest&r for single cells, or an &eME Drive&r for multiple cells. ",

@@ -4,7 +4,6 @@
     "Varsayılan olarak, bir ME ağı ME Kontrolcüsü olmadan kendi başına yalnızca 800AE'lik bir dahili arabelleğe sahiptir ve kontrolcü blok başına ekstra 8kAE ekler. Yeterince büyük ağlar için bu yetersiz olabilir ve bağlı herhangi bir cihaz için gücü telafi etmeye çalışırken bir ağın aralıklı olarak kapanmasına sebep olabilir.\\\\n\\\\n&bEnerji Hücresi&f, normal Enerji Hücresi başına 200kAE ve &bYoğun&f Enerji Hücresi başına 1.6MAE daha ekleyerek bir ME ağının önemli ölçüde daha fazla enerji tutmasına olanak tanır. Bunlar ayrıca daha fazla enerji arabelleği sağlamak için ağda herhangi bir yere yerleştirilebilir.",
   ],
   "quest.6F3D0A248B5A9CA2.title": "Mekansal Depolama Hücresi",
-  "quest.51A57E142C686C8F.title": "256M Depolama Bileşeni",
   "quest.5E7E35CCAF1C88EE.quest_desc": [
     "&bME İçe Aktarma Veriyolu&f, veriyolunun baktığı harici depodan periyodik olarak eşyaları çeker. İsteğe bağlı olarak, söz konusu envanterden yalnızca belirli eşyaları almak için filtrelenebilir.",
   ],
@@ -20,13 +19,7 @@
   "quest.16299B9AE87257DC.quest_desc": [
     "&bKablosuz Terminal&f normal bir terminalle aynı şekilde çalışır, ancak kablosuzdur.\\\\n\\\\nBir ağa erişmek için kullanılmadan önce, &eKablosuz Erişim Noktası&r'nın sağ üst yuvasına yerleştirilerek ağa &ebağlanmalıdır&f. Bir ağa bağlı değilse veya menzil ya da güç dışındaysa, terminal çalışmayacaktır.\\\\n\\\\nKablosuz terminaller ayrıca daha büyük bir dahili batarya sağlamak için &eEnerji Kartları&f ile yükseltilebilir.",
   ],
-  "quest.0E809747193ED3A9.quest_desc": [
-    "Üçüncü MEGA storage component kademesi, &e16777216&f (16384k) bayt depolama alanı sağlar.",
-  ],
   "quest.234DC1702333EB18.title": "Sonsuz Artırıcı",
-  "quest.51A57E142C686C8F.quest_desc": [
-    "Beşinci ve son MEGA storage component kademesi, &e268435456&f (262144k) bayt depolama alanı sağlar.",
-  ],
   "quest.3B42CCC19D23EC6D.quest_desc": [
     "Depolama bileşeninin ikinci kademesi, &e4096&f bayt depolama alanı sağlar.",
   ],
@@ -54,7 +47,6 @@
     "Arayüz veya Dışa Aktarma Veriyolu gibi desteklenen herhangi bir cihaza yükseltme olarak uygulandığında, &bÜretim Kartı&f söz konusu cihazın gerekli (filtrelenmiş) bir eşya için otomatik olarak kendi üretim taleplerini göndermesini sağlar. Üretim CPU'ları, oyuncu tarafından talep edilen üretimler için CPU'ların kullanılmasını önlemek amacıyla yalnızca bu taleplere yanıt verecek şekilde ayarlanabilir.\\\\n\\\\n&eSeviye Vericisi&f, Üretim Kartı ile yükseltildiğinde, verilen eşya için bir üretim işi tespit edildiğinde ya da özellikle eşyayı üretmek için bir sinyal yayarak doğrudan üretimi kolaylaştırmak için redstone yayacak şekilde yapılandırılabilir. İkincisi, belirli bir eşyayı yapmak için gereken tek şeyin bir üretim şablonu bile gerektirmeden, redstone sinyali olduğu durumlar için geçerli olacaktır.",
   ],
   "quest.3E3DF8E967D95DB0.quest_subtitle": "Aşırı-Yoğunlaştırılmış Madde",
-  "quest.460A8F17F3ED6CAF.quest_subtitle": "İlk MEGAbayt.",
   "quest.7EFBAF3E281D2EBE.quest_desc": [
     "Harici bir depolama konteyneri ile karşılaştığında &bME Depolama Veriyolu&f, konteynerin ME ağının bir parçasıymış gibi kullanılmasına izin vererek eşyaların tamamen ME aracılığıyla konteynerden çıkarılmasına veya içine yerleştirilmesine olanak tanır. ",
     "",
@@ -62,7 +54,6 @@
   ],
   "quest.3DDB0DDA7571B2C1.title": "ME Seviye Vericisi",
   "quest.79D2617E01481281.title": "Sertus Kuvars",
-  "quest.0E809747193ED3A9.title": "16M Depolama Bileşeni",
   "quest.01F3F0C25BA72BDA.title": "Mekansal GÇ",
   "task.7E0D9E6342295AB0.title": "Kanallar Üzerine Önsöz",
   "quest.22C4318523A43B49.title": "Terminaller",
@@ -84,9 +75,6 @@
     "&bME Oluşum Düzlemi&f, Depolama Veriyolu'na benzer şekilde davranır, ancak dünyanın kendisini depolama ortamı olarak görür. Başka bir deyişle, filtresindeki herhangi bir bloğu doğrudan kendi önüne yerleştirecektir. ",
     "",
     "Bu, bir bloğun sadece yerleştirilerek ve belirli bir araçla kırılarak işlenebileceği durumlar için yararlı olabilir.",
-  ],
-  "quest.3CE3D9245F8EC005.quest_desc": [
-    "Dördüncü MEGA storage component kademesi, &e67108864&f (65536k) bayt depolama alanı sağlar.",
   ],
   "quest.74FC0DDDB91DB172.title": "GÇ (Giriş-Çıkış)",
   "quest.219932CB19258C16.quest_desc": [
@@ -132,10 +120,8 @@
   "quest.5233A447BAA4593C.quest_desc": [
     "&bME Akıllı Kablo&f ve &bYoğun Akıllı Kablo&f, kanal dağılımı açısından kapalı kablolarla aynı işlevi görür ama aynı zamanda kullandıkları kanal miktarını kendi üzerlerinde renkli çizgiler olarak görünür şekilde gösterir.",
   ],
-  "quest.25DBA00422301EDC.title": "4M Depolama Bileşeni",
-  "quest.3CE3D9245F8EC005.title": "64M Depolama Bileşeni",
   "quest.51236544BFEF487B.title": "Meteor avcılığı",
-  "quest.0F03E75CF79BADD7.quest_subtitle": "Topla ve kes",
+  "quest.0F03E75CF79BADD7.quest_subtitle": "&c&o<WIP>",
   "quest.140DE53DC0FCD9F4.quest_desc": [
     "Önündeki blokları otomatik olarak kırmak ve blok tarafından düşürülen her şeyi doğrudan ME ağına geri göndermek için &bME Yok Etme Düzlemi&f kullanılabilir. ",
     "",
@@ -208,11 +194,7 @@
     "Yazıcı ve Şarj Cihazı RF/FE'yi doğal olarak kabul ederken, ME ağının büyük çoğunluğu AE adı verilen kendi özel güç sistemini kullanır.\\\\n\\\\nRF/FE, 2:1 RF:AE oranında ya doğrudan bir ME Kontrolcü aracılığıyla ya da bunun yerine ağın herhangi bir bölümüne bağlanabilen &bEnerji Kabul Edici&f aracılığıyla yerel AE'ye dönüştürülebilir.",
   ],
   "quest.2077D64428E9C067.quest_subtitle": "Bu, kablo yapımı dışında da kullanıma sahiptir.",
-  "quest.460A8F17F3ED6CAF.quest_desc": [
-    "Büyük bir mod paketinin herhangi bir sürecinde, en yüksek standart depolama hücresi kademesinin bile biriktirdiğin eşya ve kaynak miktarı için yeterli olmadığı bir nokta olur.\\\\n\\\\nİşte bu noktada &dMEGA Cells&f eklentisi devreye giriyor ve mevcut depolama kademelerini megabayt düzeyine çıkarıyor. Bu yeni kademelerden ilki &b1M MEGA Storage Component&f tarafından sağlanıyor ve 1024 &okilo&rbayt ya da &e1048576&f bayt depolama alanı sunuyor.",
-  ],
   "task.61D93B13D496547D.title": "Sıvı Depolama",
-  "quest.460A8F17F3ED6CAF.title": "1M Depolama Bileşeni",
   "task.7FC3DAA1BD5016A0.title": "ME Akıllı Kablolar",
   "quest.1710B3D05215A71E.title": "P2P Tünelleri",
   "task.65C439FD14C5EEB9.title": "Taşınabilir Depo",
@@ -255,9 +237,7 @@
     "Eğer son görevi doğru bir şekilde yaptıysan, o tekilliği bir çift &bKuantum Dolanıklık Tekilliği&f'ne dönüştürmüş olmalısın. Bu yeni tekillikler &eKuantum Ağ Köprüsü&f olarak bilinen halka şeklindeki bir cihazı birbirine bağlamak için kullanılır.\\\\n\\\\nBu bireysel halkalardan ikisi Kuantum Dolanıklık Tekillikleri kullanılarak birbirine bağlandığında ve bir miktar AE gücü (örneğin bir enerji hücresi) ile başlatıldığında, bir ME ağı köprünün diğer tarafında, uzun mesafeler ve hatta boyutlar arasında kablosuz olarak genişletilebilir.",
   ],
   "quest.523853C1C4E688BA.title": "64k Depolama Bileşeni",
-  "quest.0F03E75CF79BADD7.quest_desc": [
-    "&dMEGA Cells&f, hücre başına depolanabilir en fazla bir eşya türü ile sınırlı olan ancak bu eşya türünden pratik olarak &o&lSONSUZ&r* sayıda depolayabilen siparişe özel &bBulk Item Storage Cell&f sunar. Bir eşya türünü kabul etmeden önce, bir Hücre Çalışma Tezgahı kullanılarak önceden filtrelenmelidir.\\\\n\\\\n*&oTeknik olarak \"max long\". Eğer biliyorsan, biliyorsundur.&r",
-  ],
+  "quest.0F03E75CF79BADD7.quest_desc": ["&c&o<WIP>"],
   "quest.234DC1702333EB18.quest_subtitle": "Oyuncak Hikayesi repliğini yazmıyorum.",
   "quest.4E8A05C3BFA80540.quest_subtitle": "Dosya sistemi olarak eşyalar",
   "quest.4BF0BB763BFFACF0.title": "Fluiks",
@@ -339,9 +319,6 @@
     "&bKapasite Kartı&f, onunla yükseltilen bir veriyolunun daha büyük filtre taşımasını sağlar. Kapasite kartlarıyla yükseltilen İçe Aktarma ve Dışa Aktarma veriyolları, her biri yalnızca bir filtrelenmiş eşyayı desteklemekten, maksimum dokuz-yuvalı filtreye geçebilirken, Depolama veriyolları 18 yuvadan maksimum 63 yuvaya çıkacaktır.",
   ],
   "quest.51DE3157DE3E57B8.quest_subtitle": "Sipariş ver",
-  "quest.25DBA00422301EDC.quest_desc": [
-    "İkinci MEGA storage component kademesi, &e4194304&f (4096k) bayt depolama alanı sağlar.",
-  ],
   "quest.6431A384DDFBF439.quest_desc": [
     "&bAğ Aracı&f, AE2 boyunca bir ağın genel güç tüketimi ve depolama alanı gibi çeşitli ayrıntılarını ekranda görüntülemek için kullanılan önemli bir araçtır. ",
     "",
@@ -353,4 +330,5 @@
   "quest.4E8A05C3BFA80540.quest_desc": [
     "Applied Energistics 2 modunun en önemli özelliği tartışmasız depolama sistemidir; bu sistem dijital &eDepolama Hücreleri&f kullanır. Bu hücrelere tekli hücreler için bir &eME Sandığı&r veya çoklu hücreler için bir &eME Sürücü&r aracılığıyla erişilebilir.\\\\n\\\\n&bME Sandığı&f bir seferde tek bir Hücreyi tutar ve bu Hücre aynı ağ üzerindeki herhangi bir terminalden okunabilir ve yazılabilir. ME Sandığının kendisi de sadece içerdiği hücreye özel erişim ile üstünde kendi terminal ekranını sunar.\\\\n\\\\n&bME Sürücü&f tek bir blok ve tek bir ME kanalı alanında 10 adede kadar çeşitli Depolama Hücresini tutabilir. Ancak, kendi terminal ekranını sunmaz, depolama erişimi için ağ üzerinde başka bir yerde harici bir terminal gerektirir.",
   ],
+  "quest.0F03E75CF79BADD7.title": "Sonsuz Depolama Hücreleri",
 }
