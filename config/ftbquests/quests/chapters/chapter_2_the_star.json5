@@ -7,7 +7,6 @@
     count: 1,
   },
   filename: "chapter_2_the_star",
-  always_invisible: false,
   default_quest_shape: "square",
   default_hide_dependency_lines: false,
   quests: [
@@ -157,6 +156,7 @@
       x: 0.6875,
       y: -3.625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "2A72B262AF4F11C9",
         "3BE5CD0C7CC4BCC6",
@@ -169,7 +169,6 @@
         "2A444F4CCC72545D",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "4E82E843737045D9",
       tasks: [
         {
@@ -217,6 +216,7 @@
       x: -3.75,
       y: -2.125,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "5869E198DA416346",
         "39F9C825B03DA317",
@@ -226,7 +226,6 @@
         "49FDD8666356A3E7",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "36DF0D83EBC2B6A9",
       tasks: [
         {
@@ -274,6 +273,7 @@
       x: -4.0,
       y: -0.5625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "535525EA4DF4AB59",
         "75EE965CBA598FEA",
@@ -284,7 +284,6 @@
         "601C719C8FD513F0",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "6CAD67D21E1EA861",
       tasks: [
         {
@@ -332,6 +331,7 @@
       x: 3.75,
       y: -2.5625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "73BE1EB3E69814E9",
         "2CECCA9D05D3EF12",
@@ -342,7 +342,6 @@
         "4BD203AD481DDE8F",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "54B1A876E9F6707A",
       tasks: [
         {
@@ -448,6 +447,7 @@
       x: -2.375,
       y: -3.5625,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "54BAF833344F0AAE",
         "263C9A0FC04472AB",
@@ -460,7 +460,6 @@
         "4E8C32CD6057A1AB",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "2188C52C1F384DE4",
       tasks: [
         {
@@ -508,6 +507,7 @@
       x: -0.875,
       y: -3.75,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "3C7C9EE57AD00A76",
         "038812A14456236C",
@@ -520,7 +520,6 @@
         "486B5A605D79EA10",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "1CE7B24E7E62C25B",
       tasks: [
         {
@@ -568,6 +567,7 @@
       x: 4.0625,
       y: -0.875,
       shape: "octagon",
+      hide_dependent_lines: true,
       dependencies: [
         "1EB04FE105ACA4BE",
         "23254CE8487D2E68",
@@ -580,7 +580,6 @@
         "71581992E8E4C43E",
       ],
       size: 1.3,
-      hide_dependent_lines: true,
       id: "39B4F361EF611927",
       tasks: [
         {
@@ -680,8 +679,8 @@
     {
       x: -0.8125,
       y: 3.625,
-      size: 0.95,
       hide_dependent_lines: true,
+      size: 0.95,
       id: "23AE395433AED3C0",
       tasks: [
         {
@@ -2122,6 +2121,10 @@
       ],
     },
     {
+      icon: {
+        id: "hostilenetworks:data_model",
+        count: 1,
+      },
       x: 0.0,
       y: -13.4375,
       hide_dependent_lines: true,
@@ -2159,10 +2162,6 @@
           xp_levels: 1,
         },
       ],
-      icon: {
-        id: "hostilenetworks:data_model",
-        count: 1,
-      },
     },
     {
       x: -0.5625,
@@ -2201,6 +2200,10 @@
       ],
     },
     {
+      icon: {
+        id: "occultism:spawn_egg/familiar_dragon",
+        count: 1,
+      },
       x: 1.125,
       y: -6.4375,
       hide_dependent_lines: true,
@@ -2237,10 +2240,6 @@
           xp_levels: 1,
         },
       ],
-      icon: {
-        id: "occultism:spawn_egg/familiar_dragon",
-        count: 1,
-      },
     },
     {
       x: 0.0,
@@ -2614,11 +2613,11 @@
     {
       x: -9.6875,
       y: -0.6875,
+      hide_dependent_lines: true,
       dependencies: [
         "4485C4ABD57874EB",
       ],
       size: 0.95,
-      hide_dependent_lines: true,
       id: "601C719C8FD513F0",
       tasks: [
         {
@@ -2735,11 +2734,15 @@
             id: "ae2wtlib:wireless_universal_terminal",
             count: 1,
             components: {
-              "ae2wtlib:has_ex_pattern_access_terminal": {},
-              "ae2wtlib:has_pattern_encoding_terminal": {},
-              "ae2wtlib:has_crafting_terminal": {},
-              "ae2wtlib:has_pattern_access_terminal": {},
-              "ae2:stored_energy": 6400000,
+              "ae2wtlib:has_ex_pattern_access_terminal": {
+              },
+              "ae2wtlib:has_pattern_encoding_terminal": {
+              },
+              "ae2wtlib:has_crafting_terminal": {
+              },
+              "ae2wtlib:has_pattern_access_terminal": {
+              },
+              "ae2:stored_energy": 6400000.0,
             },
           },
           match_components: "fuzzy",
@@ -3088,8 +3091,8 @@
       x: -11.75,
       y: -3.25,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "4485C4ABD57874EB",
       tasks: [
         {
@@ -3126,8 +3129,8 @@
       x: 1.25,
       y: -9.4375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "216DA9782EBDFF34",
       tasks: [
         {
@@ -3160,8 +3163,8 @@
       x: 0.0,
       y: -12.25,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "21AB14A8553896E9",
       tasks: [
         {
@@ -3194,8 +3197,8 @@
       x: 1.3125,
       y: -12.25,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "0573B6F1BE5110FD",
       tasks: [
         {
@@ -3231,8 +3234,8 @@
       x: 8.8125,
       y: -3.4375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "340CDF4357E22A43",
       tasks: [
         {
@@ -3269,8 +3272,8 @@
       x: -9.875,
       y: -5.3125,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "3AAB71E9BDFD4C1E",
       tasks: [
         {
@@ -3303,8 +3306,8 @@
       x: 4.0,
       y: -4.0625,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "11374A3B5BD644F5",
       tasks: [
         {
@@ -3341,8 +3344,8 @@
       x: 6.4375,
       y: 8.9375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "752DD0BF36B70D88",
       tasks: [
         {
@@ -3375,8 +3378,8 @@
       x: 0.1875,
       y: 5.0625,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "7377C657CED885AC",
       tasks: [
         {
@@ -3408,8 +3411,8 @@
       x: 10.1875,
       y: -3.9375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "29D28983E0200A3C",
       tasks: [
         {
@@ -3446,8 +3449,8 @@
       x: 7.9375,
       y: 9.875,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "3331EBE1BB4BF64D",
       tasks: [
         {
@@ -3484,8 +3487,8 @@
       x: -10.25,
       y: -4.0,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "372B5BF416CA83A4",
       tasks: [
         {
@@ -3521,8 +3524,8 @@
       x: -10.9375,
       y: -1.5,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "7E4367252A39BE6C",
       tasks: [
         {
@@ -3559,8 +3562,8 @@
       x: -2.375,
       y: -2.1875,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "3CFD27F273B97FDD",
       tasks: [
         {
@@ -3597,8 +3600,8 @@
       x: 3.3125,
       y: 1.3125,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "3F5B5D6B788E0A73",
       tasks: [
         {
@@ -3631,8 +3634,8 @@
       x: -1.25,
       y: -12.1875,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "792990DC06DB98F9",
       tasks: [
         {
@@ -3660,8 +3663,8 @@
       x: 8.6875,
       y: 12.0625,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "76C63670624C3C56",
       tasks: [
         {
@@ -3694,9 +3697,9 @@
       x: 0.625,
       y: 2.125,
       shape: "rsquare",
+      hide_dependent_lines: true,
       size: 1.1,
       optional: true,
-      hide_dependent_lines: true,
       id: "24F3E90C14BFD1B4",
       tasks: [
         {
@@ -3729,8 +3732,8 @@
       x: 0.0,
       y: -14.8125,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "7154D73516548149",
       tasks: [
         {
@@ -3762,8 +3765,8 @@
       x: 0.0,
       y: -9.4375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "2171DC0B13C4BD43",
       tasks: [
         {
@@ -3800,8 +3803,8 @@
       x: -2.5,
       y: -9.4375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "6A46A9F04D2A0748",
       tasks: [
         {
@@ -3833,8 +3836,8 @@
       x: -1.25,
       y: -13.5,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "7A579E233C69871F",
       tasks: [
         {
@@ -3866,8 +3869,11 @@
       x: 12.9375,
       y: -4.1875,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      dependencies: [
+        "792990DC06DB98F9",
+      ],
+      size: 1.1,
       id: "2E88CCBC7B97A1F0",
       tasks: [
         {
@@ -3895,9 +3901,6 @@
           xp: 100,
         },
       ],
-      dependencies: [
-        "792990DC06DB98F9",
-      ],
     },
     {
       icon: {
@@ -3907,8 +3910,8 @@
       x: 9.875,
       y: -5.25,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "022C38096F79EF07",
       tasks: [
         {
@@ -3941,8 +3944,8 @@
       x: -14.1875,
       y: -4.625,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "2B57C8D2F98A9279",
       tasks: [
         {
@@ -3979,8 +3982,11 @@
       x: 1.9375,
       y: 0.125,
       shape: "hexagon",
-      size: 1.1,
       hide_dependent_lines: true,
+      dependencies: [
+        "29D28983E0200A3C",
+      ],
+      size: 1.1,
       id: "70CCE558E03227AB",
       tasks: [
         {
@@ -4007,22 +4013,19 @@
           xp_levels: 10,
         },
       ],
-      dependencies: [
-        "29D28983E0200A3C",
-      ],
     },
     {
-      x: 0.8125,
-      y: 3.875,
-      shape: "circle",
-      optional: true,
-      invisible: true,
-      size: 0.85,
-      hide_dependent_lines: true,
-      id: "31B0267C47DB9D98",
       tags: [
         "arr",
       ],
+      x: 0.8125,
+      y: 3.875,
+      shape: "circle",
+      hide_dependent_lines: true,
+      size: 0.85,
+      optional: true,
+      invisible: true,
+      id: "31B0267C47DB9D98",
       tasks: [
         {
           id: "662F6B4EF078E3A2",
@@ -4038,8 +4041,8 @@
       x: -10.5,
       y: -2.75,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "5EC1B868720BF521",
       tasks: [
         {
@@ -4201,8 +4204,8 @@
       x: 11.5,
       y: -4.375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "1682CED78D9D4BA7",
       tasks: [
         {
@@ -4239,8 +4242,8 @@
       x: 14.25,
       y: -4.625,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "309B0B2898893B4E",
       tasks: [
         {
@@ -4273,8 +4276,8 @@
     {
       x: -3.625,
       y: 1.4375,
-      size: 0.95,
       hide_dependent_lines: true,
+      size: 0.95,
       id: "62DDE5B1287BEB36",
       tasks: [
         {
@@ -4321,8 +4324,8 @@
       x: 2.5,
       y: -9.4375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "7D359283625C1869",
       tasks: [
         {
@@ -4396,11 +4399,15 @@
       ],
     },
     {
+      icon: {
+        id: "ae2omnicells:quantum_omni_cell_component_256m",
+        count: 1,
+      },
       x: -5.8125,
       y: -3.125,
       hide_dependency_lines: true,
-      size: 0.95,
       hide_dependent_lines: true,
+      size: 0.95,
       id: "49FDD8666356A3E7",
       tasks: [
         {
@@ -4420,17 +4427,17 @@
           xp_levels: 5,
         },
       ],
-      icon: {
-        id: "ae2omnicells:quantum_omni_cell_component_256m",
-        count: 1,
-      },
     },
     {
+      icon: {
+        id: "oritech:motor",
+        count: 1,
+      },
       x: -8.25,
       y: -0.25,
       hide_dependency_lines: true,
-      size: 0.95,
       hide_dependent_lines: true,
+      size: 0.95,
       id: "7B140A034DF1291C",
       tasks: [
         {
@@ -4449,17 +4456,20 @@
           xp_levels: 5,
         },
       ],
-      icon: {
-        id: "oritech:motor",
-        count: 1,
-      },
     },
     {
+      icon: {
+        id: "oritech:reactor_quad_rod",
+        count: 1,
+      },
       x: -3.875,
       y: -3.4375,
       hide_dependency_lines: true,
-      size: 0.95,
       hide_dependent_lines: true,
+      dependencies: [
+        "3331EBE1BB4BF64D",
+      ],
+      size: 0.95,
       id: "4E8C32CD6057A1AB",
       tasks: [
         {
@@ -4478,20 +4488,13 @@
           xp_levels: 5,
         },
       ],
-      icon: {
-        id: "oritech:reactor_quad_rod",
-        count: 1,
-      },
-      dependencies: [
-        "3331EBE1BB4BF64D",
-      ],
     },
     {
       x: -1.25,
       y: -9.4375,
       shape: "rsquare",
-      size: 1.1,
       hide_dependent_lines: true,
+      size: 1.1,
       id: "28DB59B20109D0D4",
       tasks: [
         {
@@ -4680,8 +4683,8 @@
     {
       x: 2.6875,
       y: 5.9375,
-      size: 0.85,
       hide_dependent_lines: true,
+      size: 0.85,
       id: "365E48C44F4BA721",
       tasks: [
         {
@@ -4698,8 +4701,8 @@
       x: -2.0625,
       y: 3.25,
       shape: "rsquare",
-      size: 0.9,
       hide_dependent_lines: true,
+      size: 0.9,
       id: "61A4F4957D84C1E3",
       tasks: [
         {
@@ -4717,8 +4720,8 @@
       x: 2.125,
       y: -3.0625,
       shape: "rsquare",
-      size: 0.95,
       hide_dependent_lines: true,
+      size: 0.95,
       id: "56FAF641C88D02E3",
       tasks: [
         {
@@ -4735,8 +4738,8 @@
       x: 0.375,
       y: -2.125,
       shape: "rsquare",
-      size: 0.95,
       hide_dependent_lines: true,
+      size: 0.95,
       id: "638ACB594E041937",
       tasks: [
         {
@@ -4757,8 +4760,9 @@
       y: -2.0625,
       shape: "diamond",
       size: 0.65,
-      id: "8FEA7C0901FE4AF4",
+      id: "4B07E205CCEBDD7D",
     },
   ],
-  images: [],
+  images: [
+  ],
 }
