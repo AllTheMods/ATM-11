@@ -12,7 +12,6 @@
   "quest.78311531069807DE.quest_desc": [
     "No &bApplied Energistics 2&r, toda Rede ME tem um certo número de &ecanais&f disponíveis, o que simplesmente significa quantos dispositivos em rede podem caber em toda a rede.\n\nComo regra geral, qualquer dispositivo que mais ou menos lida diretamente com dados ME (itens armazenados na rede) e realiza alguma forma de E/S ocupará um canal. Geralmente, componentes que se preocupam apenas com o armazenamento de energia interno da rede, como &eCélulas de Energia&f e &eInscritores&f, &onão&r ocupam canais.\n\nRedes sem um &bControlador ME&f são conhecidas como redes 'ad-hoc' e suportam um máximo de 8 canais.",
   ],
-  "quest.460A8F17F3ED6CAF.quest_subtitle": "O primeiro MEGAbyte.",
   "quest.7EFBAF3E281D2EBE.quest_desc": [
     "O &bPonto de Armazenamento&f, quando voltado para algum contêiner de armazenamento externo, permitirá que o contêiner seja usado como se fizesse parte da Rede ME, permitindo que itens sejam retirados do contêiner ou inseridos nele puramente via ME. ",
     "",
@@ -20,7 +19,6 @@
   ],
   "quest.51236544BFEF487B.quest_subtitle": "'GIBI #42: procurando por bobby [Fischer]'",
   "quest.79D2617E01481281.title": "Quartzo Certus",
-  "quest.0E809747193ED3A9.title": "Componente de Armazenamento MEGA de 16M",
   "task.7E0D9E6342295AB0.title": "Prefácio sobre Canais",
   "quest.22C4318523A43B49.title": "Terminais",
   "quest.4597D3B3BDC2BED5.quest_desc": [
@@ -45,7 +43,7 @@
   "quest.5233A447BAA4593C.quest_desc": [
     "O &bCabo ME Inteligente&f e o &bCabo ME Denso Inteligente&f funcionam de forma idêntica aos cabos cobertos em termos de distribuição de canais, mas também exibirão visivelmente a quantidade de canais que estão usando como linhas coloridas ao longo deles.",
   ],
-  "quest.0F03E75CF79BADD7.quest_subtitle": "Atacado e corte",
+  "quest.0F03E75CF79BADD7.quest_subtitle": "&c&o<WIP>",
   "quest.140DE53DC0FCD9F4.quest_desc": [
     "O &bPlano de Aniquilação&f pode ser usado para quebrar automaticamente quaisquer blocos à sua frente e retornar qualquer coisa dropada pelo bloco diretamente para a Rede ME.",
     "",
@@ -78,14 +76,11 @@
   ],
   "quest.2FB231069D2E4E77.quest_subtitle": "O primeiro kilobyte.",
   "quest.6E15447FC3D678E0.quest_subtitle": "Os dois cartões de E/S restantes",
-  "quest.286AC3AA3D4A72BA.title": "EM BREVE",
   "quest.2FB231069D2E4E77.title": "Criando sua primeira Célula de Armazenamento",
   "quest.523853C1C4E688BA.quest_subtitle": "x4^3",
   "quest.6431A384DDFBF439.title": "Ferramentas de Rede",
   "quest.523853C1C4E688BA.title": "Componente de Armazenamento de 64k",
-  "quest.0F03E75CF79BADD7.quest_desc": [
-    "MEGA Cells&f oferece a &bCélula de Armazenamento de Itens em Massa MEGA&f personalizada, que é limitada a no máximo &oum&r tipo de item armazenável por célula, mas pode armazenar um número praticamente &o&lINFINITO&r*&r daquele tipo de item. Antes que possa aceitar um tipo de item, deve ser filtrada antecipadamente usando uma Bancada de Células.\n\n*&oTecnicamente \"comprimento máximo\". Se você sabe, você sabe.&r",
-  ],
+  "quest.0F03E75CF79BADD7.quest_desc": ["&c&o<WIP>"],
   "quest.5AA3E5DFECB4AC4D.quest_desc": [
     "Naturalmente, o AE2 fornece sua própria maneira de acelerar drasticamente o crescimento de cristais.\n\nColoque-os ao redor de suas Drusas de Quartzo Certus, dê-lhes um pouco de energia e observe seus cristais crescerem!",
   ],
@@ -144,9 +139,7 @@
     "",
     "Para fluidos, 1 byte equivale a 8 baldes (8000mb).",
   ],
-  "quest.3CE3D9245F8EC005.title": "Componente de Armazenamento MEGA de 64M",
   "task.64EAD3DE84E94F02.title": "Cabo ME Coberto",
-  "quest.3CE3D9245F8EC005.quest_subtitle": "x4^3",
   "quest.51DE3157DE3E57B8.title": "Fabricação Automática",
   "quest.5233A447BAA4593C.quest_subtitle": "Mais canais que TV a cabo!",
   "quest.16299B9AE87257DC.quest_subtitle": "É por isso que você está aqui",
@@ -190,29 +183,20 @@
     "O &bPorto de Entrada/Saída para Itens e Fluidos&f permite que o conteúdo do armazenamento de uma Rede ME seja rapidamente rearranjado entre diferentes mídias de armazenamento, como células ME e contêineres externos conectados a Pontos de Armazenamento.\n\nQuando uma célula é inserida em um slot de entrada à esquerda, o Porto de Entrada/Saída pode ser alternado para esvaziar a célula em outros armazenamentos ME ou preencher a célula (idealmente, particionada) com certos itens espalhados por outros armazenamentos.",
   ],
   "quest.51DE3157DE3E57B8.quest_subtitle": "Pedido feito",
-  "quest.25DBA00422301EDC.quest_desc": [
-    "O segundo Nível &5MEGA&r de Componente de Armazenamento, fornecendo &e4194304&f (4096k) bytes de armazenamento.",
-  ],
-  "quest.0F03E75CF79BADD7.title": "Armazenamento de Itens em Massa",
+  "quest.0F03E75CF79BADD7.title": "Células de armazenamento infinito",
   "quest.2077D64428E9C067.title": "Esqueci de Mencionar",
-  "quest.25DBA00422301EDC.quest_subtitle": "x4",
   "quest.4E8A05C3BFA80540.quest_desc": [
     "Indiscutivelmente o aspecto mais importante do Applied Energistics 2 é seu sistema de armazenamento, fazendo uso de &eCélulas de Armazenamento&f digitais. Essas células são acessíveis através de um &eBaú ME&r para células únicas, ou um &eGabinete ME&r para múltiplas células.\n\nO &bBaú ME&f comporta uma única Célula por vez, que pode então ser lida e escrita de qualquer outro terminal na mesma rede. O próprio Baú ME também fornece sua própria tela de terminal no topo com acesso específico apenas à célula que contém.\n\nO &bGabinete ME&f pode comportar até 10 Células de Armazenamento variadas no espaço de um único bloco e um único canal ME. No entanto, ele não fornece sua própria tela de terminal, exigindo algum terminal externo em outro lugar da rede para acesso ao armazenamento.",
   ],
-  "quest.51A57E142C686C8F.title": "Componente de Armazenamento MEGA de 256M",
   "quest.5E7E35CCAF1C88EE.quest_desc": [
     "O &bPonto de Importação&f suga itens periodicamente de qualquer armazenamento externo para o qual o Ponto esteja voltado. Opcionalmente, pode ser filtrado para receber apenas certos itens do referido inventário.",
   ],
   "quest.5C22E3103544B120.quest_desc": [
     "Para conectar a grande maioria da sua Rede ME, você precisará de alguns cabos. O &eCabo ME Fluix&f é o primeiro e mais básico tipo de cabo, e você o fabricará constantemente como o primeiro passo para criar os outros tipos de cabo.\n\nTanto os cabos de vidro quanto sua contraparte &eCoberta&f podem transportar até &e8 canais&r por uma única seção de cabeamento. Diferente dos cabos de vidro, os cabos cobertos podem ser posteriormente transformados em &eCabo ME Denso Coberto&f, capazes de transportar até 32 canais. No entanto, a maioria dos dispositivos 'multiparte', como Pontos e terminais, não pode ser conectada diretamente a Cabos Densos, exigindo cabos de largura normal para formar uma conexão.\n\nTodos os cabos também podem ser fabricados com corante para colori-los. Cabos sem cor (de 'Fluix') podem se conectar a qualquer outra cor de cabo, mas, fora isso, cabos de cores diferentes nunca se conectarão uns aos outros.",
   ],
-  "quest.51A57E142C686C8F.quest_subtitle": "x4^4",
   "task.7241918F270CA402.title": "Interface ME",
   "quest.3E3DF8E967D95DB0.title": "Matéria Hiper-Condensada",
   "quest.68B0B3DAF1145191.quest_subtitle": "Vamos por partes, ou não!?",
-  "quest.0E809747193ED3A9.quest_desc": [
-    "O terceiro Nível &5MEGA&r de Componente de Armazenamento, fornecendo &e16777216&f (16384k) bytes de armazenamento.",
-  ],
   "quest.1B686954D34A0F23.title": "Chave-Inglesa de Quartzo",
   "quest.30E853CE699E669B.quest_subtitle": "Baixe mais RAM",
   "quest.68B0B3DAF1145191.title": "Começando pelo Início",
@@ -225,15 +209,11 @@
   "quest.083D458032F0325C.quest_desc": [
     "O &bPonto de Exportação&f periodicamente ejeta itens de seu filtro de lista branca para qualquer armazenamento externo que o Ponto esteja voltado. Ao contrário do Ponto de Importação, o Ponto de Exportação não pode funcionar sem ser filtrado.",
   ],
-  "quest.3CE3D9245F8EC005.quest_desc": [
-    "O quarto Nível &5MEGA&r de Componente de Armazenamento, fornecendo &e67108864&f (65536k) bytes de armazenamento.",
-  ],
   "task.4C5435BE5560E71B.title": "TodosOsDireitosReservados",
   "quest.69B7DE2283B4EE6C.quest_desc": [
     "A &bUnidade de Co Processamento de Fabricação&f ajuda a acelerar os trabalhos de fabricação, permitindo que os provedores de padrões enviem itens para seus dispositivos conectados mais rapidamente ou trabalhem simultaneamente para fazer vários ingredientes necessários.\n\nA unidade de co-processamento base do AE2 fornece uma 'thread' de co-processador para auxiliar nisso, enquanto a unidade de co-processamento de &dMEGA Cells&f fornece 4 threads em um único bloco.",
   ],
   "quest.5E7E35CCAF1C88EE.quest_subtitle": "O aspirador de itens oficial da sua rede ME!",
-  "quest.25DBA00422301EDC.title": "Componente de Armazenamento MEGA de 4M",
   "quest.51236544BFEF487B.title": "Caça a meteoritos",
   "quest.5BB887411B8B38FA.title": "Condensador de Matéria",
   "quest.1B686954D34A0F23.quest_subtitle": "Faz exatamente o que você esperaria",
@@ -277,9 +257,6 @@
   ],
   "quest.22C4318523A43B49.quest_subtitle": "[piada de usuário de Linux vai aqui]",
   "quest.6F3D0A248B5A9CA2.title": "Célula de Armazenamento Espacial",
-  "quest.51A57E142C686C8F.quest_desc": [
-    "O quinto e último Nível &5MEGA&r de Componente de Armazenamento, fornecendo &e268435456&f (262144k) bytes de armazenamento.",
-  ],
   "quest.1F7DFA5AA65F2812.quest_desc": [
     "O &bCartão de Aceleração&f, dependendo do dispositivo sendo atualizado com ele, aumentará a velocidade com que o dispositivo opera ou permitirá que o dispositivo realize mais operações de uma só vez.\n\nNo caso do &eMontador Molecular&f, um conjunto completo de 5 cartões reduz o tempo necessário para o MM concluir uma fabricação de um segundo (sem cartões) para um &otick&r.",
   ],
@@ -338,15 +315,10 @@
     "Os &eTerminais&f fornecem acesso a qualquer conteúdo de uma Rede ME. O &eTerminal ME&f padrão simplesmente lista tudo na rede como uma grande grade para puxar e inserir, semelhante a um único inventário.\n\nO &eTerminal de Fabricação&f é uma extensão do Terminal que também fornece uma grade de criação embutida, permitindo a criação conveniente usando qualquer item contido na rede e visível através da tela do terminal.",
   ],
   "quest.2077D64428E9C067.quest_subtitle": "Isso tem um uso além de criar cabos.",
-  "quest.460A8F17F3ED6CAF.quest_desc": [
-    "Chega um ponto em qualquer jogatina de um grande modpack em que mesmo o maior nível padrão de célula de armazenamento não é suficiente para a quantidade de itens e recursos que você pode estar acumulando.\n\nÉ aqui que o add-on &dMEGA Cells&f entra, estendendo os níveis de armazenamento disponíveis para o território dos megabytes. O primeiro desses novos níveis é dado pelo &bComponente de Armazenamento MEGA de 1M&f, fornecendo 1024 quilobytes, ou &e1048576&f bytes, de armazenamento.",
-  ],
-  "quest.460A8F17F3ED6CAF.title": "Componente de Armazenamento MEGA de 1M",
   "task.7FC3DAA1BD5016A0.title": "Cabos ME Inteligentes",
   "quest.68B0B3DAF1145191.quest_desc": [
     "Duas das primeiras coisas que você precisará para começar no AE2 são o &bCarregador&f e o &bInscritor&f.\n\nO &bCarregador&f, quando abastecido com energia, pegará &eCristais de Quartzo Certus&r e os carregará. Esses &eCristais Carregados de Quartzo Certus&r podem então ser usados na produção de &eFluix&f, outro recurso importante no mod. Ele também pode ser usado para carregar qualquer item que armazene energia.\n\nO &bInscritor&f pode ser usado para transformar os vários cristais de quartzo do AE2 em sua forma de pó, mas, mais importante, é usado para fabricar &eCircuitos Impressos&f e &eProcessadores Especiais&f, como ficará mais claro na próxima missão.",
   ],
-  "quest.0E809747193ED3A9.quest_subtitle": "x4^2",
   "quest.2C04B3BA507D5673.quest_desc": [
     "&bPadrões&f são o que contém uma receita codificada para ser realizada por um Provedor de Padrões. Para codificar uma receita em um Padrão, o &bTerminal de Codificação de Padrões&f deve ser usado.\n\nPadrões podem ser configurados para conter uma receita de &efabricação&f regular, que exigirá o uso de um &eMontador Molecular&f na face de seu Provedor, ou uma receita de '&eprocessamento&f' mais geral, onde quaisquer itens de entrada podem ser enviados pelo fornecedor para algum outro bloco de máquina ou planta de processamento especializada.",
   ],

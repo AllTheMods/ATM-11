@@ -20,77 +20,31 @@ $ServerEvents.recipes((allthemods) -> {
     id("allthemods:aeinfinitybooster/infinity_card")
   }
 
-  if ($Platform.isLoaded("megacells")) {
-    allthemods
-    .shaped("kubegroovy:universal_press", ["FPF", "CSL", "FEF"], [
-        F: "#c:ingots/sky_steel",
-        P: "ae2:silicon_press",
-        C: "ae2:calculation_processor_press",
-        S: "minecraft:slime_ball",
-        L: "ae2:logic_processor_press",
-        E: "ae2:engineering_processor_press"
-    ])
-    .id("allthemods:universal_press")
-  } else {
-    allthemods
-    .shaped("kubegroovy:universal_press", ["FPF", "CSL", "FEF"], [
-        F: "#c:ingots/steel",
-        P: "ae2:silicon_press",
-        C: "ae2:calculation_processor_press",
-        S: "minecraft:slime_ball",
-        L: "ae2:logic_processor_press",
-        E: "ae2:engineering_processor_press"
-    ])
-    .id("allthemods:universal_press")
-  }
+  def hasOmnicells = $Platform.isLoaded("ae2omnicells")
+  allthemods
+  .shaped("kubegroovy:universal_press", ["FPF", "CSL", "FEF"], [
+      F: hasOmnicells ? "ae2omnicells:ender_ingot" : "#c:ingots/steel",
+      P: "ae2:silicon_press",
+      C: "ae2:calculation_processor_press",
+      S: "minecraft:slime_ball",
+      L: "ae2:logic_processor_press",
+      E: "ae2:engineering_processor_press"
+  ])
+  .id("allthemods:universal_press")
 
   def universalPress = { input, output, id ->
     allthemods.recipes.ae2.inscriber(output,[top: "kubegroovy:universal_press", middle: input])
     .id("ae2:kgy/inscriber/universal_press/${id}")
-  }
-  def createCrystalAssemblerRecipe = { output, inputs, id, fluid = null ->
-    if (fluid) {
-      allthemods.recipes.extendedae.crystal_assembler(output, inputs, 10000,
-        fluid).id("extendedae:kgy/crystal_assembler/${id}")
-    } else {
-      allthemods.recipes.extendedae.crystal_assembler(output, inputs,
-        10000).id("extendedae:kgy/crystal_assembler/${id}")
-    }
-  }
-
-  if ($Platform.isLoaded("megacells")) {
-    createCrystalAssemblerRecipe(
-      "8x megacells:sky_bronze_ingot",
-      [
-        "4x ae2:charged_certus_quartz_crystal",
-        "4x minecraft:copper_ingot",
-        "4x ae2:sky_stone_block"
-      ],
-      "sky_bronze_ingot",
-      "100x minecraft:lava"
-    )
-    createCrystalAssemblerRecipe(
-      "8x megacells:sky_osmium_ingot",
-      [
-        "4x ae2:charged_certus_quartz_crystal",
-        "4x alltheores:osmium_ingot",
-        "4x ae2:sky_stone_block"
-      ],
-      "sky_osmium_ingot",
-      "100x minecraft:lava"
-    )
   }
 
   universalPress("#c:silicon", "ae2:printed_silicon", "printed_silicon")
   universalPress("ae2:certus_quartz_crystal", "ae2:printed_calculation_processor", "printed_calculation_processor")
   universalPress("minecraft:diamond", "ae2:printed_engineering_processor", "printed_engineering_processor")
   universalPress("minecraft:gold_ingot", "ae2:printed_logic_processor", "printed_logic_processor")
-  if ($Platform.isLoaded("megacells")) {
-    universalPress(
-      "megacells:sky_steel_ingot",
-      "megacells:printed_accumulation_processor",
-      "printed_accumulation_processor"
-    )
+  if (hasOmnicells) {
+    universalPress("ae2omnicells:ender_ingot", "ae2omnicells:omni_link_circuit_print", "omni_link_circuit_print")
+    universalPress("minecraft:netherite_scrap", "ae2omnicells:complex_link_circuit_print", "complex_link_circuit_print")
+    universalPress("ae2:singularity", "ae2omnicells:multidimensional_expansion_circuit_print", "multidimensional_expansion_circuit_print")
   }
 
   if ($Platform.isLoaded("appflux")) {
@@ -150,7 +104,7 @@ $ServerEvents.recipes((allthemods) -> {
 
   if ($Platform.isLoaded("extendedae")) {
     // duplicating universal press with the circuit slicer for when you used up all your presses
-    createCrystalAssemblerRecipe(
+    allthemods.recipes.extendedae.crystal_assembler(
       "extendedae:circuit_cutter",
       [
         "extendedae:machine_frame",
@@ -158,8 +112,8 @@ $ServerEvents.recipes((allthemods) -> {
         "kubegroovy:universal_press",
         "minecraft:stonecutter"
       ],
-      "circuit_cutter_from_universal"
-    )
+      10000
+    ).id("extendedae:kgy/crystal_assembler/circuit_cutter_from_universal")
 
     // making more circuit slicers with the universal press as both have the same capabilities
     allthemods.recipes.extendedaeCircuitCutter("kubegroovy:universal_press", ["minecraft:iron_block"],

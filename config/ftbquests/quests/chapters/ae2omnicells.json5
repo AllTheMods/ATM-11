@@ -1,0 +1,1512 @@
+{
+  id: "4B408423B2214122",
+  group: "1AC60211DE7427FC",
+  order_index: 3,
+  icon: {
+    id: "ae2omnicells:omni_cell_1k",
+    count: 1,
+  },
+  filename: "ae2omnicells",
+  default_quest_shape: "rsquare",
+  default_hide_dependency_lines: false,
+  autofocus_id: "101218203B137FB4",
+  quests: [
+    {
+      x: -11.0,
+      y: 1.0,
+      shape: "hexagon",
+      hide_dependent_lines: true,
+      dependencies: [
+        "68B0B3DAF1145191",
+      ],
+      size: 2.0,
+      id: "101218203B137FB4",
+      tasks: [
+        {
+          id: "2964FD259E358713",
+          type: "item",
+          item: {
+            id: "ae2omnicells:ender_ingot",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -9.5,
+      y: 5.0,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      dependencies: [
+        "101218203B137FB4",
+      ],
+      size: 1.0,
+      id: "511C0CAFC204AF32",
+      tasks: [
+        {
+          id: "30A48CB79C8C61C8",
+          type: "item",
+          item: {
+            id: "ae2omnicells:charged_ender_ingot",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -11.5,
+      y: 5.0,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      dependencies: [
+        "101218203B137FB4",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "52DEC4EFCC8D487B",
+      tasks: [
+        {
+          id: "2BBDE928DBF08F8A",
+          type: "item",
+          item: {
+            id: "kubegroovy:universal_press",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -8.0,
+      y: -1.5,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      dependencies: [
+        "101218203B137FB4",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "76A91584C2D17BB3",
+      tasks: [
+        {
+          id: "5070A240B16EE17E",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_housing",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -9.5,
+      y: 3.0,
+      shape: "rsquare",
+      dependencies: [
+        "101218203B137FB4",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "259F88D9A08CD855",
+      tasks: [
+        {
+          id: "1CD89DABA141E049",
+          type: "item",
+          item: {
+            id: "ae2omnicells:type_fuzzy_card",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -8.0,
+      y: 0.0,
+      shape: "rsquare",
+      dependencies: [
+        "511C0CAFC204AF32",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "48C3740F04879C2D",
+      tasks: [
+        {
+          id: "636DE8BD2DE4A984",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_link_print_press",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -6.3,
+      y: 0.0,
+      shape: "rsquare",
+      dependencies: [
+        "48C3740F04879C2D",
+        "52DEC4EFCC8D487B",
+        "48357A7486125C52",
+      ],
+      dependency_requirement: "one_completed",
+      size: 1.0,
+      id: "6800728D36DB83EC",
+      tasks: [
+        {
+          id: "2BF99B01918D3164",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_link_circuit_print",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -4.6,
+      y: 0.0,
+      shape: "hexagon",
+      dependencies: [
+        "6800728D36DB83EC",
+      ],
+      size: 1.2,
+      id: "76BCF04FE7177F95",
+      tasks: [
+        {
+          id: "3FCC02CC4B4E7959",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_link_processor",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.4,
+      y: -1.7999999999999998,
+      shape: "diamond",
+      dependencies: [
+        "2FB231069D2E4E77",
+        "76BCF04FE7177F95",
+      ],
+      size: 1.2,
+      id: "271363DE69E32016",
+      tasks: [
+        {
+          id: "0B5930E99F625561",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_1k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: -4.0,
+      shape: "rsquare",
+      dependencies: [
+        "271363DE69E32016",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0F684B8D564D5A94",
+      tasks: [
+        {
+          id: "380B7AFC1600ACFF",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_1k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.0,
+      y: -1.0,
+      shape: "diamond",
+      dependencies: [
+        "271363DE69E32016",
+      ],
+      size: 1.0,
+      id: "107F13C967D49152",
+      tasks: [
+        {
+          id: "39A4D6A02E890551",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_4k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -3.0,
+      y: -0.5,
+      shape: "rsquare",
+      dependencies: [
+        "107F13C967D49152",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7334493B5806BE5C",
+      tasks: [
+        {
+          id: "1ECAD65CD1C071AC",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_4k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: -1.5,
+      shape: "diamond",
+      dependencies: [
+        "107F13C967D49152",
+      ],
+      size: 1.0,
+      id: "4D031A5C0FD9ED3B",
+      tasks: [
+        {
+          id: "70AC4811C8601103",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_16k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: -2.5,
+      shape: "rsquare",
+      dependencies: [
+        "4D031A5C0FD9ED3B",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1FB3ECF8E0F90814",
+      tasks: [
+        {
+          id: "74A2A828F9C11F12",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_16k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: -0.5,
+      shape: "diamond",
+      dependencies: [
+        "4D031A5C0FD9ED3B",
+      ],
+      size: 1.0,
+      id: "6B7BAF529B4B753E",
+      tasks: [
+        {
+          id: "1B1E1B3549709C50",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_64k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 0.5,
+      shape: "rsquare",
+      dependencies: [
+        "6B7BAF529B4B753E",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "182EEB69412FB998",
+      tasks: [
+        {
+          id: "63886988338522B2",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_64k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: -1.0,
+      shape: "diamond",
+      dependencies: [
+        "6B7BAF529B4B753E",
+      ],
+      size: 1.0,
+      id: "63672E76F3D041AC",
+      tasks: [
+        {
+          id: "77EF6639936B4556",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_256k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: -2.0,
+      shape: "rsquare",
+      dependencies: [
+        "63672E76F3D041AC",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "47A422B4102D79D1",
+      tasks: [
+        {
+          id: "0A607867A9EC5AB9",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_256k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: -0.5,
+      shape: "diamond",
+      dependencies: [
+        "63672E76F3D041AC",
+      ],
+      size: 1.0,
+      id: "460A8F17F3ED6CAF",
+      tasks: [
+        {
+          id: "1ED54F5BAE0FADE8",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_1m",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "006EED7533375FD2",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+        {
+          id: "0CCA2A615FC13D4E",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+    {
+      x: 0.5,
+      y: -1.0,
+      shape: "rsquare",
+      dependencies: [
+        "460A8F17F3ED6CAF",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6341DC4E02DFB0E8",
+      tasks: [
+        {
+          id: "04A7C507EDDAE055",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_1m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: 0.0,
+      shape: "diamond",
+      dependencies: [
+        "460A8F17F3ED6CAF",
+      ],
+      size: 1.0,
+      id: "25DBA00422301EDC",
+      tasks: [
+        {
+          id: "40B37486AA9DD419",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_4m",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "5696B9C3D424839F",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+        {
+          id: "6F4B977A5ABF8D9D",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: 1.0,
+      shape: "rsquare",
+      dependencies: [
+        "25DBA00422301EDC",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "1E6EABA462A7F673",
+      tasks: [
+        {
+          id: "234628BA37B744BF",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_4m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 0.0,
+      shape: "diamond",
+      dependencies: [
+        "25DBA00422301EDC",
+      ],
+      size: 1.0,
+      id: "0E809747193ED3A9",
+      tasks: [
+        {
+          id: "6E2955EC62EA1E37",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_16m",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "2083392434D82627",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+        {
+          id: "379D919B4E2980AF",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 0.0,
+      shape: "rsquare",
+      dependencies: [
+        "0E809747193ED3A9",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "17ED59EC4A25B776",
+      tasks: [
+        {
+          id: "6D89F3D891E2A5DC",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_16m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 0.5,
+      shape: "diamond",
+      dependencies: [
+        "0E809747193ED3A9",
+      ],
+      size: 1.0,
+      id: "3CE3D9245F8EC005",
+      tasks: [
+        {
+          id: "12DED6DF890F4A1A",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_64m",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "4637E22B312275B1",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+        {
+          id: "31816695F102AA42",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: 2.0,
+      shape: "rsquare",
+      dependencies: [
+        "3CE3D9245F8EC005",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "19D0388AF85ACB66",
+      tasks: [
+        {
+          id: "72FFB74CD03C7744",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_64m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.6,
+      y: 1.2,
+      shape: "diamond",
+      dependencies: [
+        "3CE3D9245F8EC005",
+      ],
+      size: 1.2,
+      id: "51A57E142C686C8F",
+      tasks: [
+        {
+          id: "13AA316EA6E8CA30",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_component_256m",
+            count: 1,
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "3F61E69AB87C08FF",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 5871764666515020368,
+        },
+        {
+          id: "2C476542501AA8F8",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+    {
+      x: 1.5,
+      y: 2.5,
+      shape: "rsquare",
+      dependencies: [
+        "51A57E142C686C8F",
+        "76A91584C2D17BB3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "73EE5F39128774A6",
+      tasks: [
+        {
+          id: "5252A7303894E7B7",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_cell_256m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -5.3,
+      y: 1.65,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      dependencies: [
+        "76BCF04FE7177F95",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6FE1D1B64860503A",
+      tasks: [
+        {
+          id: "194DD78A903FBF3A",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_crafting_unit_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -7.0,
+      y: 1.65,
+      shape: "rsquare",
+      dependencies: [
+        "6FE1D1B64860503A",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "610F957CCEC96C74",
+      tasks: [
+        {
+          id: "692C49001D1D038E",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_crafting_monitor_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 1.65,
+      shape: "rsquare",
+      dependencies: [
+        "271363DE69E32016",
+        "6FE1D1B64860503A",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "76FE8A90766EF948",
+      tasks: [
+        {
+          id: "62CE815FAF530ED2",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_crafting_storage_1k_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.5,
+      y: 2.5,
+      shape: "rsquare",
+      dependencies: [
+        "51A57E142C686C8F",
+        "6FE1D1B64860503A",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "14698D9372F31AC2",
+      tasks: [
+        {
+          id: "2C71A1454D0372AF",
+          type: "item",
+          item: {
+            id: "ae2omnicells:omni_crafting_storage_256m_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -8.0,
+      y: 5.0,
+      shape: "rsquare",
+      dependencies: [
+        "511C0CAFC204AF32",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6E4C9EC6D3BD6D92",
+      tasks: [
+        {
+          id: "5BDC1D0263C5BD5F",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_link_print_press",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -6.3,
+      y: 5.0,
+      shape: "rsquare",
+      dependencies: [
+        "6E4C9EC6D3BD6D92",
+        "52DEC4EFCC8D487B",
+        "48357A7486125C52",
+      ],
+      dependency_requirement: "one_completed",
+      size: 1.0,
+      id: "32191F18B25C3BB6",
+      tasks: [
+        {
+          id: "3B731D1DB8A075D6",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_link_circuit_print",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -4.6,
+      y: 5.0,
+      shape: "hexagon",
+      dependencies: [
+        "32191F18B25C3BB6",
+      ],
+      size: 1.2,
+      id: "7D98F79419C4B844",
+      tasks: [
+        {
+          id: "608CE22C9EDF1276",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_link_processor",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.4,
+      y: 3.5999999999999996,
+      shape: "diamond",
+      dependencies: [
+        "2FB231069D2E4E77",
+        "7D98F79419C4B844",
+      ],
+      size: 1.2,
+      id: "54F840DEEDFDB313",
+      tasks: [
+        {
+          id: "05EA1B3B5152C1BF",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_1k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.0,
+      y: 4.5,
+      shape: "diamond",
+      dependencies: [
+        "54F840DEEDFDB313",
+      ],
+      size: 1.0,
+      id: "3A4F2020568B12E4",
+      tasks: [
+        {
+          id: "2013DB190E9897E9",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_4k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: 4.0,
+      shape: "diamond",
+      dependencies: [
+        "3A4F2020568B12E4",
+      ],
+      size: 1.0,
+      id: "3A1205710AAC7497",
+      tasks: [
+        {
+          id: "67DF0C022EE2E10B",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_16k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: 5.0,
+      shape: "diamond",
+      dependencies: [
+        "3A1205710AAC7497",
+      ],
+      size: 1.0,
+      id: "2EC22A577480C733",
+      tasks: [
+        {
+          id: "1258450D0C73D50D",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_64k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: 4.5,
+      shape: "diamond",
+      dependencies: [
+        "2EC22A577480C733",
+      ],
+      size: 1.0,
+      id: "23D3E018D8A6CC05",
+      tasks: [
+        {
+          id: "188813D3A7754A8B",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_256k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 5.0,
+      shape: "diamond",
+      dependencies: [
+        "23D3E018D8A6CC05",
+      ],
+      size: 1.0,
+      id: "1A9E4B37317A4DF5",
+      tasks: [
+        {
+          id: "6B970C9D293847D3",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_1m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: 5.5,
+      shape: "diamond",
+      dependencies: [
+        "1A9E4B37317A4DF5",
+      ],
+      size: 1.0,
+      id: "2673E087612CA37F",
+      tasks: [
+        {
+          id: "5B68776E1DCE8A67",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_4m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 5.5,
+      shape: "diamond",
+      dependencies: [
+        "2673E087612CA37F",
+      ],
+      size: 1.0,
+      id: "1E3E74394DCDEFDF",
+      tasks: [
+        {
+          id: "49E2D760CE4D31A8",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_16m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 6.0,
+      shape: "diamond",
+      dependencies: [
+        "1E3E74394DCDEFDF",
+      ],
+      size: 1.0,
+      id: "34F94A4912294ED1",
+      tasks: [
+        {
+          id: "63937DE9468B326F",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_64m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.6,
+      y: 6.6,
+      shape: "diamond",
+      dependencies: [
+        "34F94A4912294ED1",
+      ],
+      size: 1.2,
+      id: "1C39014E42BA027D",
+      tasks: [
+        {
+          id: "24EA717ABE8655F5",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_omni_cell_component_256m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -5.3,
+      y: 6.65,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      dependencies: [
+        "7D98F79419C4B844",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "320A95DA9B053CE3",
+      tasks: [
+        {
+          id: "43F55ECBD1AF1707",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_crafting_unit_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -7.0,
+      y: 6.65,
+      shape: "rsquare",
+      dependencies: [
+        "320A95DA9B053CE3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "0849FF4319BF10BA",
+      tasks: [
+        {
+          id: "30E3F3A61C278C2A",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_crafting_monitor_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 7.5,
+      shape: "rsquare",
+      dependencies: [
+        "54F840DEEDFDB313",
+        "320A95DA9B053CE3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6785D949E79EAEF7",
+      tasks: [
+        {
+          id: "2E51D9A749580C02",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_crafting_storage_1k_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 7.5,
+      shape: "rsquare",
+      dependencies: [
+        "1C39014E42BA027D",
+        "320A95DA9B053CE3",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "7376195F6C26A312",
+      tasks: [
+        {
+          id: "418E80DC3770CB4F",
+          type: "item",
+          item: {
+            id: "ae2omnicells:complex_crafting_storage_256m_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -8.0,
+      y: 10.0,
+      shape: "rsquare",
+      dependencies: [
+        "511C0CAFC204AF32",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "41DE9A6E3AB8318A",
+      tasks: [
+        {
+          id: "1D902F11AF502B33",
+          type: "item",
+          item: {
+            id: "ae2omnicells:multidimensional_expansion_print_press",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -6.3,
+      y: 10.0,
+      shape: "rsquare",
+      dependencies: [
+        "52DEC4EFCC8D487B",
+        "48357A7486125C52",
+        "41DE9A6E3AB8318A",
+      ],
+      dependency_requirement: "one_completed",
+      size: 1.0,
+      id: "10FB257F12D244B2",
+      tasks: [
+        {
+          id: "4CDB068839532655",
+          type: "item",
+          item: {
+            id: "ae2omnicells:multidimensional_expansion_circuit_print",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -4.6,
+      y: 10.0,
+      shape: "hexagon",
+      dependencies: [
+        "10FB257F12D244B2",
+      ],
+      size: 1.2,
+      id: "09AED75B7B43A120",
+      tasks: [
+        {
+          id: "3F375AA163A3D519",
+          type: "item",
+          item: {
+            id: "ae2omnicells:multidimensional_expansion_processor",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.4,
+      y: 9.0,
+      shape: "diamond",
+      dependencies: [
+        "2FB231069D2E4E77",
+        "09AED75B7B43A120",
+      ],
+      size: 1.2,
+      id: "6744DF7A2B88216A",
+      tasks: [
+        {
+          id: "0BE20FFAC92C1E25",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_1k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.0,
+      y: 10.0,
+      shape: "diamond",
+      dependencies: [
+        "6744DF7A2B88216A",
+      ],
+      size: 1.0,
+      id: "3DF1BA11DC9223CD",
+      tasks: [
+        {
+          id: "1D0650F3027AE1E8",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_4k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: 9.5,
+      shape: "diamond",
+      dependencies: [
+        "3DF1BA11DC9223CD",
+      ],
+      size: 1.0,
+      id: "10A90D7CECBEB73A",
+      tasks: [
+        {
+          id: "15AFA9E391685316",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_16k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.5,
+      y: 10.5,
+      shape: "diamond",
+      dependencies: [
+        "10A90D7CECBEB73A",
+      ],
+      size: 1.0,
+      id: "1288F7A275EF85D1",
+      tasks: [
+        {
+          id: "459648327F7E05E3",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_64k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: 10.0,
+      shape: "diamond",
+      dependencies: [
+        "1288F7A275EF85D1",
+      ],
+      size: 1.0,
+      id: "0C94833C6B6CC12E",
+      tasks: [
+        {
+          id: "561A0B6B0E0639C0",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_256k",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 10.5,
+      shape: "diamond",
+      dependencies: [
+        "0C94833C6B6CC12E",
+      ],
+      size: 1.0,
+      id: "413260CD6DB5DF50",
+      tasks: [
+        {
+          id: "459D417DF0457E62",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_1m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -1.0,
+      y: 11.0,
+      shape: "diamond",
+      dependencies: [
+        "413260CD6DB5DF50",
+      ],
+      size: 1.0,
+      id: "19AF0FDC731174FA",
+      tasks: [
+        {
+          id: "1911CAC2ED9595AA",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_4m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.0,
+      y: 11.0,
+      shape: "diamond",
+      dependencies: [
+        "19AF0FDC731174FA",
+      ],
+      size: 1.0,
+      id: "221967B05C63159F",
+      tasks: [
+        {
+          id: "3E7F676A9F63CDD4",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_16m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 11.5,
+      shape: "diamond",
+      dependencies: [
+        "221967B05C63159F",
+      ],
+      size: 1.0,
+      id: "3BA2971F376BB7E8",
+      tasks: [
+        {
+          id: "09DCE10386FFE7A9",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_64m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: 0.6,
+      y: 12.0,
+      shape: "diamond",
+      dependencies: [
+        "3BA2971F376BB7E8",
+      ],
+      size: 1.2,
+      id: "43E06B9806A99855",
+      tasks: [
+        {
+          id: "711C262E8A20D15A",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_omni_cell_component_256m",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -5.3,
+      y: 11.65,
+      shape: "rsquare",
+      hide_dependent_lines: true,
+      dependencies: [
+        "09AED75B7B43A120",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "4B199CB209BB2228",
+      tasks: [
+        {
+          id: "4960B1393C9DA1E7",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_crafting_unit_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -7.0,
+      y: 11.65,
+      shape: "rsquare",
+      dependencies: [
+        "4B199CB209BB2228",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "6462FDA5FDFDA76D",
+      tasks: [
+        {
+          id: "37AA4844CCA62458",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_crafting_monitor_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -2.5,
+      y: 13.0,
+      shape: "rsquare",
+      dependencies: [
+        "4B199CB209BB2228",
+        "6744DF7A2B88216A",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "14C979EAC64CE588",
+      tasks: [
+        {
+          id: "3792A4406EDD5523",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_crafting_storage_1k_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      x: -0.5,
+      y: 13.0,
+      shape: "rsquare",
+      dependencies: [
+        "4B199CB209BB2228",
+        "43E06B9806A99855",
+      ],
+      size: 1.0,
+      optional: true,
+      id: "04D9A3AD299A6D6F",
+      tasks: [
+        {
+          id: "4A3186E745D7DF1D",
+          type: "item",
+          item: {
+            id: "ae2omnicells:quantum_crafting_storage_256m_block",
+            count: 1,
+          },
+        },
+      ],
+    },
+    {
+      icon: {
+        id: "kubegroovy:lava_cell",
+        count: 1,
+      },
+      x: 2.5,
+      y: 12.0,
+      dependencies: [
+        "43E06B9806A99855",
+      ],
+      size: 1.0,
+      id: "0F03E75CF79BADD7",
+      tasks: [
+        {
+          id: "700381466CC95F2F",
+          type: "item",
+          item: {
+            id: "ftbfiltersystem:smart_filter",
+            count: 1,
+            components: {
+              "ftbfiltersystem:filter": "or(item(kubegroovy:lava_cell)item(kubegroovy:dirt_cell))",
+            },
+          },
+        },
+      ],
+      rewards: [
+        {
+          id: "02FA8EBB8F66537E",
+          type: "random",
+          exclude_from_claim_all: true,
+          table_id: 727499692191347770,
+        },
+        {
+          id: "2910ADE44D5A59C3",
+          type: "xp",
+          xp: 100,
+        },
+      ],
+    },
+  ],
+  quest_links: [
+    {
+      linked_quest: "68B0B3DAF1145191",
+      x: -11.0,
+      y: -1.5,
+      id: "1C758A8D1852E251",
+    },
+  ],
+  images: [
+  ],
+}

@@ -6,24 +6,15 @@
 package server_scripts.progression
 
 $ServerEvents.recipes((allthemods) -> {
-  if ($Platform.isLoaded("powah") && $Platform.isLoaded("ae2") && $Platform.isLoaded("megacells")) {
+  if ($Platform.isLoaded("powah") && $Platform.isLoaded("ae2")) {
     // AE2
-    allthemods
-    .custom([
-        type: "powah:energizing",
-        energy: 2147483647,
-        ingredients: [
-          $Ingredient.of("megacells:mega_energy_cell").toJson(),
-          $Ingredient.of("megacells:mega_energy_cell").toJson(),
-          $Ingredient.of("allthetweaks:atm_star").toJson(),
-          $Ingredient.of("megacells:mega_energy_cell").toJson(),
-          $Ingredient.of("megacells:mega_energy_cell").toJson()
-        ],
-        result: [
-          count: 1,
-          id: "ae2:creative_energy_cell"
-        ]
-    ])
+    allthemods.recipes.powahEnergizing("ae2:creative_energy_cell", [
+        "ae2:dense_energy_cell",
+        "ae2:dense_energy_cell",
+        "allthetweaks:atm_star",
+        "ae2:dense_energy_cell",
+        "ae2:dense_energy_cell"
+      ], 2_147_483_647L)
     .id("allthemods:energizing/ae2_creative_energy_cell")
   }
 

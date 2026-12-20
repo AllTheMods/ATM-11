@@ -12,8 +12,10 @@ $ServerEvents.recipes((allthemods) -> {
     $Platform.isLoaded("occultism") &&
     $Platform.isLoaded("productivetrees") &&
     $Platform.isLoaded("hostilenetworks") &&
-    $Platform.isLoaded("cataclysm") &&
-    $Platform.isLoaded("justdirethings")
+    $Platform.isLoaded("iceandfire") &&
+    $Platform.isLoaded("justdirethings") &&
+    $Platform.isLoaded("productivebees") &&
+    $Platform.isLoaded("witchery")
   ) {
     allthemods
     .shaped("allthetweaks:dragon_soul", ["CDA", "SNI", "BGE"], [
@@ -28,11 +30,9 @@ $ServerEvents.recipes((allthemods) -> {
           "hostilenetworks:data_model[hostilenetworks:data_model=\"hostilenetworks:ender_dragon\",hostilenetworks:data=1254]"
         ],
         I: "allthemodium:piglich_heart_block",
-        B: "productivebees:spawn_egg_configurable_bee[entity_data={id:\"productivebees:configurable_bee\",type:\"productivebees:soul_lava\"}]",
-        G: "cataclysm:abyssal_sacrifice",
-        E: $Platform.isLoaded("eternal_starlight")
-        ? "eternal_starlight:chain_of_souls"
-        : "ftbquests:missing_item[ftbquests:missing_item=\"eternal_starlight:chain_of_souls\"]"
+        B: "productivebees:spawn_egg_configurable_bee[entity_data={id:\"productivebees:configurable_bee\",type:\"productivebees:atm/soul_lava\"}]",
+        G: "iceandfire:fire_dragon_heart",
+        E: "witchery:soul_of_the_world"
     ])
     .id("allthemods:allthetweaks/dragon_soul")
   }
@@ -40,20 +40,20 @@ $ServerEvents.recipes((allthemods) -> {
   if (
     $Platform.isLoaded("advanced_ae") &&
     $Platform.isLoaded("ae2") &&
-    ($Platform.isLoaded("megacells") || $Platform.isLoaded("modern_industrialization")) &&
-    $Platform.isLoaded("pneumaticcraft") &&
+    $Platform.isLoaded("ae2omnicells") &&
+    $Platform.isLoaded("energizedpower") &&
     $Platform.isLoaded("ironfurnaces") &&
-    $Platform.isLoaded("irons_spellbooks")
+    $Platform.isLoaded("thaumaturge")
   ) {
     // Improbable Probability Device
     allthemods
     .shaped("allthetweaks:improbable_probability_device", ["ABA", "CGC", "FDF"], [
         A: "advanced_ae:shattered_singularity",
         B: "ae2:singularity",
-        C: $Ingredient.of(["megacells:portable_item_cell_256m", "modern_industrialization:blastproof_casing"]),
-        D: "pneumaticcraft:aerial_interface",
+        C: "ae2omnicells:quantum_omni_cell_component_256m",
+        D: "energizedpower:teleporter_processing_unit",
         F: "ironfurnaces:million_furnace",
-        G: "irons_spellbooks:lightning_upgrade_orb"
+        G: "thaumaturge:primordial_pearl"
     ])
     .id("allthemods:allthetweaks/improbable_probability_device")
   }
@@ -77,26 +77,26 @@ $ServerEvents.recipes((allthemods) -> {
 
   if (
     $Platform.isLoaded("productivebees") &&
-    $Platform.isLoaded("industrialforegoing") &&
-    $Platform.isLoaded("deeperdarker") &&
+    $Platform.isLoaded("enderio") &&
+    $Platform.isLoaded("witchery") &&
     $Platform.isLoaded("generatorgalore") &&
-    $Platform.isLoaded("irons_spellbooks") &&
+    $Platform.isLoaded("thaumaturge") &&
     $Platform.isLoaded("mysticalagriculture") &&
-    $Platform.isLoaded("ars_nouveau") &&
     $Platform.isLoaded("mysticalagradditions") &&
-    $Platform.isLoaded("apothic_attributes")
+    $Platform.isLoaded("apothic_attributes") &&
+    $Platform.isLoaded("arsmagicalegacy")
   ) {
     // Withers Compass
     allthemods
     .shaped("allthetweaks:withers_compass", ["ABC", "DEF", "GHI"], [
         A: "productivebees:configurable_comb[productivebees:bee_type=\"productivebees:withered\"]",
-        B: "industrialforegoing:wither_builder",
-        C: "deeperdarker:heart_of_the_deep",
+        B: "enderio:powered_spawner",
+        C: "witchery:demon_heart",
         D: "generatorgalore:netherstar_generator_64x",
-        E: "irons_spellbooks:scroll[irons_spellbooks:spell_container={data:[{id:\"irons_spellbooks:wither_skull\",index:0,level:10,locked:1b}],maxSpells:1,mustEquip:0b,spellWheel:0b}]",
+        E: "arsmagicalegacy:affinity_essence[arsmagicalegacy:affinity=\"arsmagicalegacy:ender\"]",
         F: "mysticalagriculture:witherproof_bricks",
         G: "minecraft:tipped_arrow[potion_contents={potion:\"apothic_attributes:long_wither\"}]",
-        H: "ars_nouveau:glyph_wither",
+        H: "thaumaturge:focus_3",
         I: "mysticalagradditions:nether_star_crux"
     ])
     .id("allthemods:allthetweaks/withers_compass")
@@ -105,20 +105,21 @@ $ServerEvents.recipes((allthemods) -> {
   if (
     $Platform.isLoaded("generatorgalore") &&
     $Platform.isLoaded("ironfurnaces") &&
-    $Platform.isLoaded("bigreactors") &&
-    ($Platform.isLoaded("modern_industrialization") || $Platform.isLoaded("create")) &&
+    $Platform.isLoaded("energizedpower") &&
+    $Platform.isLoaded("oritech") &&
     $Platform.isLoaded("mysticalagradditions") &&
     $Platform.isLoaded("forbidden_arcanus") &&
     $Platform.isLoaded("mysticalagriculture") &&
-    $Platform.isLoaded("evilcraft")
+    $Platform.isLoaded("evilcraft") &&
+    $Platform.isLoaded("justdirethings")
   ) {
     // Philosopher's Fuel
     allthemods
     .shaped("allthetweaks:philosophers_fuel", ["ABC", "DEF", "GHI"], [
         A: "generatorgalore:ender_generator",
         B: "ironfurnaces:rainbow_coal",
-        C: "bigreactors:insanite_block",
-        D: $Ingredient.of(["modern_industrialization:uranium_fuel_rod_quad", "create:blaze_burner"]),
+        C: "energizedpower:advanced_alloy_block",
+        D: "oritech:reactor_quad_rod",
         E: "mysticalagradditions:insanium_coal_block",
         F: "forbidden_arcanus:smelter_prism",
         G: "mysticalagriculture:awakened_supremium_ingot_block",
@@ -131,8 +132,8 @@ $ServerEvents.recipes((allthemods) -> {
   if (
     $Platform.isLoaded("powah") &&
     $Platform.isLoaded("ae2wtlib") &&
-    ($Platform.isLoaded("modern_industrialization") || $Platform.isLoaded("create")) &&
-    $Platform.isLoaded("immersiveengineering") &&
+    $Platform.isLoaded("oritech") &&
+    $Platform.isLoaded("energizedpower") &&
     $Platform.isLoaded("advanced_ae") &&
     $Platform.isLoaded("aeinfinitybooster")
   ) {
@@ -141,9 +142,9 @@ $ServerEvents.recipes((allthemods) -> {
     .shaped("allthetweaks:nexium_emitter", ["A B", " CF", "GED"], [
         A: "powah:player_transmitter_nitro",
         B: "ae2wtlib:wireless_universal_terminal[ae2wtlib:has_ex_pattern_access_terminal={},ae2wtlib:has_pattern_encoding_terminal={},ae2wtlib:has_crafting_terminal={},ae2wtlib:has_pattern_access_terminal={},ae2:stored_energy=6400000.0d]",
-        F: [$Item.of("advanced_ae:flight_card")],
-        D: $Ingredient.of(["modern_industrialization:large_advanced_motor", "create:mechanical_arm"]),
-        E: "immersiveengineering:tesla_coil",
+        F: "advanced_ae:flight_card",
+        D: "oritech:motor",
+        E: "energizedpower:energized_crystal_matrix",
         C: "advanced_ae:quantum_multi_threader",
         G: "aeinfinitybooster:infinity_card"
     ])
@@ -153,8 +154,8 @@ $ServerEvents.recipes((allthemods) -> {
   if (
     $Platform.isLoaded("forbidden_arcanus") &&
     $Platform.isLoaded("evilcraft") &&
-    $Platform.isLoaded("stevescarts") &&
-    $Platform.isLoaded("cataclysm") &&
+    $Platform.isLoaded("oritech") &&
+    $Platform.isLoaded("iceandfire") &&
     $Platform.isLoaded("twilightforest")
   ) {
     // Oblivion Shard
@@ -163,10 +164,10 @@ $ServerEvents.recipes((allthemods) -> {
         A: "forbidden_arcanus:eternal_stella",
         C: "evilcraft:mace_of_destruction[cyclopscore:fluid_content={amount:4000,id:\"evilcraft:blood\"}]",
         B: "evilcraft:piercing_vengeance_focus",
-        D: "stevescarts:module_galgadorian_drill",
-        E: "cataclysm:meat_shredder",
+        D: "oritech:promethium_pickaxe",
+        E: "iceandfire:dragonsteel_fire_sword",
         G: "twilightforest:snow_queen_trophy",
-        F: "cataclysm:void_forge"
+        F: "iceandfire:dragonsteel_lightning_block"
     ])
     .id("allthemods:allthetweaks/oblivion_shard")
   }
@@ -174,25 +175,23 @@ $ServerEvents.recipes((allthemods) -> {
   if (
     $Platform.isLoaded("oritech") &&
     $Platform.isLoaded("ae2") &&
-    $Platform.isLoaded("pneumaticcraft") &&
     $Platform.isLoaded("justdirethings") &&
-    $Platform.isLoaded("pocketstorage") &&
+    $Platform.isLoaded("sophisticatedbackpacks") &&
     $Platform.isLoaded("occultism") &&
     $Platform.isLoaded("rootsclassic") &&
-    $Platform.isLoaded("industrialforegoing") &&
     $Platform.isLoaded("evilcraft")
   ) {
     // Pulsating Black Hole
     allthemods
     .shaped("allthetweaks:pulsating_black_hole", ["ABC", "DEF", "GHI"], [
-        A: "oritech:nuke",
+        A: "oritech:particle_accelerator",
         B: "ae2:quantum_ring",
-        C: "pneumaticcraft:micromissiles",
+        C: "oritech:enderic_railgun",
         D: "justdirethings:paradoxmachine",
-        E: "pocketstorage:psu_4",
+        E: "sophisticatedbackpacks:netherite_backpack",
         F: "occultism:stable_wormhole",
         G: "rootsclassic:crystal_staff",
-        H: "industrialforegoing:mycelial_explosive",
+        H: "oritech:atomic_forge",
         I: "evilcraft:lightning_bomb"
     ])
     .id("allthemods:pressure/allthetweaks/pulsating_black_hole")

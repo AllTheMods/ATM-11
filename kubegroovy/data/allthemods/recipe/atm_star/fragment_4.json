@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:infusion",
+  "catalyst": "allthetweaks:dragon_soul",
+  "components": [
+    "allthetweaks:oblivion_shard",
+    "allthetweaks:withers_compass",
+    "stellaris:heart_of_luna_trophy",
+    "neovitae:prismatic_spiritus_gem"
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 64
+    }
+  ],
+  "instability": 6,
+  "result": {
+    "id": "kubegroovy:atm_star_shard_4"
+  }
+}

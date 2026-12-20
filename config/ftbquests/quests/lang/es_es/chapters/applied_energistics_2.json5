@@ -18,7 +18,6 @@
     "",
     "Las redes sin un &bControlador ME&f se conocen como redes 'ad-hoc' y solo admiten un máximo de 8 canales.",
   ],
-  "quest.460A8F17F3ED6CAF.quest_subtitle": "El primer MEGAbyte.",
   "quest.7EFBAF3E281D2EBE.quest_desc": [
     "El &bBus de Almacenamiento ME&f, cuando se enfrenta a algún contenedor de almacenamiento externo, permitirá que el contenedor se use como si fuera parte de la red ME, permitiendo que los objetos se saquen del contenedor o se inserten en él puramente a través de ME. ",
     "",
@@ -26,7 +25,6 @@
   ],
   "quest.51236544BFEF487B.quest_subtitle": "'CÓMIC #42: buscando a bobby [Fischer]'",
   "quest.79D2617E01481281.title": "Cuarzo Certus",
-  "quest.0E809747193ED3A9.title": "Componente de Almacenamiento de 16M",
   "task.7E0D9E6342295AB0.title": "Prólogo sobre Canales",
   "quest.22C4318523A43B49.title": "Terminales",
   "quest.4597D3B3BDC2BED5.quest_desc": [
@@ -59,7 +57,7 @@
   "quest.5233A447BAA4593C.quest_desc": [
     "El &bCable Inteligente ME&f y el &bCable Inteligente Denso&f funcionan idénticamente a los cables cubiertos en términos de distribución de canales, pero también mostrarán visiblemente la cantidad de canales que están utilizando como líneas de colores a lo largo de ellos.",
   ],
-  "quest.0F03E75CF79BADD7.quest_subtitle": "A granel y cortado",
+  "quest.0F03E75CF79BADD7.quest_subtitle": "&c&o<WIP>",
   "quest.140DE53DC0FCD9F4.quest_desc": [
     "El &bPlano de Aniquilación ME&f puede usarse para romper automáticamente cualquier bloque frente a él y devolver cualquier cosa soltada por el bloque directamente a la red ME. ",
     "",
@@ -102,11 +100,7 @@
   "quest.523853C1C4E688BA.quest_subtitle": "x4^3",
   "quest.6431A384DDFBF439.title": "Herramientas de Red",
   "quest.523853C1C4E688BA.title": "Componente de Almacenamiento de 64k",
-  "quest.0F03E75CF79BADD7.quest_desc": [
-    "MEGA Cells&f ofrece la exclusiva &bCelda de Almacenamiento de Objetos a Granel&f, que está limitada a no más de &oun&r tipo de objeto almacenable por celda pero puede almacenar un número prácticamente &o&lINFINITO&r* de ese tipo de objeto. Antes de que pueda aceptar un tipo de objeto, debe filtrarse por adelantado usando un Banco de Trabajo de Celdas.",
-    "",
-    "*&oTécnicamente \"long máximo\". Si sabes, sabes.&r",
-  ],
+  "quest.0F03E75CF79BADD7.quest_desc": ["&c&o<WIP>"],
   "quest.5AA3E5DFECB4AC4D.quest_desc": [
     "Naturalmente, AE2 proporciona su propia forma de acelerar drásticamente el crecimiento de los cristales.",
     "",
@@ -170,9 +164,7 @@
     "",
     "Para los fluidos, 1 byte equivale a 8 cubos (8000mb).",
   ],
-  "quest.3CE3D9245F8EC005.title": "Componente de Almacenamiento de 64M",
   "task.64EAD3DE84E94F02.title": "Cables Cubiertos ME",
-  "quest.3CE3D9245F8EC005.quest_subtitle": "x4^3",
   "quest.51DE3157DE3E57B8.title": "Fabricación Automática",
   "quest.5233A447BAA4593C.quest_subtitle": "'I.N.T.E.L.I.G.E.N.T.E.'",
   "quest.16299B9AE87257DC.quest_subtitle": "Esto es por lo que estás aquí",
@@ -224,12 +216,8 @@
     "Cuando se inserta una celda en una ranura de entrada a la izquierda, el Puerto E/S se puede alternar para vaciar la celda en otros almacenamientos ME o llenar la celda (idealmente, particionada) con ciertos elementos distribuidos en otros almacenamientos.",
   ],
   "quest.51DE3157DE3E57B8.quest_subtitle": "Pedido listo",
-  "quest.25DBA00422301EDC.quest_desc": [
-    "El segundo tier MEGA de componente de almacenamiento, proporcionando &e4194304&f (4096k) bytes de almacenamiento.",
-  ],
-  "quest.0F03E75CF79BADD7.title": "Almacenamiento de Objetos a Granel",
+  "quest.0F03E75CF79BADD7.title": "Celdas de almacenamiento infinito",
   "quest.2077D64428E9C067.title": "Olvidé Mencionar",
-  "quest.25DBA00422301EDC.quest_subtitle": "x4",
   "quest.4E8A05C3BFA80540.quest_desc": [
     "Podría decirse que el aspecto más importante de Applied Energistics 2 es su sistema de almacenamiento, que utiliza &eCeldas de Almacenamiento&f digitales.\\nEstas celdas son accesibles a través de un &eCofre ME&r para celdas individuales, o un &eDrive ME&r para múltiples celdas.",
     "",
@@ -237,7 +225,6 @@
     "",
     "El &bDrive ME&f puede contener hasta 10 Celdas de Almacenamiento variadas en el espacio de un solo bloque y un solo canal ME.\\nSin embargo, no proporciona su propia pantalla de terminal, lo que requiere algún terminal externo en otro lugar de la red para acceder al almacenamiento.",
   ],
-  "quest.51A57E142C686C8F.title": "Componente de Almacenamiento de 256M",
   "quest.5E7E35CCAF1C88EE.quest_desc": [
     "El &bBus de Importación ME&f succiona periódicamente objetos del almacenamiento externo al que está orientado el bus. Opcionalmente, se puede filtrar para que solo tome ciertos objetos de dicho inventario.",
   ],
@@ -248,13 +235,9 @@
     "",
     "Todos los cables también se pueden craftear con tinte para colorearlos. Los cables sin color ('Fluix') pueden conectarse a cualquier otro color de cable, pero por lo demás, los cables de diferentes colores nunca se conectarán entre sí.",
   ],
-  "quest.51A57E142C686C8F.quest_subtitle": "x4^4",
   "task.7241918F270CA402.title": "Interfaz ME",
   "quest.3E3DF8E967D95DB0.title": "Materia Hiper-Condensada",
   "quest.68B0B3DAF1145191.quest_subtitle": "Lo Primero es lo Primero",
-  "quest.0E809747193ED3A9.quest_desc": [
-    "El tercer tier MEGA de componente de almacenamiento, proporcionando &e16777216&f (16384k) bytes de almacenamiento.",
-  ],
   "quest.1B686954D34A0F23.title": "Llave Inglesa de Cuarzo",
   "quest.30E853CE699E669B.quest_subtitle": "Descarga más RAM",
   "quest.68B0B3DAF1145191.title": "Lo Primero es lo Primero",
@@ -269,9 +252,6 @@
   "quest.083D458032F0325C.quest_desc": [
     "El &bBus de Exportación ME&f expulsa periódicamente los objetos de su filtro de lista blanca hacia cualquier almacenamiento externo al que esté orientado el bus. A diferencia del Bus de Importación, el Bus de Exportación no puede funcionar sin ser filtrado.",
   ],
-  "quest.3CE3D9245F8EC005.quest_desc": [
-    "El cuarto tier MEGA de componente de almacenamiento, proporcionando &e67108864&f (65536k) bytes de almacenamiento.",
-  ],
   "task.4C5435BE5560E71B.title": "TodosLosDerechosReservados",
   "quest.69B7DE2283B4EE6C.quest_desc": [
     "La &bUnidad de Coprocesamiento de Crafteo&f ayuda a acelerar los trabajos de crafteo permitiendo a los proveedores de patrones enviar objetos a sus dispositivos conectados más rápido o trabajar simultáneamente para hacer múltiples ingredientes requeridos.",
@@ -279,7 +259,6 @@
     "El coprocesador base de AE2 proporciona un 'hilo' de coprocesador para ayudar en esto, mientras que la unidad de coprocesamiento de &dCélulas MEGA&f proporciona 4 hilos en un solo bloque de este tipo.",
   ],
   "quest.5E7E35CCAF1C88EE.quest_subtitle": "La I",
-  "quest.25DBA00422301EDC.title": "Componente de Almacenamiento de 4M",
   "quest.51236544BFEF487B.title": "Caza de meteoritos",
   "quest.5BB887411B8B38FA.title": "Materia Condensada",
   "quest.1B686954D34A0F23.quest_subtitle": "Hace exactamente lo que esperarías",
@@ -327,9 +306,6 @@
   ],
   "quest.22C4318523A43B49.quest_subtitle": "[broma de usuario de Linux va aquí]",
   "quest.6F3D0A248B5A9CA2.title": "Célula de Almacenamiento Espacial",
-  "quest.51A57E142C686C8F.quest_desc": [
-    "El quinto y último MEGA nivel de componente de almacenamiento, que proporciona &e268435456&f (262144k) bytes de almacenamiento.",
-  ],
   "quest.1F7DFA5AA65F2812.quest_desc": [
     "La &bTarjeta de Aceleración&f, dependiendo del dispositivo que se mejore con ella, aumentará la velocidad a la que opera el dispositivo o permitirá que el dispositivo realice más operaciones de una vez.",
     "",
@@ -402,12 +378,6 @@
     "El &eTerminal de Fabricación ME&f es una extensión del Terminal ME que también proporciona una cuadrícula de fabricación incorporada, permitiendo una fabricación conveniente usando cualquier objeto contenido en la red y visible a través de la pantalla del terminal.",
   ],
   "quest.2077D64428E9C067.quest_subtitle": "Esto tiene un uso más allá de fabricar cables.",
-  "quest.460A8F17F3ED6CAF.quest_desc": [
-    "Llega un punto en cualquier partida de un modpack grande donde incluso el nivel estándar más alto de celda de almacenamiento no es suficiente para la cantidad de objetos y recursos que puedes estar acumulando.",
-    "",
-    "Aquí es donde entra en juego el complemento &dMEGA Cells&f, extendiendo los niveles disponibles de almacenamiento al territorio de los megabytes. El primero de estos nuevos niveles lo proporciona el &bComponente de Almacenamiento MEGA de 1M&f, que proporciona 1024 &okilo&rbytes, o &e1048576&f bytes, de almacenamiento.",
-  ],
-  "quest.460A8F17F3ED6CAF.title": "Componente de Almacenamiento de 1M",
   "task.7FC3DAA1BD5016A0.title": "Cables Inteligentes ME",
   "quest.68B0B3DAF1145191.quest_desc": [
     "Dos de las primeras cosas que necesitarás para empezar en AE2 son el &bCargador&f y el &bInscriptor&f.",
@@ -416,7 +386,6 @@
     "",
     "El &bInscriptor&f se puede usar para convertir los diversos cristales de cuarzo en AE2 en su forma de polvo, pero lo más importante es que se usa para fabricar &eCircuitos Impresos&f y &eProcesadores&f especiales, como quedará más claro en la siguiente misión.",
   ],
-  "quest.0E809747193ED3A9.quest_subtitle": "x4^2",
   "quest.2C04B3BA507D5673.quest_desc": [
     "Los &bPatrones&f son lo que contiene una receta codificada para ser cumplida por un Proveedor de Patrones. Para codificar una receta en un Patrón, debe usarse el &bTerminal de Codificación de Patrones ME&f.",
     "",

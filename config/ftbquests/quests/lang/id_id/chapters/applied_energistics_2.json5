@@ -13,7 +13,6 @@
   "quest.78311531069807DE.quest_desc": [
     "Setiap jaringan ME memiliki sejumlah &echannels&f yang tersedia, yang menentukan berapa banyak perangkat yang bisa terhubung. Perangkat yang menangani I/O data akan memakan channel, sedangkan komponen daya seperti Energy Cell tidak.\\\\n\\\\nJaringan tanpa controller (ad-hoc) hanya mendukung maksimal 8 channel.",
   ],
-  "quest.460A8F17F3ED6CAF.quest_subtitle": "Megabyte Pertama",
   "quest.7EFBAF3E281D2EBE.quest_desc": [
     "&bME Storage Bus&f memungkinkan peti atau penyimpanan eksternal dianggap sebagai bagian dari jaringan ME. Kamu bisa mengambil atau memasukkan item ke sana murni melalui antarmuka ME. ",
     "",
@@ -21,7 +20,6 @@
   ],
   "quest.51236544BFEF487B.quest_subtitle": "Berburu Meteorit",
   "quest.79D2617E01481281.title": "Certus Quartz",
-  "quest.0E809747193ED3A9.title": "Komponen Penyimpanan 16M",
   "task.7E0D9E6342295AB0.title": "Tentang Channel",
   "quest.22C4318523A43B49.title": "Terminal",
   "quest.4597D3B3BDC2BED5.quest_desc": [
@@ -49,7 +47,7 @@
   "quest.5233A447BAA4593C.quest_desc": [
     "&bME Smart Cable&f dan &bDense Smart Cable&f berfungsi sama dengan kabel covered dalam hal distribusi channel, tetapi juga menampilkan jumlah channel yang sedang digunakan berupa garis-garis berwarna pada kabel tersebut.",
   ],
-  "quest.0F03E75CF79BADD7.quest_subtitle": "Penyimpanan Masal",
+  "quest.0F03E75CF79BADD7.quest_subtitle": "&c&o<WIP>",
   "quest.140DE53DC0FCD9F4.quest_desc": [
     "&bME Annihilation Plane&f dapat digunakan untuk menghancurkan blok di depannya secara otomatis dan memasukkan hasil jatuhan blok tersebut langsung ke jaringan ME. ",
     "",
@@ -89,9 +87,7 @@
   "quest.1F7DFA5AA65F2812.title": "Acceleration Card",
   "quest.525F25F4ADE45B50.title": "ME Formation Plane",
   "quest.523853C1C4E688BA.title": "Komponen Penyimpanan 64k",
-  "quest.0F03E75CF79BADD7.quest_desc": [
-    "&fMEGA Cells&f menawarkan &bBulk Item Storage Cell&f, yang dibatasi hanya untuk &osatu&r jenis item per cell tetapi dapat menyimpan jumlah yang secara praktis &o&lTAK TERHINGGA&r* dari jenis item tersebut. Sebelum bisa menerima item, cell ini harus difilter terlebih dahulu menggunakan Cell Workbench.\\\\n\\\\n*&oSecara teknis batas maksimal variabel 'long'.&r",
-  ],
+  "quest.0F03E75CF79BADD7.quest_desc": ["&c&o<WIP>"],
   "quest.5AA3E5DFECB4AC4D.quest_desc": [
     "AE2 menyediakan cara untuk mempercepat pertumbuhan kristal secara drastis.\\\\n\\\\nLetakkan perangkat ini di sekitar Budding Crystal-mu, beri daya, dan lihatlah kristalmu tumbuh dengan cepat!",
   ],
@@ -146,9 +142,7 @@
     "",
     "Untuk cairan, 1 byte setara dengan 8 bucket (8000mb).",
   ],
-  "quest.3CE3D9245F8EC005.title": "Komponen Penyimpanan 64M",
   "task.64EAD3DE84E94F02.title": "Kabel ME Covered",
-  "quest.3CE3D9245F8EC005.quest_subtitle": "x4^3",
   "quest.51DE3157DE3E57B8.title": "Otomatisasi Crafting",
   "quest.5233A447BAA4593C.quest_subtitle": "Kabel Pintar",
   "quest.2B31E6C1707D8195.title": "Wireless Access Point",
@@ -194,29 +188,20 @@
   ],
   "quest.3195A7AA874163CD.title": "Equal Distribution Card",
   "quest.51DE3157DE3E57B8.quest_subtitle": "Sesuai Pesanan",
-  "quest.25DBA00422301EDC.quest_desc": [
-    "Tingkat MEGA kedua dari komponen penyimpanan, menyediakan &e4.194.304&f (4096k) byte penyimpanan.",
-  ],
-  "quest.0F03E75CF79BADD7.title": "Bulk Item Storage",
+  "quest.0F03E75CF79BADD7.title": "Sel Penyimpanan Tak Terbatas",
   "quest.2077D64428E9C067.title": "Tentang Subnetwork",
-  "quest.25DBA00422301EDC.quest_subtitle": "x4",
   "quest.4E8A05C3BFA80540.quest_desc": [
     "Aspek terpenting dari AE2 adalah sistem penyimpanannya yang menggunakan &eStorage Cell&f digital. Cell ini dapat diakses melalui &eME Chest&r (untuk cell tunggal) atau &eME Drive&r (untuk banyak cell).\\\\n\\\\n&bME Chest&f menampung satu Cell, yang bisa dibaca dan ditulis dari terminal lain di jaringan yang sama. ME Chest itu sendiri juga menyediakan layar terminal di bagian atasnya.\\\\n\\\\n&bME Drive&f dapat menampung hingga 10 Storage Cell dalam satu blok dan hanya memakan satu channel ME. Namun, ia tidak menyediakan layar terminal sendiri, sehingga memerlukan terminal eksternal di tempat lain.",
   ],
-  "quest.51A57E142C686C8F.title": "Komponen Penyimpanan 256M",
   "quest.5E7E35CCAF1C88EE.quest_desc": [
     "&bME Import Bus&f secara berkala menyedot item dari penyimpanan eksternal yang dihadapinya ke dalam jaringan ME. Opsionalnya, bus ini bisa difilter agar hanya mengambil item tertentu saja.",
   ],
   "quest.5C22E3103544B120.quest_desc": [
     "&eME Glass Cable&f adalah jenis kabel yang paling dasar. Glass cable dan &ecovered&f cable dapat menampung hingga 8 channel. Varian &edense&f covered cable dapat menampung hingga 32 channel, tetapi perangkat seperti bus tidak bisa langsung dipasang padanya.\\\\n\\\\nSemua kabel dapat di-craft dengan pewarna. Kabel tanpa warna ('Fluix') bisa terhubung ke warna apa pun, namun kabel dengan warna berbeda tidak akan pernah saling terhubung.",
   ],
-  "quest.51A57E142C686C8F.quest_subtitle": "x4^4",
   "task.7241918F270CA402.title": "Antarmuka ME",
   "quest.3E3DF8E967D95DB0.title": "Hyper-Condensed Matter",
   "quest.68B0B3DAF1145191.quest_subtitle": "Langkah Awal",
-  "quest.0E809747193ED3A9.quest_desc": [
-    "Tingkat MEGA ketiga dari komponen penyimpanan, menyediakan &e16.777.216&f (16384k) byte penyimpanan.",
-  ],
   "quest.1B686954D34A0F23.title": "Quartz Wrench",
   "quest.30E853CE699E669B.quest_subtitle": "Instal RAM Jaringan",
   "quest.68B0B3DAF1145191.title": "Langkah Awal",
@@ -229,15 +214,11 @@
   "quest.083D458032F0325C.quest_desc": [
     "&bME Export Bus&f secara berkala mengeluarkan item yang ada di filter whitelist-nya ke penyimpanan eksternal yang dihadapinya. Berbeda dengan Import Bus, Export Bus tidak bisa bekerja tanpa adanya filter.",
   ],
-  "quest.3CE3D9245F8EC005.quest_desc": [
-    "Tingkat MEGA keempat dari komponen penyimpanan, menyediakan &e67.108.864&f (65536k) byte penyimpanan.",
-  ],
   "task.4C5435BE5560E71B.title": "Hak Cipta Dilindungi",
   "quest.69B7DE2283B4EE6C.quest_desc": [
     "&bCrafting Co-Processing Unit&f membantu mempercepat tugas crafting dengan memungkinkan Pattern Provider mengirim item lebih cepat atau bekerja secara paralel untuk membuat beberapa bahan sekaligus.\\\\n\\\\nVarian dari &dMEGA Cells&f menyediakan 4 thread dalam satu blok.",
   ],
   "quest.5E7E35CCAF1C88EE.quest_subtitle": "Input (Masuk)",
-  "quest.25DBA00422301EDC.title": "Komponen Penyimpanan 4M",
   "quest.51236544BFEF487B.title": "Meteorite Hunting",
   "quest.78311531069807DE.title": "Sistem Channel",
   "quest.2897FA291E5A38D8.title": "Spatial Anchor",
@@ -282,9 +263,6 @@
   ],
   "quest.22C4318523A43B49.quest_subtitle": "Pusat Kontrol Inventaris",
   "quest.6F3D0A248B5A9CA2.title": "Spatial Storage Cell",
-  "quest.51A57E142C686C8F.quest_desc": [
-    "Tingkat MEGA kelima dan terakhir dari komponen penyimpanan, menyediakan &e268.435.456&f (262144k) byte penyimpanan.",
-  ],
   "quest.1F7DFA5AA65F2812.quest_desc": [
     "&bAcceleration Card&f, tergantung pada perangkat yang ditingkatkan, akan meningkatkan kecepatan operasi perangkat atau memungkinkan perangkat melakukan lebih banyak operasi sekaligus.\\\\n\\\\nDalam kasus &eMolecular Assembler&f, set lengkap isi 5 kartu akan mengurangi waktu pembuatan dari satu detik menjadi hanya satu &otick&r.",
   ],
@@ -346,15 +324,10 @@
     "&eTerminal&f memberikan akses ke semua konten dalam jaringan ME. &eME Terminal&f standar mencantumkan semua yang ada di jaringan sebagai satu kotak besar untuk diambil atau dimasukkan, seperti inventaris tunggal.\\\\n\\\\n&eME Crafting Terminal&f adalah ekstensi dari ME Terminal yang juga menyediakan kotak crafting bawaan, memungkinkan pembuatan barang dengan nyaman menggunakan item apa pun yang ada di jaringan.",
   ],
   "quest.2077D64428E9C067.quest_subtitle": "Bukan Cuma Buat Crafting Kabel",
-  "quest.460A8F17F3ED6CAF.quest_desc": [
-    "Ada titik di mana tingkat penyimpanan standar tidak lagi cukup untuk menampung sumber daya yang kamu kumpulkan.\\\\n\\\\nDi sinilah add-on &dMEGA Cells&f berperan, memperluas tingkat penyimpanan ke wilayah megabyte. Tingkat pertama dari komponen ini adalah &bKomponen Penyimpanan MEGA 1M&f, menyediakan 1024 &okilo&rbyte, atau &e1.048.576&f byte penyimpanan.",
-  ],
-  "quest.460A8F17F3ED6CAF.title": "Komponen Penyimpanan 1M",
   "task.7FC3DAA1BD5016A0.title": "Kabel ME Smart",
   "quest.68B0B3DAF1145191.quest_desc": [
     "Hal pertama yang kamu butuhkan adalah &bCharger&f dan &bInscriber&f.\\\\n\\\\n&bCharger&f digunakan untuk mengisi daya Certus Quartz. &eCharged Certus Crystal&r ini kemudian digunakan untuk memproduksi &eFluix&f. Alat ini juga bisa mengisi daya item bertenaga baterai.\\\\n\\\\n&bInscriber&r digunakan untuk memproses kristal menjadi dust atau membuat &ePrinted Circuit&f dan &eProcessor&f.",
   ],
-  "quest.0E809747193ED3A9.quest_subtitle": "x4^2",
   "quest.2C04B3BA507D5673.quest_desc": [
     "&bPattern&f adalah tempat menyimpan resep yang telah dikodekan untuk dikerjakan oleh Pattern Provider. Untuk memasukkan resep ke dalam Pattern, &bME Pattern Encoding Terminal&f harus digunakan.\\\\n\\\\nPattern dapat diatur untuk menyimpan resep &ecrafting&f biasa (membutuhkan &eMolecular Assembler&f), atau resep '&eprocessing&f' yang lebih umum di mana item input dikirim ke mesin lain untuk diproses.",
   ],

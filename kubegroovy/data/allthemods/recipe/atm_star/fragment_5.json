@@ -1,0 +1,24 @@
+{
+  "type": "energizedpower:assembling_machine",
+  "ingredients": [
+    {
+      "ingredient": "allthetweaks:improbable_probability_device",
+      "count": 1
+    },
+    {
+      "ingredient": "allthetweaks:nexium_emitter",
+      "count": 1
+    },
+    {
+      "ingredient": "allthetweaks:philosophers_fuel",
+      "count": 1
+    },
+    {
+      "ingredient": "allthetweaks:pulsating_black_hole",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "kubegroovy:atm_star_shard_5"
+  }
+}

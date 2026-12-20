@@ -27,21 +27,12 @@
   "quest.1D87415343E65AA7.quest_desc": [
     "&5クリエイティブ &8コンプレッサー&rでは、好きな圧力バーを選択できます！プラス、マイナス、さらには0も！マシン内で使用できます。\\n\\nAdvanced Pressure Tubesを4スタック、Advanced Liquid Compressor、Advanced Air Compressor、Electrostatic Compressor、そしてFlux Compressorが必要です。\\n\\n&6&lスター&rを入手するのと、これを作るのに必要なアイテムを全て覚えているのと、どちらが難しいのかわかりません！",
   ],
-  "quest.3FF61A4D7A250AE1.quest_desc": [
-    "この &5クリエイティブ &cエネルギーセル&r は、他の &5クリエイティブ &dエネルギーセル&r と混同しないでください。4つの &cNitro Cell&r が必要です",
-    "",
-    "各 &cNitro Cell&r には2つの &aSpirited Cell&r が必要で、各 &aSpirited Cell&r には2つの &bNiotic Cell&r が必要です。これはしばらく続きます...",
-    "",
-    "この計算はしません。Recipe Tree を使ってください。もっと重要なことが書かれています！",
-  ],
+  "quest.3FF61A4D7A250AE1.quest_desc": ["&c&o<WIP>"],
   "quest.235273F7C9A9B0D0.title": "右下の &6&lATM Star&r パーツ",
   "quest.5660E81BBEED6DC3.title": "&dSoul Binding Crystal",
   "quest.1C566975C4EC5D93.title": "&9シープリズム",
   "quest.173541B0765DA13E.quest_desc": [
     "これは最も自動化が簡単だと私は主張します。\\n\\nファントムの膜、羽、羊毛は &b&lHNN&r で自動化できます。\\n\\n&7コウモリの翼&r だけがスポナーを使って収穫する必要があるため、より難しくなっています！",
-  ],
-  "quest.5436157FDFC9633E.quest_desc": [
-    "Infused &dPatrick &aStar&r、5つの &6Star Fragment&r、&5Corrupti Dust&r、&cMundabitur Dust&r、そして &4Killer&r のレンズを使って、&6&lATM Star&r を100%自動化して再構築できます！ \\n\\nこれで &5Creative&r アイテムの作成が楽になります！",
   ],
   "quest.173541B0765DA13E.title": "&fホワールウィンドプリズム",
   "quest.6076D1DB438EB997.quest_desc": [
@@ -50,11 +41,7 @@
   "quest.360B150190A5C894.title": "&5&lRunic Enchanter",
   "quest.1D87415343E65AA7.title": "&5&lクリエイティブ &8コンプレッサー",
   "quest.3FF61A4D7A250AE1.title": "&l&cエネルギーセル &5(クリエイティブ)",
-  "quest.23DE60E57136C207.quest_desc": [
-    "最も簡単な無限のエネルギー貯蔵は、&3Energy Batteries&r（&3&lID&rから）4つと&6&lStar&rだけで済みます！",
-    "",
-    "これらすべてに...まあ、&2&lMinecraft&rが扱える限りのエネルギーを充電する必要があります...文字通り整数の限界値までです！",
-  ],
+  "quest.23DE60E57136C207.quest_desc": ["&c&o<WIP>"],
   "quest.4F7F0A5162D70082.quest_desc": [
     "&5Creative &aEnergy Cube&r には空と満タンの2種類があるので混乱しないでください。\\n\\n&a空の Cube&r はエネルギーゴミ箱として機能し、入力されたエネルギーを消去します。\\n\\n&a満タンの Cube&r は無限のエネルギー貯蔵として機能します。ただし作るには &a空の Energy Cube&r が必要で、それらはとても高価です！\\n\\n4つの &a空の Energy Cube&r を &6&lATM Star&r でエネルギャイズすることで満タンのものが手に入ります",
   ],
@@ -85,9 +72,7 @@
   ],
   "quest.149C260C10B34BB0.title": "左側の &6&lATM Star&r パーツ",
   "quest.7C9154EF6068BE27.title": "でも、なぜ？",
-  "quest.3BB0926C4C00BE1D.quest_desc": [
-    "ジェットパックのエネルギーが切れるのは嫌ですよね？もうそんな心配は必要ありません！\\n\\nすべての下位のジェットパックと &6&lATM Star&r、そしてさらに高価なアイテムが必要かもしれませんが、価値はあります！\\n\\n装着して通常通り使用するだけで、充電の心配が少なくなります",
-  ],
+  "quest.3BB0926C4C00BE1D.quest_desc": ["&c&o<WIP>"],
   "quest.203C91B992BA8CF9.title": "Infused Patrick Star",
   "quest.66E88F916B638B3B.quest_desc": [
     "これは少し混乱するかもしれません。&5Creative &eSpellbook&r はたくさんあります！ しかし、私たちが欲しいのは &d&lAllTheArcanist Gear&r のものです。\\n\\nこれを作るには、&l&dアルス・ヌーヴォー&r のものを作る必要があります。その &eSpellbook&r には &eArchmage Spellbook&r、&6&lATM Star&r、そしていくつかの追加アイテムが必要です。\\n\\nこれは &eUnobtainium Spellbook&r と同じ設定を持っていますが、無限のマナとすべての Glyph がアンロックされています！\\n\\nすべてのスペルパワーを手に入れろ、ワハハハハ！",
@@ -95,30 +80,20 @@
   "quest.71B72958B9F80355.quest_desc": [
     "もうドロップは必要ありません！\\n\\nここからはクラフトだけです！&bダイアモンド 剣&rと&5アンデッド効果 V の エンチャント本&rを使って、&3確実な死&rのレンズをクラフトしましょう。\\n\\n&5エンチャント本&rは&5&lルーン エンチャンター&rから入手できます！詳しくは別のクエストで説明します！",
   ],
-  "quest.6C16670D16113DE9.quest_desc": [
-    "&6&lATM Star&r のクラフトを自動化するには、&6スターシャード&r が必要です。&6スターシャード&r を入手するには &6Starry ミツバチ&r が必要です。\\n\\nそしてもちろん、&6Starry ミツバチ&r を入手するには &dPatrick ミツバチ&r が必要です！暖かい海で釣りをすることで、まれに &dPatrick ミツバチ&r を入手できます！\\n変換したくない場合は、&dPatrick Star&r を彼らと一緒に育てることもできます",
-  ],
   "quest.7A066DD274F970C2.quest_subtitle": "2/5",
   "quest.71B72958B9F80355.title": "&4キラー&rのレンズ",
   "quest.7A066DD274F970C2.title": "右側の &6&lATM Star&r パーツ",
-  "quest.228CB313BAB6406E.quest_desc": [
-    "どうやらこれはデフォルトではレシピがなかったようです！まるでMod開発者があなたが &5Creative&r Locomotive をサバイバルで使用することを望んでいなかったかのようです。\\n\\nそれほど OP とは思えなかったので、&5列車&rを楽しんでください！\\n\\n通常の &3Locomotive&r のように動作しますが、燃料やエネルギーは必要ありません！&6レール&rだけ必要です",
-  ],
+  "quest.228CB313BAB6406E.quest_desc": ["&c&o<WIP>"],
   "quest.1FFF00B5D90C3905.title": "Arcane Crystal",
   "quest.3D755073C56274BE.title": "Lens of &3Certain Death",
   "quest.228CB313BAB6406E.title": "&5&lCreative &8Locomotive",
   "quest.3D755073C56274BE.quest_desc": [
     "Atomic Reconstructor の前に Lens アイテムを置き、起動すると Lens of &cC&eo&al&bo&3r&r に変換されます。\\n\\nLens of &cC&eo&al&bo&3r&r を前に置くと、Lens of &cDetonation&r になります。\\n\\nLens of &3Certain Death&r が手に入るまでこれを続けてください",
   ],
-  "quest.405D2571E61694FD.title": "&6Starry ミツバチ&r!",
   "quest.38BFF6F845EA479E.quest_subtitle": "4/5",
   "quest.235273F7C9A9B0D0.quest_subtitle": "3/5",
-  "quest.5436157FDFC9633E.title": "完全自動化された &6&lATM Star",
   "quest.66BAC2B478F9B119.quest_subtitle": "1/5",
   "quest.0EF9C391EE42824A.title": "&7テラストンププリズム",
-  "quest.36ABE142039E712B.quest_desc": [
-    "これは通常の無限エネルギー貯蔵のように機能しますが、システムに接続できます！システムに十分な電力があるかどうか心配する必要はありません！&5Quantum Armor&rも含めてです。\\n\\n4つの&dSuperdense Cell&rと&6&lATM Star&rが必要です。各&dSuperdense Cell&rには8つの&dDense Cell&rが必要で、各&dDense Cell&rには8つの&dEnergy Cell&rが必要です。\\n\\n256個の&dEnergy Cell&r...そしてたくさんのエネルギーが必要です！",
-  ],
   "quest.3D78D9F4E8A60EDB.title": "&5&lCreative &dSource &fJar",
   "quest.050CCE5D1DD6B21E.quest_desc": [
     "最も重要なマルチブロックの1つです。主に Modularium に必要だからです。\\n\\nここでは液体入力(各入力は1種類の液体しか保持できないため、複数必要)、エネルギー入力、アイテム入力と出力ハッチが必要です。\\n\\nこれらのハッチを使用して、すべてのアイテム、液体、エネルギーを入力すると、他のマルチブロックコントローラーのように、アイテムをクラフトできます！\\n\\nまたは &6Star Parts&r に必要なアイテムをクラフトします！それには大量の血液、オーラル、ソウル、そしてエネルギーが必要です！",
@@ -134,7 +109,6 @@
     "{image:atm:textures/questpics/chap3/creative_forge5.png width:200 height:100 align:center}",
     "最後にさらにいくつかのハッチを設置します！必要になります！",
   ],
-  "quest.6C16670D16113DE9.title": "&dPatrick &aStar&r... ミツバチ？",
   "quest.14C27D44D3C8EDF5.quest_desc": [
     "1. おそらく &dエンドシティ&r から略奪して入手することになるでしょう。\\n\\n2. 自動化するにはすべてのアイテムを入手する必要があります。\\n\\n骨粉、&7火薬&r、&4レッドストーン&r、&cブレイズパウダー&r、そしてファントムの膜はすべて &b&lHNN&r または &2&lMA&r で自動化できます。\\n\\n&bArcane Crystal&r には &6&lミツバチ&r か &2&lMA&r が必要で、その後 &bダスト&r に精錬する必要があります",
   ],
@@ -142,7 +116,6 @@
   "quest.427BBEB1F24E9DEE.quest_desc": [
     "ほとんどの &5Corrupti Dust&r は簡単に自動化できます。\\n\\n&4ネザーウォート&r は自動農場で作れます。&cブレイズパウダー&r と &3エンダーパールの欠片&r は &b&lHNN&r から作れます。そして &bアーケインクリスタル&r は別のクエストで示されています。\\n\\n&5Obsidiansteel&r だけは &b&lRunic Crucible&r から自動化する必要があります",
   ],
-  "quest.36ABE142039E712B.title": "&5&lクリエイティブ &dエネルギーセル",
   "quest.5660E81BBEED6DC3.quest_desc": [
     "&dSoul Binding Crystal&r は作成が最も難しいものです",
     "",
@@ -189,7 +162,7 @@
   "quest.1FC1588A131B6A4A.title": "&6&lRunic Star Altar",
   "quest.00F00B0B66059996.title": "&b&lるつぼ",
   "quest.38BFF6F845EA479E.title": "左下の &6&lATM Star&r パーツ",
-  "quest.3FF61A4D7A250AE1.quest_subtitle": "無限のパワー！",
+  "quest.3FF61A4D7A250AE1.quest_subtitle": "&c&o<WIP>",
   "quest.7C9154EF6068BE27.quest_desc": [
     "技術的には Crusher を使って &6&lATM Star&r を5つの &6スターシャード&r に分解することもできます...\\n\\nしかし、新しい &6&lStar&r を作るには262個必要です...\\n\\nなぜそんなことをするのでしょう？",
   ],
@@ -198,17 +171,7 @@
   "quest.1C566975C4EC5D93.quest_desc": [
     "正直、これには&2&lMA&rを使うのが一番簡単です。すべてを入手する最も簡単な方法です。\\n\\n大量の&2カメ&r繁殖場や&bガーディアン&r殺戮場は作らないでください。TPSは重要です！",
   ],
-  "quest.405D2571E61694FD.quest_desc": [
-    "&dPatrick ミツバチ&rを&6&lATM Star Block&rで右クリックすると、&6Starry ミツバチ&rが手に入ります！",
-    "",
-    "受粉させるにはもう1つ&6&lATM Star Block&rが必要です...先に言っておくべきでしたね...",
-    "",
-    "&6Starry ミツバチ&rは&6Starry ハニカム&rを作り、それを遠心分離機で処理すると稀に&6スターシャード&rが手に入ります！",
-  ],
-  "quest.745E616E97838D2E.quest_desc": [
-    "&l待って！&r 動物の大量虐殺を止めてください。PETA が妥協案を出してきました。無実の動物を殺すのを止めれば、&5Creative &4Blood Drop&r をあげます！\\n\\nこれがあれば、&4Blood&r が必要なコンテナを無限に満たすことができます！\\n\\nクラフトには4つの &bPromise of Tenacity&r、&6&lATM Star&r、そして &4Blood&r で満たされた4つのアイテムが必要です",
-  ],
-  "quest.73201E591C2A40CC.title": "&6スターシャード&r",
+  "quest.745E616E97838D2E.quest_desc": ["&c&o<WIP>"],
   "quest.070CAEAD49B8DBA3.quest_desc": [
     "8スタックの &7圧縮鉄ブロック&r と &6&lATM Star&r で &5クリエイティブ &7圧縮鉄ブロック&r を入手できます！\\n\\nこれは好きな温度に設定でき、マシンで使用できます。\\n\\n8スタックの &7圧縮鉄ブロック&r は4,608個の &7圧縮鉄インゴット&r に相当します...がんばって！",
   ],
@@ -224,7 +187,18 @@
   "quest.3D78D9F4E8A60EDB.quest_desc": [
     "現在はシンプルなレシピで、4つの &dSource Jars&r、4つの &dSource Gem Blocks&r、そして &6&lStar&r だけが必要です。心配しないでください、これはさらに難しくなります！\\n\\nこの瓶は常に &dSource&r で満たされており、&dSource&r を必要とするものに接続できます。&6&lATM Star&r マルチブロックを含みます",
   ],
-  "quest.73201E591C2A40CC.quest_desc": [
-    "&6スターシャード&r を手に入れたので、&6&lStars&r を作り直すための異なるパーツの作成を始めることができます！\\n\\n1つの &6&lStar&r を作り直すには合計262個の &6スターシャード&r が必要です... ミツバチの設備が整っていることを願います！",
-  ],
+  "quest.534F31E1E9F72AD4.quest_desc": ["&c&o<WIP>"],
+  "quest.228CB313BAB6406E.quest_subtitle": "&c&o<WIP>",
+  "quest.23DE60E57136C207.quest_subtitle": "&c&o<WIP>",
+  "quest.36ABE142039E712B.quest_desc": ["&c&o<WIP>"],
+  "quest.36ABE142039E712B.quest_subtitle": "&c&o<WIP>",
+  "quest.3BB0926C4C00BE1D.quest_subtitle": "&c&o<WIP>",
+  "quest.405D2571E61694FD.quest_desc": ["&c&o<WIP>"],
+  "quest.405D2571E61694FD.quest_subtitle": "&c&o<WIP>",
+  "quest.534F31E1E9F72AD4.quest_subtitle": "&c&o<WIP>",
+  "quest.6C16670D16113DE9.quest_desc": ["&c&o<WIP>"],
+  "quest.6C16670D16113DE9.quest_subtitle": "&c&o<WIP>",
+  "quest.73201E591C2A40CC.quest_desc": ["&c&o<WIP>"],
+  "quest.73201E591C2A40CC.quest_subtitle": "&c&o<WIP>",
+  "quest.745E616E97838D2E.quest_subtitle": "&c&o<WIP>",
 }
