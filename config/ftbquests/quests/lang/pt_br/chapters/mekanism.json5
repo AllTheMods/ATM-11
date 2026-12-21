@@ -86,7 +86,7 @@
     "{image:atm:textures/questpics/mek/mek_tier3_2.png width:150 height:100 align:center}",
   ],
   "quest.1AEFF93A398B8BBF.quest_desc": [
-    "O &b&lNível Elite&r vem logo após o &c&lAvançado&r. Estes têm os mesmos bônus que o &c&lAvançado&r... só que mais! \n\n&b&lElite&r são feitos com &bLigas Reforçadas&f, &bCircuitos de Controle Elite&f, e na maioria das vezes &eLingotes de Ouro&r. \n\nVocê pode obter &bLigas Reforçadas&r infundindo uma &cLiga Infundida&r com 20mb de &bDiamante&r. Isso são 2 &bPós de Diamante&r ou 1/4 de &bDiamante Enriquecido&r! \n\nVocê pode então usar essas &bLigas Reforçadas&r (2 delas) com um &cCircuito de Controle Avançado&r para fazer o &bCircuito de Controle Elite&r.",
+    "O &b&lNível Elite&r vem logo após o &c&lAvançado&r. Estes têm os mesmos bônus que o &c&lAvançado&r... só que mais! \n\n&b&lElite&r são feitos com &bLigas Reforçadas&f, &bCircuitos de Controle Elite&f, e na maioria das vezes &eLingotes de Ouro&r. \n\nVocê pode obter &bLigas Reforçadas&r infundindo uma &cLiga Infundida&r com 20mb de &bDiamante&r. Isso são 2 &bPós de Diamante&r ou 1/4 de &bDiamante Enriquecido&r! \n\nVocê pode então usar essas &bLigas Reforçadas&r (2 delas) com um &cCircuito de Controle Avançado&r para fazer o &bCircuito de Controle Elite&r. ",
   ],
   "quest.3AF1DC02E9A0010C.quest_subtitle": "Químicos, Pigmentos, Tipos de Infusão",
   "quest.7778937DF377C1B4.quest_subtitle": "Que brisa suave!",
@@ -128,7 +128,7 @@
   ],
   "quest.2EA0C74AE7366656.title": "&aTeletransportador Portátil",
   "quest.2EA0C74AE7366656.quest_desc": [
-    "O &aTeletransportador Portátil&r permitirá que você se teletransporte para qualquer &a&lTeletransportador&r (energizado). \n\nClaro que ele também precisa de &aEnergia&r, então você precisará carregá-lo. E clicar com o botão direito nele para configurá-lo para você por razões de segurança. \n\nDepois de carregado e seu, você pode clicar com o botão direito para abrir sua GUI. Aqui você pode clicar em qualquer Rede e apertar o botão de Teletransporte para se teletransportar para aquele &a&lTeletransportador&r. \n\nNão, você não pode se teletransportar para o &aTeletransportador Portátil&r, é um Item...",
+    "O &aTeletransportador Portátil&r permitirá que você se teletransporte para qualquer &a&lTeletransportador&r (energizado). \n\nClaro que ele também precisa de &aEnergia&r, então você precisará carregá-lo. E clicar com o botão direito nele para configurá-lo para você por razões de segurança. \n\nDepois de carregado e seu, você pode clicar com o botão direito para abrir sua GUI. Aqui você pode clicar em qualquer Rede e apertar o botão de Teletransporte para se teletransportar para aquele &a&lTeletransportador&r. \n\nNão, você não pode se teletransportar para o &aTeletransportador Portátil&r, é um Item...  ",
   ],
   "quest.71869B1D81D6A7EF.title": "&2&lCâmara de Reação Pressurizada",
   "quest.73E6878553BA6908.quest_desc": [
@@ -209,7 +209,7 @@
     "{@pagebreak}",
     "Todas as &5Máquinas&r são diferentes, mas as cores dos slots e barras dirão para que servem! &aVerde Claro&f: &aEnergia&r. &4Vermelho&f: &4Item/Fluido/Químico Inicial&f. &9Azul&f: &9Produto&f. &3Ciano&f: &3Segundo Produto&f. &eAmarelo&f: &eTipos de Infusão&r. \n\nCada &5Máquina&r tem lados de configuração padrão. É aqui que os &eItens&r serão inseridos e ejetados. Você pode alterá-los na interface da &5Máquina&r em Configurações de Lados. \n\nIsso mudará para &eItens&f, &bFluidos&f, &cQuímicos&f e &aEnergia&r, mas cada um tem lados semelhantes que podem ser alterados. &4Vermelho&f: &5Entrada&f. &6Laranja&f: &6Segunda Entrada&f. &9Azul&f: &9Saída&f. &3Ciano&f: &3Segunda Saída&f. &5Roxo&f: &5Entrada e Saída&f. &aVerde Claro&f: &aEnergia&f. &eAmarelo&f: &eExtra&r como &cTipos de Infusão&r. \nVocê precisará definir a INTERFACE para Ejeção Automática se quiser que os &eItens&r sejam inseridos e ejetados! ",
     "{@pagebreak}",
-    "Algumas &5Máquinas&r também podem usar &8Melhorias&r! Elas estão no canto superior direito da GUI. \n\nAqui você pode ver quais &8Melhorias&r a &5Máquina&r pode usar. Quando você as coloca, ela lhe dirá quantas pode conter. &8Melhorias de &eVelocidade&r podem conter mais, enquanto as de Abafamento não precisam de mais!",
+    "Algumas &5Máquinas&r também podem usar &8Melhorias&r! Elas ficam no canto superior direito da GUI. \n\\nAqui você pode ver quais &8Melhorias&r a &5Máquina&r pode usar. Quando você as coloca, ela dirá quantas pode comportar. &eMelhorias&8 de Velocidade&r podem comportar mais, enquanto a de Silenciamento não precisa de mais!",
   ],
   "quest.0650996C7818ADB5.quest_desc": [
     "O &6&lGerador a Calor&r tem 2 modos para gerar &aEnergia&r.\n\nPassivo: Cercar o &6&lGerador&r com &cFontes de Lava&r ou blocos fluindo cria &aEnergia&r passiva, gerando &6Calor&r.\n\nColoque uma &cFonte de Bloco de Lava&r no topo e deixe fluir pelas laterais.\n\nCertifique-se de conectar &bCanos&r primeiro!\n\nAtivo: Colocar materiais combustíveis como &0Carvão&r ou &6Madeira&r no &6&lGerador&r queimará o combustível para criar &cEnergia&r.\n\nAgora ele cria 320FE/t.",
@@ -249,7 +249,7 @@
     "O &2&lBiogerador&r funciona pegando &2Biocombustível&r, fazendo &2Bioetanol&r, e usando isso para &aEnergia&r! \n\nEste &2&lGerador&r foi fortemente nerfado, então é recomendado não usá-lo! \n\nIsso porque vocês, cabeças de vento, continuam fazendo enormes &aFazendas de Melão&r que consomem o TPS dos Servidores!",
   ],
   "quest.5B556192F060F3F1.quest_desc": [
-    "A &5Obsidiana Refinada&r será importante para muitos &eItens &f e &5Máquinas&r dentro do &5&lMekanism&r, especialmente no &d&lNível Supremo&r. \nPrimeiro, precisaremos &3Triturar &5Obsidiana&f para obter &5Pó de Obsidiana&r. Obviamente, você precisa usar um &4&lTriturador&r para isso. \n\nEntão, podemos usar o &9&lInfusor Metalúrgico&r para &9Infundir&f o &5Pó de Obsidiana&r com &bDiamante Químico&r. Eu recomendaria usar &bDiamantes Enriquecidos&r para obter o máximo de aproveitamento! \n\nAgora temos algumas opções do que fazer com ele, ou &dEnriquecê-lo&r para obter mais &5Obsidiana Refinada Química&r ou...",
+    "A &5Obsidiana Refinada&r será importante para muitos &eItens &fe &5Máquinas&r dentro do &5&lMekanism&r, especialmente no &d&lNível Supremo&r. \nPrimeiro, precisaremos &3Triturar &5Obsidiana&f para obter &5Pó de Obsidiana&r. Obviamente, você precisa usar um &4&lTriturador&r para isso. \n\nEntão, podemos usar o &9&lInfusor Metalúrgico&r para &9Infundir&f o &5Pó de Obsidiana&r com &bDiamante Químico&r. Eu recomendaria usar &bDiamantes Enriquecidos&r para obter o máximo de aproveitamento! \n\nAgora temos algumas opções do que fazer com ele, ou &dEnriquecê-lo&r para obter mais &5Obsidiana Refinada Química&r ou...",
   ],
   "quest.0F326EEEC2EBE4E5.quest_subtitle": "Enriqueça seus itens primeiro!",
   "quest.1F8B4F648EB5A0DC.quest_desc": [
@@ -259,7 +259,7 @@
   "quest.5E116409DC7D30BB.title": "Logística do &5&lMekanism&r",
   "quest.3C8D9278B81BB37A.title": "&eAprimoramento de &8Velocidade",
   "quest.1796E08BBDC09B84.quest_desc": [
-    "&b&lTanques &cDinâmicos&r são Multiblocos que podem ser feitos em qualquer tamanho, desde que seja pelo menos 3x3x3! \n\n&b&lTanques &cDinâmicos&r armazenam uma grande quantidade de um único &bFluido &fou &cQuímico&r. Quantos Baldes desse &bFluido &fou &cQuímico&r o &c&lTanque&r pode conter? Isso depende do tamanho. \n\n&b&lTanques &cDinâmicos&r são feitos com &bBlocos de &cTanque &fDinâmico&r, com o interior da estrutura sendo oco. As Paredes podem ser feitas com Vidro Estrutural ou Vidro de Reator, mas a armação precisará ser feita com Blocos de &bTanque &cDinâmico&r. \n\nVocê também precisará de Portas de &bTanque &cDinâmico&r nas Paredes para realmente inserir e extrair Fluidos e Químicos. Se elas inserem ou extraem depende se estão configuradas para Empurrar ou Puxar. ",
+    "&b&lTanques &cDinâmicos&r são Multiblocos que podem ser feitos em qualquer tamanho, desde que seja pelo menos 3x3x3! \n\n&b&lTanques &cDinâmicos&r armazenam uma grande quantidade de um único &bFluido &fou &cQuímico&r. Quantos Baldes desse &bFluido &fou &cQuímico&r o &c&lTanque&r pode conter? Isso depende do tamanho. \n\n&b&lTanques &cDinâmicos&r são feitos com &bBlocos de &cTanque &fDinâmico&r, com o interior da estrutura sendo oco. As Paredes podem ser feitas com Vidro Estrutural ou Vidro de Reator, mas a armação precisará ser feita com Blocos de &bTanque &cDinâmico&r. \n\nVocê também precisará de Portas de &bTanque &cDinâmico&r nas Paredes para realmente inserir e extrair Fluidos e Químicos. Se elas inserem ou extraem depende se estão configuradas para Empurrar ou Puxar.",
   ],
   "quest.6B8040401B512E50.quest_desc": [
     "O &3&lC.D.C.&r (&3&lCâmara de Dissolução Química&r, não o Centro de Controle e Prevenção de Doenças) é outra &5Máquina&r usada apenas para &lProcessamento de Minérios&r. \n\nO &3&lC.D.C.&r vai precisar de &aÁcido Sulfúrico&r e &7Minério&r. \n\nO &7Minério&r deve ir no &4Slot Vermelho&r enquanto o &aÁcido Sulfúrico&r vai na &4Barra Vermelha&r. \n\nA &7Lama Suja&r finalizada aparecerá na &9Barra Azul&r!",
@@ -283,7 +283,7 @@
   "quest.4B35C01F5D0AAC58.title": "&8Aço ",
   "quest.6F62B5510FA881CD.title": "&7Ósmio",
   "quest.445CC9AAA6F8AAB6.quest_desc": [
-    "Para o próximo Nível de &lProcessamento de Minério&r, precisaremos de &b&lCâmaras de Purificação&r e eles precisarão de &bOxigênio&r. Então, vamos produzir um pouco de &bOxigênio&r! \n\nUse uma &9&lBomba Elétrica&r ou qualquer &9Água&r Automatizada para alimentar &9Água&r em um &9&lSeparador Eletrolítico&r. \n\nUma vez alimentado com &aEnergia &fe &9Água&r, o &9&lSeparador Eletrolítico&r transformará essa H2O em H (Hidrogênio) e O (&bOxigênio&r)! \n\nPodemos despejar o &bHidrogênio&r e canalizar o Oxigênio para o &b&lPurificador&r. \n\nAgora que o &b&lPurificador&r tem &bOxigênio&r, podemos colocar nossos &7Minérios&r nele para obter 3 &7Aglomerados de Minério&f a partir de &7Blocos de Minério&f ou 2 &7Aglomerados de Minério &f a partir de &7Minério Bruto&r.",
+    "Para o próximo Nível de &lProcessamento de Minério&r, precisaremos de &b&lCâmaras de Purificação&r e eles precisarão de &bOxigênio&r. Então, vamos produzir um pouco de &bOxigênio&r! \n\nUse uma &9&lBomba Elétrica&r ou qualquer &9Água&r Automatizada para alimentar &9Água&r em um &9&lSeparador Eletrolítico&r. \n\nUma vez alimentado com &aEnergia &fe &9Água&r, o &9&lSeparador Eletrolítico&r transformará essa H2O em H (Hidrogênio) e O (&bOxigênio&r)! \n\nPodemos despejar o &bHidrogênio&r e canalizar o Oxigênio para o &b&lPurificador&r. \n\nAgora que o &b&lPurificador&r tem &bOxigênio&r, podemos colocar nossos &7Minérios&r nele para obter 3 &7Aglomerados de Minério&f a partir de &7Blocos de Minério&f ou 2 &7Aglomerados de Minério &fa partir de &7Minério Bruto&r.",
     "{image:atm:textures/questpics/mek/mek_tier2_1.png width:100 height:100 align:center}",
   ],
   "quest.3C8D9278B81BB37A.quest_desc": [
@@ -327,7 +327,7 @@
   "quest.7934873E784C4B3C.title": "&7Cristal&f, &7Fragmento&f, &7Pedaço&f, ETC",
   "quest.6263A27182B2CE3D.title": "&5Máquinas&r Melhores",
   "quest.0E175356D43E6A10.title": "&cInjetando &3Cloreto de Hidrogênio",
-  "quest.7485BCBE366501DF.title": "Fazendo &eCloro",
+  "quest.7485BCBE366501DF.title": "Fazendo &eCloro ",
   "quest.08DDE018A804BFE7.quest_subtitle": "Quebra Minérios Brutos em Pós",
   "task.6B24D8667BC856A3.title": "Transportadores Logísticos",
   "quest.33415CB421F7620A.quest_desc": [
@@ -364,11 +364,11 @@
   ],
   "quest.445CC9AAA6F8AAB6.quest_subtitle": "Processamento de Minério Nível 2",
   "quest.4935209D870E25F2.quest_desc": [
-    "90% das &5&lMáquinas&r do &5&lMekanism&r precisarão de &aEnergia&r para funcionar. O &5&lMekanism&r usa FE para operar as &5Máquinas&r! \n\n1kFE é 1000 FE, e 1mFE é 1.000.000 FE! \n\nO &aTablete de Energia&r é a versão de Bateria do &5&lMekanism&r. Ele também será necessário para Criar a maioria dos &aGeradores&r. \n\nSim, o &5&lMekanism&r tem &aGeradores&r e sim, eles são incríveis!",
+    "90% das &5&lMáquinas&r do &5&lMekanism&r precisarão de &aEnergia&r para funcionar. O &5&lMekanism&r usa FE para operar as &5Máquinas&r! \n\n1kFE é 1000 FE, e 1mFE é 1.000.000 FE! \n\nO &aTablete de Energia&r é a versão de Bateria do &5&lMekanism&r. Ele também será necessário para Criar a maioria dos &aGeradores&r. \n\nSim, o &5&lMekanism&r tem &aGeradores&r e sim, eles são incríveis! ",
   ],
   "task.11EF7663818B6CC6.title": "Compartimentos",
   "quest.566C1DBA9829E328.quest_desc": [
-    "O &e&lCombinador&r pode automatizar Receitas simples de 2 &eItens&r! \n\nComo 2 Corantes diferentes, ou Barro e Trigo para obter Barro Compactado. \n\nEle pode até fazer algumas Receitas novas e únicas como &7Pedregulho&f e &0Sílex&r para fazer &7Cascalho&r, ou 4 &5Pós de Obsidiana &f e &8Ardósia-bissal&f para fazer &5Obsidiana&r!",
+    "O &e&lCombinador&r pode automatizar Receitas simples de 2 &eItens&r! \n\nComo 2 Corantes diferentes, ou Barro e Trigo para obter Barro Compactado. \n\nEle pode até fazer algumas Receitas novas e únicas como &7Pedregulho&f e &0Sílex&r para fazer &7Cascalho&r, ou 4 &5Pós de Obsidiana &fe &8Ardósia-bissal&f para fazer &5Obsidiana&r!",
   ],
   "quest.603BEDD49070ECAD.quest_desc": [
     "&bCondensando&r é transformar de &bLíquido &fpara &cGás&r. &cDescondensando&r é transformar &cGás &fpara &bLíquido&r. \n\nO &c&lCondensador &bRotativo&r faz ambos! \n\nO &cGás&r entrará na Barra da Esquerda. Eles podem ser adicionados por &cTubos &fou &cTanques Químicos&r que você coloca nos Slots da Esquerda. \n\nOs &bLíquidos&r entrarão na Barra da Direita. Eles também podem ser adicionados com &bCanos &fou &bTanques de Fluido&r colocados nos Slots da Direita. \n\nQuando energizado, o &cGás&r se tornará &bLíquido&r, e o &bLíquido&r se transformará em &cGás&r. Eles trocarão de Barras e poderão ser retirados com &cTubos&f/&bCanos&r ou &cTanques Químicos&f/&bFluido&r.",
@@ -382,7 +382,7 @@
   ],
   "quest.66A450CAC07232E1.title": "&6Condutores Termodinâmicos",
   "quest.27512B0434531195.quest_desc": [
-    "A &c&lCâmara de Injeção Química&r é outra &5Máquina&r que funciona combinando &eItens &f e &cQuímicos&r, mas desta vez é apenas 1 &eItem&r mais 1 &cQuímico&r para fazer 1 novo &eItem&r! \n\nVocê pode obter &bVapor de Água&r colocando &9Água&r em um &c&lCondensador &bRotativo&r, e então injetar esse &bVapor de Água&r em Coral Morto para revivê-lo. \n\nVocê pode obter &bOxigênio&r de um &9&lSeparador Eletrolítico&r e injetar esse &bOxigênio&f em &6Cobre&r para Oxidá-lo. \n\nE o mais importante, usar &3Cloreto de Hidrogênio&r em Blocos de Minério para obter Fragmentos de Minério para Processamento!",
+    "A &c&lCâmara de Injeção Química&r é outra &5Máquina&r que funciona combinando &eItens &fe &cQuímicos&r, mas desta vez é apenas 1 &eItem&r mais 1 &cQuímico&r para fazer 1 novo &eItem&r! \n\nVocê pode obter &bVapor de Água&r colocando &9Água&r em um &c&lCondensador &bRotativo&r, e então injetar esse &bVapor de Água&r em Coral Morto para revivê-lo. \n\nVocê pode obter &bOxigênio&r de um &9&lSeparador Eletrolítico&r e injetar esse &bOxigênio&f em &6Cobre&r para Oxidá-lo. \n\nE o mais importante, usar &3Cloreto de Hidrogênio&r em Blocos de Minério para obter Fragmentos de Minério para Processamento!",
   ],
   "quest.47E79DFD123BF617.title": "&eConjunto de Mergulho",
   "quest.09830BB2A23E94B4.title": "&cMelhoria &8Química",
@@ -403,7 +403,7 @@
   ],
   "quest.7ECA0633AF1AEC19.title": "&e&lSerraria de Precisão",
   "quest.2D1CBCEC82F1B37D.title": "&6Aquecedor a Lenha",
-  "quest.73E6878553BA6908.quest_subtitle": "Caixas",
+  "quest.73E6878553BA6908.quest_subtitle": "Gavetas",
   "quest.67E7A9A65B14C933.quest_desc": [
     "Conseguimos &7Aglomerados de Minério&r? O que fazemos com um &7Aglomerado&r, queríamos &7Lingotes&r! \n\nPara começar, &4Esmague &fcada &7Aglomerado&f para obter 2 &7Pós de Minério Sujo&r. \n\nNão podemos &6Fundir &7Pó Sujo&r, isso estragaria a Fornalha! Então precisaremos &dEnriquecê-los&r para obter nosso &7Pó&r comum. \n\nE como de costume, &6Funda &fo &7Pó &fpara obter &7Lingotes&r.",
     "{image:atm:textures/questpics/mek/mek_tier2_2.png width:250 height:50 align:center}",
@@ -428,7 +428,7 @@
   ],
   "quest.6CD1720B76F47806.title": "&2&lBiogerador",
   "quest.21F3379C904BFD50.title": "&6Aquecedor Resistivo",
-  "quest.7952DA35B4F5C598.title": "&bTanques de Fluido",
+  "quest.7952DA35B4F5C598.title": "&bTanques de Fluidos",
   "quest.7485BCBE366501DF.quest_subtitle": "Processamento de Minério Nível 3",
   "quest.06210B6FD0F9989B.quest_desc": [
     "O &d&lNível Supremo&r é o melhor que podemos obter do &5&lMekanism&r! Bem, pelo menos no modo Sobrevivência.\n\nEstes darão o maior número de Slots, conterão o maior número de &eItens&r e moverão o maior número de &eItens&r!\n\nCada &d&lNível Supremo&r precisará de &dLigas Atômicas&f, &dCircuitos de Controle Supremo&f e &bDiamantes&r.\n\nAs &dLigas Atômicas&r precisarão de &5Obsidiana Refinada&r para serem criadas, siga a &7Missão do Compressor de Ósmio&r para obtê-las. Mas basicamente, precisaremos Infundir uma &bLiga Reforçada&r com 20mb de &5Obsidiana Refinada&r.\n\nEntão, combine 2 &dLigas Atômicas&r com 1 &bCircuito de Controle Elite&r para fazer o &dCircuito de Controle Supremo&r!",

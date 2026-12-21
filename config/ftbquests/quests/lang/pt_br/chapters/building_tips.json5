@@ -2,7 +2,7 @@
   "task.53A682560123F9B6.title": "Glassential",
   "task.4B13D48FF9D2530E.title": "Luzes do XyCraft",
   "quest.6BC78AF7C9D93F11.title": "Terracota &l&bChipped&r",
-  "quest.034DB3C64F24C7B7.title": "&fBlocos de &l&6AllTheOres",
+  "quest.034DB3C64F24C7B7.title": "Blocos &l&6AllTheOres&r",
   "quest.28FDB2D13D0DDE8E.title": "&l&bChipped&r",
   "task.74CA4DE423248784.title": "Lâmpadas de Parede",
   "task.3C16167530BEC231.title": "TodosOsDireitosReservados",
@@ -11,14 +11,14 @@
   "quest.318A2CC03D1D0B04.title": "&l&6Varas de Construção",
   "task.1A7078C3984DD910.title": "Blocos de Netherita",
   "task.7A119F7B40F2D64D.title": "Troncos do Eternal Starlight",
-  "task.2BECEC3EFA8F6DA3.title": "Pedras Lascadas",
+  "task.2BECEC3EFA8F6DA3.title": "Pedras do Chipped",
   "quest.69B5D716568AA9EB.quest_desc": [
     "&d&lCamol&r é a resposta para camuflar &lTUDO.&r De Pipez a Cabos do Mekanism, a Estrela ATM, e tudo, exceto o- não, espera, até a Pia da Cozinha.\n\nFaça o &d&lBloco Camuflado&r junto com o bloco que você deseja usar para a camuflagem, então clique com o botão direito nele no bloco que você quer camuflar, como um cabo ou algo assim.\n\nPor padrão, o &d&lBloco Camuflado&r adotará a forma de colisão do bloco camuflado. Você pode mudar isso para a versão de Retenção de Forma colocando-o em uma grade de trabalho sozinho. Isso fará com que ele adote a forma do bloco camuflante.\n\nSe você quiser remover um &d&lBloco Camuflado&r, clique com o botão direito no bloco camuflado com outro Bloco Camuflado.",
     "{@pagebreak}",
     "{image:atm:textures/questpics/building_tips/camol_example.png width:200 height:100 align:center}",
   ],
   "task.79400615E3A7401D.title": "Building Gadgets",
-  "quest.3FD9DC6B7844A79C.title": "&fConcreto &l&bChipped&r",
+  "quest.3FD9DC6B7844A79C.title": "Concreto do &l&bChipped&r",
   "quest.2B4801CD3E90BD40.quest_desc": [
     "&l&3Handcrafted&r é para tudo relacionado à Decoração. \n\nHá Camas (que parecem boas o suficiente para dormir, e eu sou um dorminhoco exigente!) e Mesas de Cabeceira para os Quartos. \n\nHá Cadeiras e Mesas para a Sala de Estar. \n\nHá um Forno, Pratos e Tigelas para a Cozinha. \n\nCaramba, há até Estátuas apenas para se exibir!",
   ],
@@ -31,7 +31,7 @@
   ],
   "quest.5EB488C393B084C4.title": "&4&lRechiseled&r",
   "quest.5E5D5D28D82F6891.quest_desc": [
-    "&l&zXyCraft&r adiciona muitos Vidros com seu &lNúcleo do Mundo&r! \n\nDesde aqueles que você pode atravessar, até os brilhantes, e os mais fortes!",
+    "&l&zXyCraft&r adiciona muitos óculos com seu &lNúcleo Mundial&r! \n\nDesde aqueles que você pode percorrer, até os brilhantes e até os mais fortes!",
   ],
   "task.767AF1D5EC4B4ECD.title": "Banheiro",
   "task.293E660E52F15F10.title": "Área Externa",
@@ -53,14 +53,14 @@
   "quest.09F49ED309152E24.quest_desc": [
     "&l&cChisel Reborn&r é outro Mod baseado no &lChiseled&r.\n\nA essência do Mod é usar a Ferramenta Chisel para mudar os designs de alguns Blocos.\n\nVocê pode clicar com o botão direito com o Chisel para abrir sua interface, lá você pode colocar até um pack de Blocos, então escolher um design que você quer, e retirá-lo. Ou você pode mantê-lo no Chisel, embora eu não veja por que você iria querer fazer isso.\n\nVocê também pode clicar com o botão esquerdo em um Bloco com o Chisel para mudar seu design sem abrir a INTERFACE do Chisel!\n\nNão se preocupe, este não tem Durabilidade.",
   ],
-  "task.41FF171C7D97B574.title": "Blocos de Gemas Lascadas",
+  "task.41FF171C7D97B574.title": "Blocos de Gemas do Chipped",
   "task.40B245AFD0DAB3A0.title": "Vidro do Railcraft",
   "task.50BED71A6677392E.title": "Pedras do Railcraft",
   "quest.1FDC8725105D822A.quest_desc": [
     "A Cozinha contém muitos Blocos que podem armazenar, preservar e Cozinhar Comida! \n\nA maioria dos Blocos que cozinham ou preparam Comida precisam de Energia, então confira o Conjunto Elétrico para saber mais!",
   ],
   "quest.11C43962B06D5092.title": "Agora você está só se exibindo",
-  "quest.408F48C4442CE180.title": "Conjunto de Quarto",
+  "quest.408F48C4442CE180.title": "Banheiro",
   "quest.55160BAFFD9E2988.quest_desc": [
     "O Mod &9Macaw&r por excelência, &9&lMacaw's Furniture&r! \n\nEle adiciona tudo que você precisa! Cadeiras, Mesas, Estantes e até Gavetas!",
   ],
@@ -76,7 +76,7 @@
   ],
   "task.70367F545A9CB4D0.title": "Camas",
   "quest.616ED6C49C37EB91.quest_desc": [
-    "&b&lPaths and Pathways&r adiciona toneladas de diferentes Blocos tipo Tapete (e versões de Bloco completo e Laje). \n\nEles são obviamente usados como Caminhos, eles apenas parecem muito mais bonitos que o Bloco de Caminho do &2&lMinecraft&r.",
+    "&b&lPaths and Pathways&r adiciona toneladas de diferentes Blocos tipo Tapete (e versões de Bloco completo e Laje). \n\nEles são obviamente usados como Caminhos, eles apenas parecem muito mais bonitos que o Bloco de Caminho do &2&lMinecraft&r. ",
   ],
   "quest.30B3BC91460C9B19.title": "&bMods do Macaw",
   "quest.0052E5592A6BBEC1.quest_desc": [
@@ -88,7 +88,7 @@
   "quest.3ED8365BAD406CC5.quest_desc": [
     "Estes são Mods que eu achei perfeitos para decorar sua casa ou base! \n\nSinta-se à vontade para conferir ainda mais do que é mostrado aqui!",
   ],
-  "quest.35C46E6E27C9CB1A.title": "&fTroncos &l&bChipped&r",
+  "quest.35C46E6E27C9CB1A.title": "Troncos do &l&bChipped&r",
   "task.2828B5EAFCCB03E0.title": "Banheiro",
   "task.20374000F8ADE952.title": "Alçapões do Macaw",
   "quest.156605859D553276.quest_desc": [
@@ -96,7 +96,7 @@
   ],
   "task.27DF6EE4B85F1792.title": "Blocos de AllTheOres",
   "task.5936B8B8EDE0AE55.title": "Blocos de Metal e Gema",
-  "quest.1972B36F72808D55.title": "&fPedra &l&bChipped",
+  "quest.1972B36F72808D55.title": "Pedras do &l&bChipped&r",
   "quest.23631A4A743D4F0C.quest_desc": [
     "Nem reclame deste. \n\nExistem dezenas de maneiras de obter Ferro e é necessário até mesmo para a progressão normal. \n\nVocê obterá Ferro, o transformará em um Bloco e o deixará bonito!",
   ],
@@ -123,7 +123,7 @@
   ],
   "quest.667CD7C6E87A05F4.title": "&l&zXyCraft&r Luzes",
   "quest.59B6C6BF0550D13D.title": "&fVidro do &7&lRailcraft&r",
-  "quest.3497C2E05DF5A87C.title": "&fBlocos de Gemas &l&bChipped&r",
+  "quest.3497C2E05DF5A87C.title": "Blocos de Gemas do &l&bChipped&r",
   "quest.0EB6ED88895366D0.quest_desc": [
     "Lembra quando era só Pedra e Pedregulho?",
   ],
@@ -155,7 +155,7 @@
   "quest.3F185554793CCE54.title": "Ferramentas!",
   "quest.44BD0B40EB5451AF.title": "Trapaceando",
   "task.58B9B9D13F4CD1B2.title": "Pedras do Eternal Starlight",
-  "task.41602F0D9097E74F.title": "Terracota Lascada",
+  "task.41602F0D9097E74F.title": "Terracota do Chipped",
   "task.2E92D23F149C142D.title": "Metais do Chipped",
   "task.0896EE64F92CCD86.title": "Portas do Macaw",
   "task.61FFB3326113FE18.title": "Madeiras do Oh The Biomes We've Gone",
@@ -186,7 +186,7 @@
   "quest.06FFBB12CFA87815.quest_desc": [
     "Os Troncos do &2Vanilla &lMinecraft&r, encontradas nos diferentes Biomas &2Minecraft&r!\n\nNão preciso explicar mais do que isso!",
   ],
-  "quest.0BC106B34AD386E5.title": "&fTroncos do &l&cRegions Unexplored&r",
+  "quest.0BC106B34AD386E5.title": "Troncos do &l&cRegions Unexplored&r",
   "quest.3E4B27759C973006.quest_desc": [
     "&l&6Framed Blocks&r é o Mod de Construção mais importante. Na verdade, se você me der um Modpack e &l&6Framed Blocks&r não estiver nele, eu não jogo. É tão importante assim! \n\n&l&6Framed Blocks&r nos dá Blocos de imitação que podem ser preenchidos com qualquer Bloco que não seja uma Entidade de Bloco (Entidades de Bloco são Blocos como Bancada de Trabalho, Fornalha ou Câmara de Enriquecimento). \n\nEssas Molduras podem ter quase qualquer forma! De Lajes verticais a rampas, até mesmo quartos de bloco! \n\nVocê quer Escadas de &5Netherita&r? Então use Framed Blocks! Você quer uma Bancada de Trabalho de Fardo de Feno? Você pode ter! Você quer ângulos perfeitos em sua construção? Então comece a fazer &l&6Framed Blocks&r!",
   ],
@@ -206,11 +206,11 @@
   "quest.3EEF17C57375CC39.quest_desc": [
     "O &lSimply Lights&r adiciona luzes muito simples de fazer e fáceis de usar.\n\nQuando invertidas, elas funcionarão sem Redstone e desligarão quando o sinal de Redstone for ativado.\n\nExistem muitas cores e formas diferentes!",
   ],
-  "quest.7DA8ACE06DE8097F.title": "&6Cobre &l&bChipped",
+  "quest.7DA8ACE06DE8097F.title": "&6Cobre de &l&bChipped",
   "quest.30B3BC91460C9B19.quest_desc": [
     "&bMacaw Sketch&r é um Desenvolvedor de Mods muito popular. Ele é conhecido por Mods de Decoração. \nDe Janelas, a Caminhos, a Gavetas. Ele faz praticamente de tudo. \n\nVocê consegue criar tudo?",
   ],
-  "task.225F53F8A0E9E822.title": "Cozinhando para Blockheads",
+  "task.225F53F8A0E9E822.title": "Cooking for Blockheads",
   "quest.1591013DDD4766E1.title": "&l&cCooking for Blockheads&r",
   "quest.22D2CFDDB06C720C.title": "Pacachado",
   "quest.61BE7882EE0E6FAF.quest_desc": [
@@ -240,7 +240,7 @@
   "quest.7E49C985A0433B20.quest_desc": [
     "&d&lArs Nouveau&r é um Mod de magia muito divertido e com ele traz seu próprio conjunto de Madeira! \n\nArchwood vem em 5 cores diferentes de árvores que aparecem na maioria dos Biomas, mas principalmente em seu Bioma Archwood!",
   ],
-  "quest.7CF13A4941F608E5.title": "&fVidro &l&bChipped",
+  "quest.7CF13A4941F608E5.title": "Vidro do &l&bChipped&r",
   "quest.53CE66D760CEFD7E.quest_desc": [
     "Pias, Vasos Sanitários e Banheiras! \n\nTudo o que você precisa para se manter fresco e higiênico! \n\nTodos eles contêm Água e sim, você pode sentar nos Vasos Sanitários.",
   ],
@@ -255,17 +255,17 @@
   ],
   "task.6A7ABDFC419B62A9.title": "Elétrico",
   "quest.1FD60B7448CED1EB.title": "&b&lCercas e Muros do Macaw",
-  "quest.7E49C985A0433B20.title": "&fTroncos de &d&lArs Nouveau&r",
+  "quest.7E49C985A0433B20.title": "&d&lArs Nouveau&r Registros",
   "task.27BABC4910038807.title": "Pedras Minecraft",
   "quest.616ED6C49C37EB91.title": "&b&lMacaw's Paths and Pavings",
-  "quest.3E76BC1D0FC3E9A8.title": "Conjunto Elétrico",
+  "quest.3E76BC1D0FC3E9A8.title": "Elétrico",
   "quest.09F49ED309152E24.title": "&l&cChisel Reborn",
   "quest.313F5AFF459201EB.quest_desc": [
     "&l&5Eternal Starlight&r é uma dimensão totalmente nova para explorar! \n\nE para aqueles que procuram estritamente por Construção no &2&lMinecraft&r, vocês podem encontrar um monte de novas Pedras nela! \n\nPara chegar à Dimensão, você precisará encontrar o seu Portal!",
   ],
   "task.712552C459B5BD54.title": "Madeira do Ars Nouveau",
   "task.720CE629EA4E37D0.title": "Troncos do Chipped",
-  "task.3C4997133CCECBE0.title": "Feito à Mão",
+  "task.3C4997133CCECBE0.title": "Handcrafted",
   "quest.4AE8D8826F894EC7.title": "&l&5Domun Ornamentum&r",
   "task.3BE936F7D054FDDA.title": "Gravetos!",
   "quest.3ED8365BAD406CC5.title": "Mods de Decoração!",
@@ -277,19 +277,19 @@
   "quest.1FD60B7448CED1EB.quest_desc": [
     "Este mod &b&lMacaw&r adiciona novos tipos de Cercas, Portões e Muros. \n\nSim, o arame farpado vai te machucar. \n\nNão, você não pode pular sobre nenhum deles normalmente.",
   ],
-  "quest.106884349C9FF3BA.title": "&fLuzes &l&bChipped&r",
+  "quest.106884349C9FF3BA.title": "Luzes do &l&bChipped&r",
   "quest.0A21773B773F34F8.quest_desc": [
     "A cor é uma das partes mais importantes para tornar uma Construção mais viva!\n\nEla dá vida, personalidade e cor!\n\nComece com os Corantes!",
   ],
   "quest.392F34FD4FCC794A.title": "Blocos de &2&lMystical Agriculture&r",
   "quest.0589911EB4D30FAD.quest_desc": [
-    "O &l&cRegions Unexplored&r também adiciona a habilidade de pintar Tábuas como se fossem Lã ou Vidro!",
+    "O &l&cRegions Unexplored&r também adiciona a habilidade de pintar Tábuas como se fossem Lã ou Vidro! ",
   ],
   "quest.55160BAFFD9E2988.title": "&l&9Macaw's Furniture&r",
   "quest.2BA0E5D48E234FE9.quest_desc": [
     "O reino mágico de &d&lArs Nouveau&r nos traz as Magelights! Fontes de luz de pura magia! \n\nElas podem ser colocadas normalmente usando Feitiços ou você pode criar uma Lanterna Magelight e colocá-la em vez disso.",
   ],
-  "quest.23631A4A743D4F0C.title": "&fMetais &l&bChipped",
+  "quest.23631A4A743D4F0C.title": "Metais do &l&bChipped&r",
   "quest.04F5846E2468E807.quest_desc": [
     "O &b&lMacaw's Doors&r adiciona todos os tipos de Portas e variantes de Portas.\nVocê quer o design de Bétula mas com Madeira de Abeto? Você pode ter!\n\nCaramba, ele até tem Portas de Hospital!",
   ],
@@ -301,18 +301,18 @@
     "&cRedstone&r, &9Lápis-lazúli&r, Quartzo, &5Ametista&r, &aEsmeralda&r e &bDiamantes&r são todas Gemas preciosas. \n\nEntão, é claro que estamos transformando-as em Blocos, Blocos preciosos muito bonitos, para ser exato!",
   ],
   "quest.4B552E9D05FF5415.quest_desc": [
-    "&l&zXyCraft&r é tudo sobre as 5 Cores diferentes, isso inclui usá-las para Blocos! \n\n&aVerde&r, &cVermelho&r, &9Azul&r, &8Escuro&r e Blocos de Luz de todos os tipos!",
+    "&l&zXyCraft&r tem tudo a ver com 5 cores diferentes, isso inclui usá-las para blocos! \n\n&aVerde&r, &cVermelho&r, &9Azul&r, &8Escuro&r e blocos claros de todos os tipos!",
   ],
   "quest.2B864D741F7C7549.quest_desc": [
     "&lProductive Trees&r é tudo sobre Árvores e Cruzamento de Árvores para fazer mais Árvores. \n\nEntão você pode adivinhar com segurança que ele traz mais tipos de Madeira para o &2&lMinecraft&r! \n\nCaramba, até mesmo algumas Madeiras especiais!",
   ],
   "quest.7DABD82393713B5A.quest_desc": [
-    "&c&lLuminax&r é um Mod muito simples. Você gosta de Luzes Coloridas? Você pode ter Luzes Coloridas. \n\nElas são todas de uma cor, sem Textura, e podem vir em diferentes Formas como Escadas ou Lajes ou até Chapas de Pressão! \n\nElas até funcionam com &lDyenamics!",
+    "&c&lLuminax&r é um Mod muito simples. Você gosta de Luzes Coloridas? Você pode ter luzes coloridas. \n\nEles são todos de uma cor sem texturização e podem vir em diferentes formatos, como escadas ou lajes ou até mesmo placas de pressão! \n\nEles até funcionam com &l&cDy&6en&eum&ami&bcs&r!",
   ],
   "task.0ED255BCB75ECCF1.title": "Crystalix",
   "quest.3BA4504DEFB87264.title": "Lâmpadas de Parede",
   "task.238F4D40E6D9238E.title": "Corantes",
-  "quest.06FFBB12CFA87815.title": "&fTroncos do &2Minecraft&r",
+  "quest.06FFBB12CFA87815.title": "Troncos &2Vanilla&r",
   "task.53A6720343E57302.title": "Sushi Go Crafting",
   "quest.22E007025C19EC0A.title": "&fPedras do &l&7Railcraft&r",
   "task.30933620783092A5.title": "Macaw's Furniture",
@@ -321,7 +321,7 @@
   "quest.6012D6C3253895F0.quest_desc": [
     "&cMr Crayfish&r é um nome sinônimo de &2&lMinecraft&r Modificado. \n\nSeu Mod mais baixado é o Mod de Móveis, é claro! \n\nPara começar, você precisará de uma Bancada de Trabalho, que precisa de Energia para funcionar.",
   ],
-  "quest.53CE66D760CEFD7E.title": "Conjunto de Banheiro",
+  "quest.53CE66D760CEFD7E.title": "Banheiro",
   "quest.2BA0E5D48E234FE9.title": "Luzes do &d&lArs Nouveau&r",
   "quest.59B6C6BF0550D13D.quest_desc": [
     "Novos tipos de Vidro que podem ser usados com seus Trens! Ou bases, \n\nNão posso obrigá-lo a usá-lo para algo específico.",
@@ -368,7 +368,7 @@
   "quest.1625C3A30E69D634.quest_desc": [
     "Você pode encontrar estas novas Pedras nos Biomas do &l&cRegions Unexplored&r! \n\nNão, a Pedra Musgosa não é a mesma do &l&aOh The Biomes We've Gone&r. \n\nNão, não é o mesmo que Tijolos de Pedra Musgosos.",
   ],
-  "quest.1FDC8725105D822A.title": "Conjunto de Cozinha",
+  "quest.1FDC8725105D822A.title": "Cozinha",
   "quest.1625C3A30E69D634.title": "Pedras do &l&cRegions Unexplored&r",
   "quest.7DA8ACE06DE8097F.quest_desc": [
     "&6Cobre&r é o Minério mais abundante no &2&lMinecraft&r e seu uso principal é para decoração. \n\nJá existem muitas variantes diferentes adicionadas pelo &2&lMinecraft&r, mas &l&bChipped&r não achou que era bom o suficiente! Então temos mais! \n\nAté variantes para as versões oxidadas. \n\nVocê pode fazer &aBlocos de Esmeralda&r falsos.",
@@ -381,7 +381,7 @@
   ],
   "task.0EBE231AB868C868.title": "Blocos",
   "quest.6B0D84B730C6C76C.quest_desc": [
-    "As 16 Cores que o &2&lMinecraft&r te dá não são suficientes? \n\nBem, eu acho que você poderia ter mais 18! \n\n&lDyenamics nos dá mais 18 Corantes, todos os quais podem ser usados para os mesmos Itens e Blocos que os Corantes do &2&lMinecraft&r! \n\nVocê quer uma Vela &6Pêssego&r? Você pode ter uma! Você quer um Shulker &dCorante Chiclete&r? Por que não! Você quer uma Cama &eFluorescente&r? Claro!",
+    "As 16 cores que o &2&lMinecraft&r oferece não são suficientes? \n\nBem, acho que você poderia ter mais 18! \n\n&l&zDyenamics&r nos dá mais 18 corantes, todos que podem ser usados exatamente para os mesmos itens e blocos que os corantes do &2&lMinecraft&r! \n\nVocê quer uma vela &6Pêssego&r? Você pode conseguir um! Você quer um Shulker &dBumblegum&r? Por que não! Você quer uma cama &efluorescente&r? Claro!",
   ],
   "quest.3D1D5CB45D81A6E4.title": "&b&lAlçapões do Macaw",
   "quest.4B552E9D05FF5415.title": "&l&zXyCraft&r &lMundo",
@@ -392,7 +392,7 @@
     "Todas as belas Construções que você vê nesta Página de Missões são de pessoas do Discord do ATM! \n\nNão se preocupe, todos deram consentimento para compartilhar suas Construções e foram creditados! \n\nSe você também deseja compartilhar suas Construções, confira o canal artwork-builds-showoff no Discord! \n\n(Não posso garantir que todas as Construções foram feitas no ATM10, apenas que foram feitas por outros jogadores de Minecraft. Da mesma forma que alguns podem usar Shaders, então se suas Construções não forem exatamente iguais, pode ser por isso!)",
   ],
   "quest.667CD7C6E87A05F4.quest_desc": [
-    "&l&zXyCraft&r, claro, sendo todo sobre Cores, as Luzes também são baseadas em Cor. \n\nAs Luzes RGB serão da cor do Corante com o qual são feitas. \n\nO Corante especificamente, não a Gema.",
+    "&l&zXyCraft&r é claro que, por estarem em torno de cores, as luzes também são baseadas em cores. \n\nAs luzes RGB serão qualquer corante com que sejam feitas. \n\nO corante especificamente não a gema.",
   ],
   "quest.44BD0B40EB5451AF.quest_desc": [
     "Acampamentos/Navios de Suprimentos são Itens adicionados por &lMinecolonies&r. Eles são feitos para criar instantaneamente uma Base para você viver e começar uma Colônia! \n\nVocê pode Clicar com o Botão Direito neles para abrir um Menu, lá você terá que escolher o tipo de Acampamento/Navio que deseja! \n\nEntão, você precisará encontrar um lugar para colocá-lo. O terreno deve ser plano, Blocos com contorno Vermelho indicam o que precisa ser removido! \n\nUma vez que esteja definido, seu novo Acampamento/Navio será construído totalmente de graça! \n\nEle terá Prefeituras, Camas, Suprimentos e muito mais!",
@@ -403,8 +403,8 @@
   "quest.3D1D5CB45D81A6E4.quest_desc": [
     "Semelhante às &b&lPortas do Macaw&r, este mod adiciona diferentes tipos e versões de Alçapões. \n\nVocê quer um Alçapão da Selva com o padrão de Pinheiro? Bem, agora você pode! ",
   ],
-  "quest.6B0D84B730C6C76C.title": "&lDyenamics",
-  "quest.655BD0A54AF1E1CA.title": "Conjunto de Exterior",
+  "quest.6B0D84B730C6C76C.title": "&l&zDyenamics&r",
+  "quest.655BD0A54AF1E1CA.title": "Área Externa",
   "quest.4EA2DB12E8F0068F.quest_desc": [
     "&l&aOh The Biomes We've Gone&r é uma continuação de &l&aOh The Biomes You'll Go&r, que é um trocadilho com o livro do Dr. Seuss \"Oh, os Lugares que Você Irá\".\n\nEle adiciona toneladas de novos biomas lindos! Com novas plantas, rochas e, claro, árvores!",
   ],
@@ -440,6 +440,6 @@
   "task.690A9C3BC2417BB9.title": "Metais do Undergarden",
   "task.3995281792648279.title": "Storage Delight",
   "task.6D2E8755BB3463FF.title": "Blocos Coloridos do Railcraft",
-  "quest.0EB6ED88895366D0.title": "&fPedras do &2Minecraft&r",
+  "quest.0EB6ED88895366D0.title": "Pedras &2Vanilla&r",
   "quest.40C068B2B8AC0F33.title": "Pedreiras e Minas",
 }

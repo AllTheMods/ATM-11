@@ -40,12 +40,12 @@
   ],
   "task.4025792887CB9BE2.title": "Bobinas de Fio",
   "quest.28847A536C38EEA0.title": "&cTransformadores",
-  "quest.2E89A03BA809634E.title": "&9Projetos de Projéteis Especializados",
+  "quest.2E89A03BA809634E.title": "&9Projetos de Projéteis Especializados ",
   "quest.0D212038C0A45E0B.quest_desc": [
     "Cartuchos Casull são as Balas padrão. Eles causam 5 Corações de Dano, e é só!\n\nCartuchos Perfurantes de Armadura terão uma chance maior de ignorar Pontos de Armadura. Isso é perfeito contra Criaturas como o Baluarte.\n\nCartuchos de Chumbo Grosso, em vez de atirar 1 Projétil, atirarão múltiplos Projéteis. Use a curta distância para melhores efeitos!\n\nCartuchos de Prata agirão como Cartuchos Casull, mas com maior Dano às Criaturas mortas-Vivos: Zumbis e Esqueletos!",
   ],
   "quest.6F3C82072672FD17.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso em Modpacks AllTheMods. \n\nComo todos os packs &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pack público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
   "quest.066B8A75B299AED8.quest_desc": [
     "O &9&lEspremedor&r é uma Máquina simples que espreme &eItens&r para fazer outros &eItens&r ou &bFluidos&r.\n\nPodemos usar as 2 Portas na parte de trás para &9Entrada de &eItens&r. Precisaremos então usar a Porta do lado direito dos Barris para &6retirar&r &eItens&r. A Porta abaixo dessa &6Saída de &bFluidos&r.\n\nIsso será usado principalmente para espremer Óleo Vegetal de Sementes de Culturas como Sementes de Trigo ou Sementes de Cânhamo!\n\nAlgumas Sementes dão mais Óleo, verifique o &6Guia&r para ver o que cada uma dá.\n\nTambém precisaremos usar o &9&lEspremedor&r para obter &0Pó de Grafite HOP&r de 8 &0Pó de Coque&r.",
@@ -113,7 +113,7 @@
     "&cMagma&r- 1300 K\n&cLava&r- 1300 K\n&aUrânio&r- 2000 K",
   ],
   "quest.458265FCD6B3068E.title": "&6Bancada de Trabalho do Engenheiro",
-  "quest.763AE58CF620695E.title": "&9Projetos de Padrões de Estandarte",
+  "quest.763AE58CF620695E.title": "&9Projetos de Padrões de Estandarte ",
   "quest.2262AB9F934165D0.quest_desc": [
     "Eu não me importo como você conseguiu, só preciso que você o consiga! \n\nO &8&lImmersive Engineering&r adiciona muitos outros usos para o &8Aço&r além de simples construções, quase tudo precisará de &8Aço&r para ser feito! \n\nFerramentas, Peças Mecânicas e Blocos de Construção principalmente. Muitos são feitos com &8Placas de Aço&r ou &8Andaimes&r. \n\nVocê precisará de muito, mas o &l&cAlto-Forno Rudimentar&r e o &l&6Alloy Kin&r não podem ser automatizados, então talvez precisemos de um... ",
   ],
@@ -251,7 +251,7 @@
     "{image:atm:textures/questpics/immersive/immersive_assembler.png width:100 height:100 align:center}",
   ],
   "quest.5F4F7637044BD4F1.quest_desc": [
-    "O &2&lFermentador&r armazenará seus &eItens&r de Comida e, após um tempo, os transformará em Etanol. \n\nHá uma lista de Itens, que você pode encontrar no &6Manual do Engenheiro&r, de &eItens&r que podem ser colocados no &2&lFermentador&r pelas Portas na parte de Trás e no lado Esquerdo. \n\nSe você usar &6Garrafas de Mel&r, poderá &6Extrair&r as Garrafas pela Porta no lado Direito. \n\nO &2&lFermentador&r precisará de &cEnergia&r que virá de uma Porta no Topo do &2&lFermentador&r!",
+    "O &2&lFermentador&r armazenará seus &eItens&r de Comida e, após um tempo, os transformará em Etanol. \n\nHá uma lista de Itens, que você pode encontrar no &6Manual do Engenheiro&r, de &eItens&r que podem ser colocados no &2&lFermentador&r pelas Portas na parte de Trás e no lado Esquerdo. \n\nSe você usar &6Garrafas de Mel&r, poderá &6Extrair&r as Garrafas pela Porta no lado Direito. \n\nO &2&lFermentador&r precisará de &cEnergia&r que virá de uma Porta no Topo do &2&lFermentador&r! ",
     "{@pagebreak}",
     "Começo bem simples, faça um 'n' invertido com &8Andaimes de Aço&r e dentro dele coloque &bTubos de Fluido&r e no canto coloque um &eBloco de Engenharia Leve&r.",
     "{image:atm:textures/questpics/immersive/immersive_fermenter1.png width:100 height:100 align:center}",
@@ -429,7 +429,7 @@
     "{image:atm:textures/questpics/immersive/immersive_excavator1.png width:100 height:100 align:center}",
     "Adicione 3 &8Andaime de Aço&r acima do &8Bloco de Aço&r e coloque 2 &8Blocos de Aço&r nas extremidades.",
     "{image:atm:textures/questpics/immersive/immersive_excavator2.png width:175 height:100 align:center}",
-    "Depois disso, coloque um 3x3 de &8Andaime de Aço&r acima do &8Andaime&r anterior, e um extra em cada um dos &8Blocos de Aço&r. Então, usando &8Chapa de Aço&r, faça um aro a partir do &8Andaime&r, incluindo um &eBloco de Engenharia Leve&r e um &8Bloco de Radiador&r.",
+    "Depois disso, coloque um 3x3 de &8Andaime de Aço&r acima do &8Andaime&r anterior, e um extra em cada um dos &8Blocos de Aço&r. Então, usando &8Chapa de Aço&r, faça um aro a partir do &8Andaime&r, incluindo um &eBloco de Engenharia Leve&r e um &8Bloco de Radiador&r. ",
     "{image:atm:textures/questpics/immersive/immersive_excavator3.png width:150 height:100 align:center}",
     "Acima do &8Andaime de Aço&r, adicione mais, com um &8Bloco de Aço&r no meio. Então, anexe mais &8Blocos de Aço&r nas extremidades daqueles. De um lado, serão 3 &eBlocos de Engenharia Leve&r e do outro serão 3 &7Blocos de Engenharia Pesada&r. Acima do &eBloco de Engenharia Leve&r na última camada, haverá outro. E acima do &8Bloco de Radiador&r haverá um &4Bloco de Engenharia de Redstone&r. Ao lado dele, haverá outro &7Bloco de Engenharia Pesada&r e o resto será &8Chapa de Aço&r.",
     "{image:atm:textures/questpics/immersive/immersive_excavator4.png width:150 height:100 align:center}",
@@ -529,7 +529,7 @@
     "A Bobina de Tesla Miniaturizada agirá como o encantamento Espinhos. \n\nQualquer um que atingir você, enquanto estiver usando a &c&lMochila&r, será Eletrocutado. Causando Dano e aplicando um Efeito!",
   ],
   "quest.442B1A1900BADAFC.quest_desc": [
-    "Algumas Máquinas no &8&lIE&r не são Multiblocos, mas sim de um único bloco! \n\nNão pense que, só porque são feitas com 1 Bloco, não são importantes!",
+    "Algumas Máquinas no &8&lIE&r не são Multiblocos, mas sim de um único bloco! \n\nNão pense que, só porque são feitas com 1 Bloco, não são importantes! ",
   ],
   "quest.50F1C4521D282C60.title": "Baluarte",
   "quest.28E99A6E17E86709.title": "Movendo &bFluidos",

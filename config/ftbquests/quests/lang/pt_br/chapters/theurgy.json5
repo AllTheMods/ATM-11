@@ -22,7 +22,7 @@
   ],
   "quest.5844DD2BEE5EC3DC.title": "Mercúrio",
   "quest.393DA9C9D808A851.quest_desc": [
-    "A Chave Inglesa da &l&6Teurgia&r é a Varinha &cMercurial&r. Você pode usar Shift e Role o mouse para mudar seus Modos. \n\nVocê pode Habilitar/Desabilitar para basicamente impedir a transferência por Fios. \n\nVocê pode mudar o lado de onde os Itens serão Extraídos ou Inseridos. \n\nE você pode mudar o Canal de Frequência!",
+    "A Chave Inglesa do &l&6Theurgy&r é a Varinha &cMercurial&r. Você pode usar Shift e Role o mouse para mudar seus Modos. \n\nVocê pode Habilitar/Desabilitar para basicamente impedir a transferência por Fios. \n\nVocê pode mudar o lado de onde os Itens serão Extraídos ou Inseridos. \n\nE você pode mudar o Canal de Frequência!",
   ],
   "quest.3EB63AF53E70C931.title": "Passo 4: Energizando",
   "quest.26B462F2F41A77C7.quest_desc": [
@@ -49,7 +49,7 @@
     "Você também pode mover Fluidos de um Tanque para outro com &cMercúrio&r. \n\nConecte o Extrator de Fluido Mercurial de onde você quer que o Fluido seja retirado, como uma Pia. Em seguida, coloque o Inseridor de Fluido Mercurial onde você quer que o Fluido vá, como um &dAcumulador de Sal Amoníaco&r. Conecte ambos com Fios e ele deve estar se movendo!",
     "{image:atm:textures/questpics/theurgy/theurgy_fluid.png width:200 height:75 align:center}",
   ],
-  "quest.19A2016B54C6FA34.title": "Nossa, como você está Quente!",
+  "quest.19A2016B54C6FA34.title": "Nossa, que calor!",
   "quest.3C5734448FEC128B.quest_desc": [
     "A Varinha de Adivinhação mais barata, a Varinha de Adivinhação de Vidro. \n\nEla pode encontrar todos os Minérios que uma Picareta de Pedra pode minerar. Ou seja, Cobre, Carvão e Ferro. Nada superior.",
   ],
@@ -66,7 +66,7 @@
   ],
   "quest.06AD25DB96F3A1CC.title": "Recipiente de &cMercúrio&r",
   "quest.4EE482B9D61B5933.quest_desc": [
-    "Claro que o do &2Minecraft&r não é nosso máximo, há muito mais e muito mais raro no Modificado!",
+    "Claro que o do &2Minecraft&r não é nosso máximo, há muito mais e muito mais raro no Modificado! ",
   ],
   "quest.3B6F723B03C4BF55.title": "Cuba de Digestão",
   "quest.6CAD27627A3F8FD7.quest_desc": [
@@ -109,11 +109,11 @@
     "&bSais Alquímicos de Minerais&r são feitos de... bem, Minerais. \n\nQualquer coisa minerada em alguma forma de Minério pode ser transformada em &bSal&r. Minérios Brutos, Barras, Gemas, todos se tornam &bSal Alquímico de Minerais&r! \n\nAté mesmo Unobtainium pode ser transformado em &bSal&r! Apenas, por favor, não faça isso, há tantas alternativas melhores.",
   ],
   "quest.36926B5EBFF6E55A.quest_desc": [
-    "&cMercúrio&r é um dos materiais mais importantes para a &l&6Teurgia&r! \n\nPara obtê-lo, precisaremos destilar um pouco no Destilador de &cMercúrio&r. Coloque Itens no Destilador e dê um pouco de Calor! \n\nAlguns Itens dão mais &cMercúrio&r, como Diamantes, que darão 10 &cMercúrio&r por 1 Diamante, em comparação com Pedra, que precisa de 10 Pedras para 1 &cMercúrio&r.",
+    "&cMercúrio&r é um dos materiais mais importantes para o &l&6Theurgy&r! \n\nPara obtê-lo, precisaremos destilar um pouco no Destilador de &cMercúrio&r. Coloque Itens no Destilador e dê um pouco de Calor! \n\nAlguns Itens dão mais &cMercúrio&r, como Diamantes, que darão 10 &cMercúrio&r por 1 Diamante, em comparação com Pedra, que precisa de 10 Pedras para 1 &cMercúrio&r.",
     "{image:atm:textures/questpics/theurgy/theurgy_distiller.png width:100 height:150 align:center}",
   ],
   "quest.76F675A898EAB4E8.quest_desc": [
-    "O &dSal Amoníaco&r é uma parte crítica do &eEnxofre Alquímico&r, que é o que usaremos para fazer e reproduzir Itens. \n\nPara obter &dSal Amoníaco&r, precisaremos de um pouco de &9Água&r.",
+    "O &dSal Amoníaco&r é uma parte crítica do &eEnxofre Alquímico&r, que é o que usaremos para fazer e reproduzir Itens. \n\nPara obter &dSal Amoníaco&r, precisaremos de um pouco de &9Água&r. ",
   ],
   "quest.20C3AADEE2D4800D.title": "Movimento de Fluidos",
   "quest.0830195863384CF0.quest_desc": [
@@ -190,6 +190,6 @@
     "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
   "quest.7198ED7E97A256A4.quest_desc": [
-    "A primeira Varinha de Adivinhação especial criada é a Varinha de Adivinhação: Materiais Abundantes! \n\nQuando você cria a Varinha com um &eEnxofre Alquímico&r de um Item, a Varinha será sintonizada com aquele Item. \n\nVocê pode ver a lista de Materiais Abundantes nas Tags, é grande demais para eu ler nas Missões.",
+    "A primeira Varinha de Adivinhação especial criada é a Varinha de Adivinhação: Materiais Abundantes! \n\nQuando você cria a Varinha com um &eEnxofre Alquímico&r de um Item, a Varinha será sintonizada com aquele Item. \n\nVocê pode ver a lista de Materiais Abundantes nas Tags, é grande demais para eu ler nas Missões.  ",
   ],
 }

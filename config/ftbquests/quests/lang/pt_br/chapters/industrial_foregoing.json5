@@ -98,7 +98,7 @@
     "Ferramentas do Infinito, chamadas assim por causa de sua capacidade de serem carregadas quase infinitamente. Aumentar o nível da ferramenta pode dar a tal ferramenta vantagens especiais. Ter &5Biocombustível&r nelas as tornará mais eficientes, consumindo o combustível em vez de energia quando usadas.\n\nExistem 7 níveis:\nPobre\nComum\nIncomum\nRaro\nÉpico\nLendário\nArtefato\n\nPara saber mais sobre cada Ferramenta do Infinito, confira o Manual do Industrial Foregoing (para que eu não tenha que cobrir tantas ferramentas do infinito em uma missão)!",
   ],
   "quest.0FAAE744E156D8EF.quest_desc": [
-    "O &bReator Micelial&r consiste em todos os Geradores Miceliais trabalhando ao mesmo tempo, perto do bloco do reator, e produz um total de &a25MFE/t&r.\n\nTudo parece bom, mas você precisa automatizar algumas coisas para fazê-lo funcionar, veja o que cada Gerador Micelial consome para funcionar e automatize-o, a maioria das coisas é simples, mas outras, nem tanto... &oolhando para o Gerador Micelial de Desencantamento&r.\n\nMas depois de ter tudo automatizado, você não precisa parar em um, pode fazer mais reatores.",
+    "O &bReator Micelial&r consiste em todos os Geradores Miceliais funcionando ao mesmo tempo, perto do bloco do reator, e produz um total de &a25MFE/t&r.\n\nTudo parece bom, mas você precisa automatizar algumas coisas para fazê-lo funcionar, veja o que cada Gerador Micelial consome para funcionar e automatize, a maioria das coisas é simples, mas outras, nem tanto... &oolhando para o Gerador Micelial de Desencantamento&r.\n\nMas depois que você automatizar tudo, não precisa parar em um, pode fazer mais reatores.",
   ],
   "quest.2580135392DEF522.quest_subtitle": "HNN mas para plantações?",
   "task.7058D3373DA87B34.title": "TodosOsDireitosReservados",
@@ -204,7 +204,7 @@
   ],
   "task.1F1A69738DE70DB6.title": "O Reator Micelial",
   "quest.2F69010E1FA2787D.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe do AllTheMods&r, ou um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
   "quest.34AA079FFAFC64BD.quest_subtitle": "Processamento de Minério: Passo 3",
   "quest.0FAAE744E156D8EF.quest_subtitle": "Reator Micelial, hã?",
@@ -214,7 +214,7 @@
   "quest.2CCFEE98FE3B2E97.quest_desc": [
     "Estas máquinas são usadas para automatizar a colocação/quebra de blocos. Isso é especialmente útil ao automatizar o Látex.",
   ],
-  "quest.79D48F8F31B152C3.quest_subtitle": "Tem que ser rápido!",
+  "quest.79D48F8F31B152C3.quest_subtitle": "Tem que ir rápido!",
   "quest.15551AC6C68E12E0.quest_desc": [
     "Basicamente o gerador de criaturas do &bIndustrial Foregoing&r. Ele usa &aEssência&r junto com uma criatura em uma Ferramenta de Aprisionamento de Criaturas para gerar uma cópia desse criatura.\n\nChefes e outros criaturas que não podem ser colocados em um gerador* estão na lista negra do Duplicador de Criaturas também.\n\n*&8Com algumas exceções, segure SHIFT em um Ovo Gerador enquanto as dicas avançadas (F3 + H) estiverem ativadas para ver se consegue encontrar a tag de Lista-Negra do Duplicador de Criaturas.",
   ],

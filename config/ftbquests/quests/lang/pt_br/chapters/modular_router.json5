@@ -36,7 +36,7 @@
   "quest.71A1FD0772453B51.quest_desc": [
     "Você não odeia clicar com o botão direito em tudo? De ovelhas com tesouras a vacas com baldes? Estamos no século 21, deveríamos ter robôs para tudo! Ou pelo menos Roteadores para fazer tudo. \n\nCom o Módulo Ativador, ele agirá como se fosse você clicando com o botão direito nas coisas. \n\nVocê pode definir no que ele vai clicar com o botão direito, se ele vai Atacar ou Usar a Criatura ou Bloco, se você clicar com Shift + Botão Direito, e quão perto eles precisam estar no Módulo.",
   ],
-  "quest.6648BC7D14233006.title": "&l&fMelhorias",
+  "quest.6648BC7D14233006.title": "&lMelhorias",
   "quest.4CC963F5AECF285A.quest_desc": [
     "Normalmente, o Roteador move 1 item a cada um de seus Ticks. Isso pode ser duplicado e acumulado! com a Melhoria de Pilha. \n\n1 Melhoria de Pilha equivale a 2 Itens, 2 Pilhas 4 Itens, e 6 Pilhas são 64 Itens por segundo.",
   ],
@@ -54,14 +54,14 @@
   ],
   "task.41EEE559F6402D81.title": "Módulo Criativo",
   "quest.53A5F5E49EA8D5AF.quest_desc": [
-    "Aqui está um bom exemplo de uso de Roteadores Modulares para criar uma Fazenda de Criaturas super fácil e organizada. (Não inclui a maneira de matar os criaturas). \n\nPara isso, usarei uma Fazenda de Esqueletos-Wither como exemplo. \n\nPrimeiro, você quer colocar os Itens no Buffer com um Módulo de Vácuo. Em seguida, livre-se das Espadas de Pedra com um Módulo de Vazio. Para garantir que ele não apague tudo, use um Filtro de Lista Branca com a Espada de Pedra nele e sem corresponder ao Dano. Depois disso, você precisará de um lugar para colocar o saque, eu recomendo um Sistema de Gavetas. Então, use um Módulo Enviador para enviar o saque para o Sistema de Armazenamento. \n\nÉ tudo que você precisa!",
+    "Aqui está um bom exemplo de uso de Modular Routers para criar uma Fazenda de Criaturas super fácil e organizada. (Não inclui a maneira de matar os criaturas). \n\nPara isso, usarei uma Fazenda de Esqueletos-Wither como exemplo. \n\nPrimeiro, você quer colocar os Itens no Buffer com um Módulo de Vácuo. Em seguida, livre-se das Espadas de Pedra com um Módulo de Vazio. Para garantir que ele não apague tudo, use um Filtro de Lista Branca com a Espada de Pedra nele e sem corresponder ao Dano. Depois disso, você precisará de um lugar para colocar o saque, eu recomendo um Sistema de Gavetas. Então, use um Módulo Enviador para enviar o saque para o Sistema de Armazenamento. \n\nÉ tudo que você precisa!",
     "{image:atm:textures/questpics/router/router_mob.png width:200 height:65 align:center}",
   ],
   "quest.7F8DEDD0A54D1E11.quest_desc": [
     "Eu me pergunto o que os Liberadores fazem? \nAcho que eles liberam coisas... \n\nQualquer item no Buffer será jogado no chão. \n\nPoderia ser útil com algo como Botania!",
   ],
   "quest.177396B9C4F9B3E2.quest_desc": [
-    "Por que esperar? Ah, você tem razões válidas para esperar? Como itens que podem desaparecer. Huh, não estava pensando nisso. \n\nCom o Melhoria de Atraso de Coleta, o Módulo de Vácuo esperará 10 ticks com cada Melhoria nele para coletar itens dropados!",
+    "Por que esperar? Ah, você tem razões válidas para esperar? Como itens que podem desaparecer. Huh, não estava pensando nisso. \n\nCom o Melhoria de Atraso de Coleta, o Módulo de Vácuo esperará 10 ticks com cada Melhoria nele para coletar itens dropados! ",
   ],
   "quest.0DC8B68CDF945348.quest_desc": [
     "O Roteador dá e o Roteador tira.\n\nEste Módulo é útil para Construtores ou até mesmo Mineradores! Ele pode ser configurado para enviar itens de seu Buffer para seu Inventário ou pegar itens do seu Inventário para seu Buffer.\n\nPerfeito para Mineração em Faixa, faça com que ele pegue todo o Pedregulho e Ardosiabissal do seu Inventário e coloque em uma Lixeira.",
@@ -176,6 +176,6 @@
     "Filtrar por mod pode ser muito útil.\n\nPara usar, coloque um item de um certo mod, então ele mostrará o nome do mod, e aperte o botão Mais para adicioná-lo!",
   ],
   "quest.2BB5769119BA2472.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
 }

@@ -141,7 +141,7 @@
   "quest.57CF8C6C867B9BDA.title": "&eMódulo de Filtro Avançado",
   "quest.1985CFD1F0425E88.quest_subtitle": "Mais Opções de Filtragem",
   "quest.209DC1E9AD4C5A84.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\n\nEsta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
   "quest.1CACE201C6AA0913.quest_desc": [
     "Esta melhoria anulará itens extras que chegam quando as Gavetas estão cheias.\n\nIsso pode ser útil para evitar transbordamento ou para impedir que uma configuração fique congestionada devido ao armazenamento estar cheio.",
@@ -218,7 +218,7 @@
   ],
   "quest.3B570B3DB5F6D2CB.title": "&eMelhoria de Ouro&r",
   "quest.36BCE35215B2B6E9.quest_desc": [
-    "Auto-funde itens na Mochila.",
+    "Derrete itens automaticamente na Mochila.",
   ],
   "quest.6E3D53D1C4569A89.title": "Módulo de Bomba de &aExperiência",
   "quest.67704F7341EDCC49.title": "&bMochila de Diamante",
@@ -232,7 +232,7 @@
   "quest.1310C1E14C259807.quest_desc": [
     "Quer ter Gavetas personalizadas? Não procure mais, estas podem imitar a textura de um bloco por fora e uma diferente na frente.\n\nSiga a dica na descrição para saber como fazer.",
   ],
-  "quest.0682DC1F2417DAEB.quest_subtitle": "Parente Distante das Gavetas de Armazenamento",
+  "quest.0682DC1F2417DAEB.quest_subtitle": "Parente Distante do Storage Drawers",
   "quest.785951190FFDAA21.title": "&eMódulo de Empilhamento — Intermediário",
   "task.00ED02255105A973.title": "Baús de Diamante",
   "quest.5E4BC0F59C90433A.quest_desc": [
@@ -256,7 +256,7 @@
     "Esta melhoria fará com que as Gavetas emitam um sinal de Redstone em todos os lados, com a força do sinal indicando o quão cheia/vazia ela está.\n\nPara Gavetas com múltiplos slots, a melhoria pode ser configurada para qual slot monitorar.\n\n0 - significa vazio.\n15 - significa cheio.",
   ],
   "quest.26988E22BD019628.quest_desc": [
-    "Funde itens automaticamente na Mochila.",
+    "Derrete itens automaticamente na Mochila.",
   ],
   "quest.5E4FE420B6D2C97F.title": "&eMódulo de Compactação Avançado",
   "quest.4B62AF0405F68041.quest_subtitle": "Tudo abastecido",

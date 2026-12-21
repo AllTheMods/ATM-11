@@ -22,7 +22,7 @@
   "quest.5E451F5E0515D769.title": "Revestimento para a Plataforma",
   "quest.1AB510AAA30320FF.title": "Derrubar a Guardiã",
   "task.2DDD02B8366FE5BA.title": "Operar um cômodo selado e oxigenado na Lua",
-  "task.6C682968636A469D.title": "AllRightsReserved",
+  "task.6C682968636A469D.title": "TodosOsDireitosReservados",
   "quest.36CCF8C0A1B62260.title": "A Máquina que Divide",
   "quest.2673F444580FB511.title": "Um Casco que Vale a Pena",
   "quest.6687660A5F931460.quest_desc": [
@@ -259,7 +259,7 @@
     "",
     "Ele roda na bateria do capacete, então disputa carga com o módulo Localizador de Petróleo e se desliga quando a bateria zera. Carregue o capacete no slot de item de um banco de energia, e lembra de completar antes de uma pesquisa em caverna.",
   ],
-  "quest.78388E872EEB99B4.title": "AllRightsReserved",
+  "quest.78388E872EEB99B4.title": "TodosOsDireitosReservados",
   "quest.6CF267EBB35D9A3E.title": "Sinais de Antes",
   "quest.1E9E1E6667BB63BA.quest_desc": [
     "O &6Módulo de Carga&r triplica o porão do foguete: duas fileiras a mais de inventário que descem com você dentro do módulo de pouso.",
@@ -418,6 +418,7 @@
     "",
     "{image:atm:textures/questpics/stellaris/electrolyzer.png width:160 height:160 align:center}",
   ],
+  "quest.0D8A53E286DEAA48.quest_subtitle": "Missão secreta!? xD",
   "quest.44DF48BE87ACCC94.title": "A Borda do Céu",
   "quest.513992733EAB2CB4.quest_desc": [
     "Tudo que é modular no programa melhora do mesmo jeito: item à esquerda na aba &6Melhoria&r da Estação de Engenharia, módulo no meio, item aprimorado à direita, conservando os módulos que já tinha.",
@@ -691,7 +692,7 @@
     "Mais peregrinação que missão. Encontre, pise onde eles pisaram e leia o chão. A Companhia gosta que suas tripulações saibam em cujas pegadas caminham.",
   ],
   "quest.33A8B5BC07C075FB.title": "Grau de Fogueiro",
-  "task.52D8C541EBDFCA75.title": "AllRightsReserved",
+  "task.52D8C541EBDFCA75.title": "TodosOsDireitosReservados",
   "quest.607E5DC6C9379AB5.title": "Chips Saindo da Rocha",
   "quest.3D208516E87A59B1.title": "Lendo o Terreno",
   "quest.16BF6F4CD96CDA92.title": "O Manual de Campo",
@@ -724,5 +725,4 @@
     "",
     "Baixa gravidade com propulsor é o que este mod tem de mais próximo de teletransporte.",
   ],
-  "quest.0D8A53E286DEAA48.quest_subtitle": "Missão secreta!? xD",
 }
