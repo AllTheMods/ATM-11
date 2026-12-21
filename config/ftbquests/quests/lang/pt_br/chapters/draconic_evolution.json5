@@ -168,7 +168,7 @@
   "quest.7D7E4C31DFE59E29.quest_desc": [
     "Estes Módulos são apenas para os Arcos do DE, ao contrário dos anteriores. O Módulo de Dano de Projétil aumenta o dano das Flechas disparadas pelo Arco. Alguns Módulos têm efeitos negativos, como estes que dão um pouco mais de Imprecisão aos Arcos. Todos eles podem se acumular!",
   ],
-  "quest.6B8F2E05429C185F.title": "Fragmento do Caos",
+  "quest.6B8F2E05429C185F.title": "Fragmento do Caos{s}",
   "quest.1C8210712349A2E3.quest_desc": [
     "Premissa bem simples, Machados e Espadas podem causar mais Dano. Sim, ele acumula!",
   ],
@@ -289,7 +289,7 @@
     "",
     "",
     "",
-    "Esta missão está intencionalmente oculta, se você está vendo isso, você está no modo de edição.",
+    "Esta missão está intencionalmente oculta; se você está vendo isso, está no modo de edição.",
   ],
   "quest.1A53B6544782442E.quest_desc": [
     "O Controle de Escudo altera o Escudo que você tem e quando ele se regenera.",
@@ -337,7 +337,7 @@
   "quest.10690FDB9E892250.title": "Espada Wyvern",
   "quest.5ADFC45B03BAB852.title": "Nível Dracônico",
   "quest.2E74B5149D4BD0A0.quest_desc": [
-    "O Cristal Básico (Relé de Energia) é o começo para mover Energia com o Draconic Evolution!",
+    "O Cristal Básico (Relé de Energia) é o começo para mover Energia com o Draconic Evolution! ",
   ],
   "quest.32EBB3D53AA91E09.title": "Módulo de Visão Noturna",
   "quest.2A5C5B44E9643A5D.title": "Módulo de Velocidade Caótico",

@@ -100,7 +100,7 @@
   "quest.17E2C05C48B03043.title": "&bFluido de Arrefecimento de Sódio",
   "quest.6CCE920735187234.title": "&9&lTurbina",
   "quest.066F78936C8F943B.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. \n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. \n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
   "quest.5AEA705D6A64A982.quest_desc": [
     "Se você tem um &2&lReator de Fissão&r pequeno, usado principalmente para &aPolônio&r, então devemos usar isso como um mecanismo de segurança simples! \n\nO &aPolônio&r é feito com o &e&lAtivador de Nêutrons Solar&r. Você provavelmente pode imaginar que ele precisa de &eLuz do Dia&r para funcionar! \n\nEntão, para evitar gargalos (o que pode ser mortal quando falamos de &2&lReatores&r), podemos desligar nosso &2&lReator&r quando for Noite! \n\nPrimeiro, configure seu &2ALRF&r para Ativação. Isso ligará o &2&lReator&r quando ele receber um &4Sinal de Redstone&r e o desligará quando não receber. \n\nAgora podemos colocar nosso &eDetector de Luz Solar&r e conectá-lo ao &2ALRF&r com &4Redstone&r. \n\nEntão, boom, está pronto!",
@@ -147,7 +147,7 @@
   ],
   "quest.27195E9A3482C158.quest_subtitle": "Capacete",
   "quest.35D9CD19EAADED6C.quest_desc": [
-    "Você sabe que essa coisa de &aRadiação&r pode ser bem mortal! E todo mundo comete erros. \n\nMas a questão permanece, você preferiria usar o &6Traje de Anti-Radiação&r, estiloso, mas muito fraco, ou... o todo-poderoso &a&lMekaSuit&r com a &7Unidade&r de &aProteção contra Radiação&r! \n\nSe todas as &a&lPeças do MekaSuit&r tiverem a &7Unidade&r de &aProteção contra Radiação&r instalada, você poderá andar em segurança na &aRadiação&r!",
+    "Você sabe que essa coisa de &aRadiação&r pode ficar bem mortal! E todo mundo comete erros. \n\\nMas a pergunta permanece: você prefere vestir a estilosa porém fraquíssima &6Roupa Anti-Radiação&r ou... a todo-poderosa &a&lMekaSuit&r com &aUnidade de Proteção contra &7Radiação&r! \n\\nSe todas as &a&lPeças do MekaSuit&r tiverem a &aUnidade de Proteção contra &7Radiação&r instalada, você poderá andar em segurança em meio à &aRadiação&r!",
   ],
   "quest.63B0E39CA4B25A7E.quest_desc": [
     "A &dPasta Nutricional&r é feita processando qualquer &eItem&r que dê Barras de Fome ao ser comido, através de um &d&lLiquidificador Nutricional&r. \n\nPense nele como um Liquidificador gigante! Mas não posso prometer que a &dPasta Nutricional&r terá um gosto bom... \n\nO &a&lCapacete do MekaSuit&r pode armazenar &dPasta Nutricional&r e, com esta &7Unidade&r, ele alimentará você automaticamente quando você perder Pontos de Fome.",
@@ -197,7 +197,7 @@
     "&7Élitros&r ou &a&lPeitoral do MekaSuit&r... \n\n&7Élitros&r ou &a&lPeitoral do MekaSuit&r... \n\nPor que não ambos?",
   ],
   "quest.24E800EEC2CAD626.quest_desc": [
-    "A &7Unidade&r &2Geiger&r funcionará como a &7Unidade&r de &aDosímetro&r, mas em vez de medir a &aRadiação&r em você, ela mede a &aRadiação&r ao seu redor! \n\nApenas para que você possa encontrar onde ela pode estar escondida. \n\nVocê também pode ativá-la e desativá-la!",
+    "A &2Unidade &7Geiger&r funciona como a &aUnidade de &7Dosímetro&r, mas em vez de &aRadiação&r em você, é a &aRadiação&r ao seu redor! \n\nAssim você pode encontrar onde ela pode estar escondida. \n\nVocê também pode ativá-la e desativá-la!",
   ],
   "quest.5B9F3F32AB28A83A.quest_desc": [
     "O interior, e a parte importante, da &6&lCaldeira Termoelétrica&r é feito de Blocos chiques! \n\n&6Elementos de Superaquecimento&r, que trabalham transferindo &6Calor&r para a &9Água&r, e &9Dispersores de Pressão&r, que ajudarão a criar o Vapor! \n\nSe usarmos Construções maiores, podemos deixar espaço entre os diferentes Blocos dentro da &6&lCaldeira&r para dar mais armazenamento para Vapor e &9Água&r. \n\nAr entre o Topo e os &9Dispersores de Pressão&r aumentará o Armazenamento de Vapor. Ar entre os &9Dispersores de Pressão&r e os &6Elementos de Superaquecimento&r dará mais espaço para a &9Água&r.",
@@ -208,7 +208,7 @@
   "quest.078B69E9362A5496.title": "&5&lMekanism: Reatores",
   "quest.67A9329C05F98633.title": "Jogue fora!",
   "quest.0133DA323E24A455.quest_desc": [
-    "Falando em substituir coisas (&6Traje de Anti-Radiação&r por &7Unidade&r de &aProteção contra Radiação&r), vamos substituir o &eTraje de Mergulho&r! \n\nCom esta &7Unidade de Módulo&r adicionada ao nosso &a&lCapacete do MekaSuit&r, poderemos nadar &9debaixo d'água&r e respirar! \n\nSe tivermos uma &7Unidade&r de &cJetpack&r em nosso &a&lPeitoral do MekaSuit&r, ela fornecerá &7Hidrogênio&r quando estiver na &9Água&r.",
+    "Falando em substituir coisas (&6Roupa Anti-Radiação&r pela &aUnidade de Proteção contra &7Radiação&r), vamos substituir o &eEquipamento de Mergulho&r! \n\nCom esta &7Unidade de Módulo&r adicionada ao nosso &a&lCapacete do MekaSuit&r, poderemos nadar &9Embaixo d'Água&r e respirar! \n\nSe tivermos uma &cUnidade de &7Jetpack&r no nosso &a&lPeitoral do MekaSuit&r, ela o alimentará com &7Hidrogênio&r quando estiver na &9Água&r.",
   ],
   "quest.5194A067BEA98E79.quest_desc": [
     "Ei, eu me lembro de você! \n\nAcontece que a &5&lCentrífuga Isotópica&r é usada para 2 Receitas. &2Combustível Físsil&r e &3Plutônio&r! \n\nPara cada 5mB de &8Resíduo Nuclear&r, podemos criar 1mB de &3Plutônio&r. \n\nSe cada &3Pastilha de Plutônio&r equivale a 1.000mB de &3Plutônio&r, então precisaremos de 5.000mB de &8Resíduo Nuclear&r e o mesmo para o &2Combustível Físsil&r.",
@@ -235,7 +235,7 @@
     "O &a&lCapacete do MekaSuit&r é, obviamente, a parte que vai na sua cabeça! Você precisará de um &dPastilha de Antimatéria&r, &aPastilhas de Polônio&r, uma &dCélula de Indução Suprema&r, e muito mais! \n\nEle serve como um Aprimoramento para os &5Capacetes de Unobtainium&r. Embora tenha muito menos Pontos de Armadura, ele funciona diferente dos &5Capacetes de Unobtainium&r. \n\nSe o &a&lCapacete do MekaSuit&r não estiver Carregado, ele funcionará com estatísticas semelhantes às de um &cCapacete de Netherita&r, mas aqui está a parte divertida! &a&lCapacetes do MekaSuit&r bloquearão todo o Dano (exceto Dano Mágico) e usarão &aEnergia&r. \n\nAlém disso, quando usado, ele exibirá em nosso HUD: nossas Coordenadas, &aEnergia&r dentro de nosso &a&lMekaSuit&r, e substituirá os Pontos de Armadura por uma &aBarra de Energia&r. \n\nPodemos usar a &7&lEstação de Modificação&r para dar Aprimoramentos ao &a&lCapacete do MekaSuit&r, como mais &aEnergia&r para receber ainda menos Dano! Respiração Aquática, segurança contra &aRadiação&r, e até mesmo &eCarregamento Solar&r!",
   ],
   "quest.6A1174845810C7A1.quest_desc": [
-    "A &7&lEstação de Modificação&r é como vamos instalar nossas &7Unidades de Módulo&r em nossas Ferramentas e Armaduras. \n\nEla precisará de &aEnergia&r para funcionar, porque é claro que precisa. \n\nQuando você clicar com o Botão Direito em uma &7&lEstação de Modificação&r (energizada), ela abrirá sua GUI. Aqui vemos todo o nosso Inventário, incluindo Armadura e Mão Secundária. Também temos uma Tela e 2 Slots extras. \n\nOs 2 Slots extras são onde vão nossas &7Unidades de Módulo&r (Slot Esquerdo) e a Armadura ou Ferramenta à qual queremos adicionar as &7Unidades de Módulo&r (Slot Direito). \n\nQuando ambas são colocadas em seus Slots, elas instalam automaticamente as &7Unidades de Módulo&r no &eItem&r. Se ficarem no Slot, podemos ver as &7Unidades de Módulo&r instaladas no &eItem&r na Tela. \n\nSe quiser remover uma &7Unidade de Módulo&r, clique nela na Tela e pressione o Botão Remover. \n\nCom &7Unidades de Módulo&r instaladas, podemos apertar () para abrir suas Configurações. Aqui podemos Ativá-las ou Desativá-las, e muito mais!",
+    "A &7&lEstação de Modificação&r é como vamos instalar nossas &7Unidades de Módulo&r em nossas Ferramentas e Armaduras. \n\nEla precisará de &aEnergia&r para funcionar, porque é claro que precisa. \n\nQuando você clicar com o Botão Direito em uma &7&lEstação de Modificação&r (energizada), ela abrirá sua GUI. Aqui vemos todo o nosso Inventário, incluindo Armadura e Mão Secundária. Também temos uma Tela e 2 Slots extras. \n\nOs 2 Slots extras são onde vão nossas &7Unidades de Módulo&r (Slot Esquerdo) e a Armadura ou Ferramenta à qual queremos adicionar as &7Unidades de Módulo&r (Slot Direito). \n\nQuando ambas são colocadas em seus Slots, elas instalam automaticamente as &7Unidades de Módulo&r no &eItem&r. Se ficarem no Slot, podemos ver as &7Unidades de Módulo&r instaladas no &eItem&r na Tela. \n\nSe quiser remover uma &7Unidade de Módulo&r, clique nela na Tela e pressione o Botão Remover. \n\nCom &7Unidades de Módulo&r instaladas, podemos apertar () para abrir suas Configurações. Aqui podemos Ativá-las ou Desativá-las, e muito mais! ",
   ],
   "task.11151860F09B78E1.title": "&eDiscos OIQ",
   "quest.1C87535D3CDCDA5F.title": "&4Amplificando o Laser",
@@ -277,7 +277,7 @@
   "quest.5B18676A77CD6069.quest_desc": [
     "Abram alas, &b&lAE2&r e &3&lRefined Storage&r! Nós temos &5&lMekanism&r! \n\nA &e&lOrquestração de Itens Quânticos&r (&e&lOIQ&r) é um sistema de armazenamento Virtual de &eItens&r. Precisaremos de alguns &eItens&r para abrir e armazenar &eItens&r nele antes que possamos usá-lo! \n\nPrimeiro, temos o coração do sistema, a &e&lMatriz de Disco OIQ&r. É a &5Máquina&r pela qual tudo passará e se conectará. \n\nEla não requer &aEnergia&r, mas como os &a&lTeletransportadores&r e os &5&lEntrelaçadores Quânticos&r, precisará ser configurada em uma Rede! Os outros &eItens&r que se conectam à &e&lMatriz de Disco OIQ&r também precisarão ser configurados para essa mesma Rede. \n\nQuanto aos &eDiscos OIQ&r, nós só precisamos colocá-los dentro da &e&lMatriz de Disco OIQ&r! ",
   ],
-  "quest.7C7BD54624ED9AC2.quest_subtitle": "Armadura Corporal",
+  "quest.7C7BD54624ED9AC2.quest_subtitle": "Peitoral",
   "quest.593CB120B657126C.title": "&aRadioatividade",
   "quest.77B6A7151B3E5980.quest_subtitle": "Meka-Tool",
   "quest.1C87535D3CDCDA5F.quest_desc": [
@@ -325,18 +325,18 @@
   "quest.40B24676E11D9410.title": "&7Unidade&r de &dRefinamento de Minério",
   "quest.0F97EFAFD6E68F8D.title": "&7Unidade&r de &eEscalação de Escavação",
   "quest.00E19377BAE5DD6A.quest_desc": [
-    "Este adiciona &7Tesouras&r à nossa &dMeka-Tool&r! \n\nNão podemos usá-lo com a &7Unidade&r de &2Cultivo&r ou a &7Unidade&r de &5Teletransporte&r.",
+    "Esta adiciona &7Tesouras&r à nossa &dMeka-Tool&r! \n\\nNão podemos usá-la com a &2Unidade de &7Cultivo&r nem com a &5Unidade de &7Teletransporte&r.",
   ],
   "quest.7E3C84D7FCEC9D52.quest_desc": [
-    "O menor &2&lReator de Fissão&r (funcional) que podemos fazer é 3x4x3. \n\nA base e a estrutura precisarão ser feitas de &2Revestimento do Reator de Fissão&r, enquanto o interior precisará estar Vazio ou conter &2Montagem de Combustível de Fissão&r ou &2Montagem de Hastes de Controle&r! \n\nO interior das paredes (não as bordas) pode ter nossas &2Portas do Reator de Fissão&r ou &2ALRF&r, e o resto pode ser preenchido com &2Vidro do Reator&r. \n\nAssim que nosso &2&lReator de Fissão&r estiver construído, podemos Clicar com o Botão Direito em qualquer lugar (exceto o &2ALRF&r) no &2Reator&r para abrir sua GUI.",
+    "O menor &2&lReator de Fissão&r (funcional) que podemos fazer é 3x4x3. \n\nA base e a estrutura precisarão ser feitas de &2Revestimento do Reator de Fissão&r, enquanto o interior precisará estar Vazio ou conter &2Montagem de Combustível de Fissão&r ou &2Montagem de Hastes de Controle&r! \n\nO interior das paredes (não as bordas) pode ter nossas &2Portas do Reator de Fissão&r ou &2ALRF&r, e o resto pode ser preenchido com &2Vidro do Reator&r. \n\nAssim que nosso &2&lReator de Fissão&r estiver construído, podemos Clicar com o Botão Direito em qualquer lugar (exceto o &2ALRF&r) no &2Reator&r para abrir sua GUI. ",
     "{@pagebreak}",
-    "Isso pode parecer bastante assustador para novos Jogadores, então vamos analisar lentamente para entender melhor! \n\nNa parte superior, podemos ver 4 Barras diferentes. É aqui que podemos ver a quantidade de &2Combustível Físsil&f, &bRefrigerante&f, &6Refrigerante Aquecido&f e &8Resíduo Nuclear&r. \n\nEntre as Barras, encontraremos o menu principal do &2&lReator&r. Ele nos informará se está ligado ou desligado, quanto &2Combustível Físsil&r está sendo usado a cada Tick, quanto a Temperatura aumenta a cada Tick e quanto Dano o &2&lReator&r sofreu! \n\nAbaixo de tudo isso, veremos 2 Botões! Um para ligar o &2&lReator&r, dizendo Ativar, e o outro para desligá-lo, dizendo SCRAM. Ao lado do Botão SCRAM, há uma pequena imagem para ajudar os Jogadores a saber se está ligado ou desligado. Verde quando ligado, Vermelho quando desligado. \n\nAbaixo desses Botões, veremos quão Quente nosso &2&lReator&r está e, abaixo, será exibida uma representação visual da mudança de Temperatura.",
+    "Isso pode parecer bastante assustador para novos Jogadores, então vamos analisar lentamente para entender melhor! \n\nNa parte superior, podemos ver 4 Barras diferentes. É aqui que podemos ver a quantidade de &2Combustível Físsil&f, &bRefrigerante&f, &6Refrigerante Aquecido&f e &8Resíduo Nuclear&r. \n\nEntre as Barras, encontraremos o menu principal do &2&lReator&r. Ele nos informará se está ligado ou desligado, quanto &2Combustível Físsil&r está sendo usado a cada Tick, quanto a Temperatura aumenta a cada Tick e quanto Dano o &2&lReator&r sofreu! \n\nAbaixo de tudo isso, veremos 2 Botões! Um para ligar o &2&lReator&r, dizendo Ativar, e o outro para desligá-lo, dizendo SCRAM. Ao lado do Botão SCRAM, há uma pequena imagem para ajudar os Jogadores a saber se está ligado ou desligado. Verde quando ligado, Vermelho quando desligado. \n\nAbaixo desses Botões, veremos quão Quente nosso &2&lReator&r está e, abaixo, será exibida uma representação visual da mudança de Temperatura. ",
     "{@pagebreak}",
     "Fora deste menu, podemos Clicar na Aba Superior para abrir as Estatísticas. \n\nO Gráfico superior mostra quanto Calor pode ser retido antes que ocorra Dano, quanto espaço o &2Combustível&r tem dentro do &2&lReator&r, e quão Eficiente ele é no uso do Calor para consumir &2Combustível&r. \n\nO restante é baseado em quanto &2Combustível&r pode ser usado a cada Tick. Podemos definir um máximo na Caixa de Tipo. Também é configurado em mB por Tick! \n\nA outra Aba que podemos encontrar ao lado do menu principal é para nossa Temperatura! \n\nEla mostrará sua taxa de Dissipação, bem como a Unidade de Temperatura exibida. Podemos mudar a Unidade de Temperatura Clicando na Aba. Você provavelmente usará F (Fahrenheit) ou C (Celsius), mas também podemos usar K (Kelvin), R (Rankine) ou STP (Temperatura e Pressão Padrão)!",
     "{@pagebreak}",
     "FUSÕES! \n\nO &2&lReator de Fissão&r explodirá se atingir 250% de Dano. Quando explodir, ele quebrará Blocos, iniciará Incêndios e, o pior de tudo... espalhará &aRadiação&r! \n\nVamos evitar isso! \n\nO Dano aumentará quando a Temperatura ultrapassar 1.200K. Precisaremos usar &bRefrigerantes&r para manter essa Temperatura baixa. \n\nCertifique-se de que ele tenha um suprimento constante de &bRefrigerante&r e certifique-se de que a saída de refrigeração não crie gargalos. Se isso acontecer, mais &bRefrigerante&r não poderá ser usado e a Temperatura aumentará. \n\nVAZAMENTOS! \n\nVazamentos de &aRadiação&r também podem ocorrer se a Barra de &8Resíduo Nuclear&r estiver cheia. Isso espalhará &aRadiação&r ao redor do &2&lReator&r. Evite isso removendo constantemente &8Resíduo Nuclear&r e até mesmo usando &2ALRF&r para saber quando o &8Resíduo&r está cheio!",
     "{@pagebreak}",
-    "Este Multibloco pode ser feito em qualquer tamanho disponível, não apenas o que é mostrado nas Imagens. As Imagens apenas mostram o menor tamanho que podemos fazer.",
+    "Este Multibloco pode ser feito em qualquer tamanho disponível, não apenas no que é mostrado nas Imagens. As Imagens meramente mostram o menor tamanho que podemos fazer.",
     "{image:atm:textures/questpics/mek/mek_fission1.png width:100 height:75 align:center}",
     "{image:atm:textures/questpics/mek/mek_fission2.png width:100 height:100 align:center}",
     "{image:atm:textures/questpics/mek/mek_fission3.png width:100 height:100 align:center}",
@@ -351,7 +351,7 @@
   "quest.0EBE20E44A7AEC7E.quest_subtitle": "Botas",
   "quest.48195ED3F9E729BE.title": "EM BREVE",
   "quest.18EB2170CAC48E99.quest_desc": [
-    "A &7Unidade&r de &5Teletransporte&r é uma &7Unidade&r bem única. \n\nCom nossa &dMeka-Tool&r com &5Teletransporte&r adicionado, podemos olhar para um Bloco e Clicar com o Botão Direito para nos Teletransportar até ele. \n\nEla usa &aEnergia&r e tem um alcance limitado, mas não se preocupe, o alcance ainda é bem grande! \n\nEsta &7Unidade&r não pode funcionar com a &7Unidade&r de &2Cultivo&r ou a &7Unidade de Tosquia&r.",
+    "A &5Unidade de &7Teletransporte&r é uma &7Unidade&r bem única. \n\\nCom nossa &dMeka-Tool&r com &5Teletransporte&r adicionado, podemos olhar para um Bloco e Clicar com o Botão Direito para nos Teleportarmos até ele. \n\\nEla usa &aEnergia&r e tem alcance limitado, mas não se preocupe: o alcance ainda é bem grande! \n\\nEsta &7Unidade&r não funciona com a &2Unidade de &7Cultivo&r nem com a &7Unidade de Tosquia&r.",
   ],
   "quest.05DA7F48E2A1B77F.title": "&a&lRobit",
   "quest.302E9BC711779A4A.quest_desc": [
@@ -386,7 +386,7 @@
   "quest.6A1174845810C7A1.title": "&l&7Estação de Modificação",
   "quest.369DADE3B3D8416F.title": "&aTrítio",
   "quest.5A4C9F7F81D6B9DB.quest_desc": [
-    "A &7Unidade&r &5Gravitacional Modular Adicional&r, como você pode ver pelo nome, é um aprimoramento para a &7Unidade&r de &dModulação Gravitacional&r. \n\nAmbas precisarão ser Instaladas para usá-las! \n\nEntão, quais são esses Aprimoramentos? Bem, você irá parar instantaneamente ao soltar suas Teclas de Movimento durante o Voo. Você pode subir mais rápido! E até mesmo Voar sempre!",
+    "A &5Unidade Gravitacional Modular &7Adicional&r, como você pode perceber pelo nome, é um upgrade da &dUnidade de Modulação &7Gravitacional&r. \n\nAmbas precisarão estar instaladas para serem usadas! \n\nEntão, o que esses upgrades fazem? Bem, você para instantaneamente quando solta as teclas de movimento em voo. Você pode subir mais rápido! E até voar sempre!",
   ],
   "quest.123C0417D85B9DB2.quest_subtitle": "Capacete",
   "quest.6518480251F0565A.quest_subtitle": "Meka-Tool",
@@ -421,10 +421,10 @@
   ],
   "task.59F0226D83026397.title": "TodosOsDireitosReservados",
   "quest.123C0417D85B9DB2.quest_desc": [
-    "As &7Unidades&r de &eRecarga Solar&r vão nos &a&lCapacetes do MekaSuit&r e carregarão o &a&lMekaSuit&r! \n\nQuanto mais você adicionar, mais FE serão gerados. \n\nSim, funciona como um &eGerador Solar&r normal... &eDurante o dia&r e se estiver exposto ao &bCéu&r!",
+    "As &eUnidades de Recarga &7Solar&r vão nos &a&lCapacetes do MekaSuit&r e carregam o &a&lMekaSuit&r! \n\nQuanto mais você adicionar, mais FE será gerado. \n\nSim, funciona exatamente como um &eGerador Solar&r normal... &eDurante o Dia&r e exposto ao &bCéu&r!",
   ],
   "quest.48F496BD0FFE5A34.quest_desc": [
-    "A &7Unidade&r de &9Atração &4Magnética&r funciona como um Ímã Simples. Quando usada/vestida, ela atrairá &eItens&r em sua direção que estão fora do alcance. \n\nQuanto mais &7Unidades&r de &9Atração &4Magnética&r, de mais longe os &eItens&r podem ser puxados em sua direção.",
+    "A &4Unidade de &9Atração &7Magnética&r funciona exatamente como um ímã simples. Quando usada/vestida, ela atrai &eItens&r que estão fora de alcance em sua direção. \n\nQuanto mais &4Unidades de &9Atração &7Magnética&r, mais distantes podem estar os &eItens&r que serão puxados em sua direção.",
   ],
   "quest.7846B7FFC3DD85C5.quest_desc": [
     "O &d&lAlternador de Fases Supercrítica&r (&d&lA.F.S.&r) transformará nosso &aPolônio&r em &dAntimatéria&r. \n\nPara fazer isso, precisaremos de &aPolônio&r, &aEnergia&r, um lugar para misturar ambos e um lugar para retirar a &dAntimatéria&r! \n\nEntão, precisaremos de uma &dPorta&r para cada uma dessas coisas! \n2 &dPortas&r para &aEnergia&r nas laterais, 1 &dPorta&r para fornecer &aPolônio&r ao &d&lAFS&r, e a última para retirar nossa &dAntimatéria&r.",
@@ -472,7 +472,7 @@
   "quest.5B18676A77CD6069.quest_subtitle": "(QIO)",
   "quest.7B0764DDE94E73D0.title": "Sistema de Segurança Avançado",
   "quest.6518480251F0565A.quest_desc": [
-    "Espere, se Pacachados podem fazer Caminhos, arar a terra e remover a casca de Troncos, por que a &dMeka-Tool&r não pode! \n\nAh, espere, ela pode se você usar a &7Unidade&r de &2Cultivo&r. \n\nVocê precisará ativar qual função usar nas Configurações. Você não pode fazer Caminhos e Terra arada com o mesmo bloco de Grama! \n\nNão podemos usar esta unidade com a &7Unidade de Tosquia&r ou a &7Unidade&r de &5Teletransporte&r.",
+    "Espere, se Pacachados podem fazer Caminhos, fazer Terra Arada e Descascar Troncos, por que a &dMeka-Tool&r não pode! \n\\nAh, espere, ela pode se você simplesmente usar a &2Unidade de &7Cultivo&r. \n\\nMas você precisa ativar o que está definido nas Configurações. Você não pode fazer Solo e Terra Arada a partir da mesma Grama! \n\\nNão podemos usar esta com a &7Unidade de Tosquia&r nem com a &5Unidade de &7Teletransporte&r.",
   ],
   "quest.795B80BF12D23897.quest_desc": [
     "Está no nome, mas sendo um Encantamento de Tesouro nem todos saberão sobre ele. \n\nAo andar sobre &9Água&r com Botas encantadas com Passos Gelados ou &a&lBotas do MekaSuit&r com as &7Unidades&r de &bPassos Gelados&r, a &9Água&r se transformará em &bGelo&r! \n\nO &bGelo&r não durará para sempre, ele derreterá em breve! \n\nQuanto mais Passos Gelados, mais &bGelo&r!",
@@ -484,10 +484,10 @@
   "quest.7ECE00D12CFC50A4.quest_subtitle": "Meka-Tool",
   "quest.0133DA323E24A455.quest_subtitle": "Capacete",
   "quest.62B29AEF8468750E.quest_desc": [
-    "Espere, então nós recebemos menos &mDano&r &aEnergia&r de &6Fontes de Calor&r e ainda criamos &aEnergia&r com elas? Tô dentro! \n\nQuando você andar sobre &6Blocos de Magma&f, através do &6Fogo&f, ou na &6Lava&r, você ganhará &aEnergia&r em suas &a&lCalças do MekaSuit&r. \n\nSe você tiver a &7Unidade&r de &aDistribuição de Carga&r em seu &a&lPeitoral do MekaSuit&r, ela também Carregará as outras &a&lPeças do MekaSuit&r.",
+    "Espere, então nós recebemos menos &mDano&r &aEnergia&r de &6Fontes de Calor&r e ainda produzimos &aEnergia&r com elas? Pode me incluir! \n\\nQuando você anda sobre &6Magma&f, atravessa &6Fogo&f ou entra na &6Lava&r, você ganha &aEnergia&r nas suas &a&lCalças do MekaSuit&r. \n\\nSe você tiver a &aUnidade de Distribuição de &7Carga&r no seu &a&lPeitoral do MekaSuit&r, ela também Carregará as outras &a&lPeças do MekaSuit&r.",
   ],
   "quest.7ECE00D12CFC50A4.quest_desc": [
-    "A &7Unidade&r de &bToque Suave&r funcionará como um encantamento de Toque Suave para a &dMeka-Tool&r. \n\nMas não apenas a parte da Picareta, também a Pá e outras Ferramentas dentro da &dMeka-Tool&r! \n\nAssim, você pode pegar Pedra e Minérios, além de Grama e Micélio. \n\nNão podemos usar esta &7Unidade&r com a &7Unidade&r de &dRefinamento de Minério&r em uma &dMeka-Tool&r.",
+    "A &bUnidade de &7Toque Suave&r funcionará como um Encantamento Toque Suave para a &dMeka-Tool&r. \n\\nMas não só na parte de Picareta, também na Pá e nas outras Ferramentas da &dMeka-Tool&r! \n\\nAssim você pode pegar Pedra e Minérios, além de Grama e Micélio. \n\\nNão podemos usar esta &7Unidade&r com a &dUnidade de &7Refinamento de Minério&r numa &dMeka-Tool&r.",
   ],
   "quest.298A7BED5C2C7582.quest_subtitle": "Armazenamento",
 }

@@ -39,7 +39,7 @@
   "quest.637981B64BBE0D92.title": "&l&aCarregando Dispositivos",
   "quest.219AA017149C36E2.quest_subtitle": "Chega de Comerciantes Irritantes!",
   "quest.0152938EE5651409.quest_desc": [
-    "Esta Missão foi criada pela equipe &6AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos pacotes de mods AllTheMods.\n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta missão não pode ser usada em pacotes públicos que não foram lançados pela &6Equipe AllTheMods&r sem permissão explícita.\n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
+    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2contribuidor da Comunidade&r para uso nos Modpacks AllTheMods.\n\nComo todos os pacotes &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pacote público não lançado pela &6Equipe AllTheMods&r sem permissão explícita.\n\nEsta missão está intencionalmente oculta, se você está vendo isso, está no modo de edição.",
   ],
   "quest.5EE945A1185E8336.quest_desc": [
     "&l&7Functional Storage&r adiciona &7Gavetas&r que podem conter várias pilhas de um item. Elas podem ser aprimoradas para conter ainda mais pilhas!\n\nIsso é ótimo para itens que você obtém em grande quantidade, como Pedregulho ou Sementes!",
@@ -87,11 +87,11 @@
     "O &5Multi&f-&2Pistão&r é uma pequena Máquina confusa, mas útil, feita para mover Blocos! \n\nClique com o botão direito no &2Pistão&r para abrir sua GUI, lá podemos definir os Lados, Espaçamento e Velocidade. \n\nOs Lados são as Cores do Pistão: &eAmarelo&r é &eCima&r, &6Laranja&r é &6Baixo&r, &9Azul&r é &9Norte&r, &2Verde&r é &2Leste&r, &4Vermelho&r é &4Sul&r, e &5Roxo&r é &5Oeste&r. \n\nVocê precisará definir as Cores da Entrada e Saída, quais lados você quer que os Blocos se movam de e para! \n\nEspaçamento é quantos Blocos você quer que sejam movidos daquele lado, se você colocar 3, ele moverá 3 Blocos de um lado para o outro. Se você colocar 30, 30 Blocos serão movidos. \n\nVelocidade é apenas quão rápido ele os move. \n\nEle precisará de um &cSinal de Redstone&r para realmente funcionar, e alguns Blocos como Baús, ele não consegue mover.",
   ],
   "quest.0790D3BB481162A6.quest_desc": [
-    "Precisa de uma Bancada de Trabalho portátil? Que tal uma Mesa de Ferraria portátil?",
+    "Precisa de uma Bancada de Trabalho portátil? Que tal uma Mesa de Ferraria portátil? ",
     "",
     "O &l&8Crafting On A Stick&r adiciona versões portáteis de algumas das suas estações de trabalho favoritas! Isso é indispensável no início do jogo.",
   ],
-  "quest.5EE945A1185E8336.quest_subtitle": "Gavetas de Armazenamento?",
+  "quest.5EE945A1185E8336.quest_subtitle": "Storage Drawers?",
   "quest.0E9CE6241CDBC420.quest_desc": [
     "A &9Bomba de Longo Alcance&r é tão especial que tem seu próprio Mod!\n\nA &9Bomba&r coletará &9Fontes de Água&r abaixo dela e as substituirá por Pedra.\nEla precisa de Energia para funcionar, mas vale a pena, tem um alcance enorme!\n\nA &9Água&r coletada nela precisará ser bombeada para fora.",
   ],

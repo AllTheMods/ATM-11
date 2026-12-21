@@ -28,7 +28,7 @@
   "quest.29367282B57653A1.quest_desc": [
     "Obter um &dEstabilizador de Nó&r nos ensina mais sobre os &dNós&r. \\n\\n&dNós&r têm 4 níveis: Brilhante, Desvanecendo, Pálido e Nenhum. Também têm vários tipos diferentes: Normal, Faminto, Instável, Maculado, Sinistro e Puro. \\n\\nA maioria será simplesmente Normal com Nenhum. Mas alguns podem ser um pouco mais perigosos. \\n\\n&dEstabilizadores de Nó&r podem ser colocados sob um &dNó&r para mantê-lo seguro e isolado. Ele não dá &eVis&r a outros &dNós&r nem tira &eVis&r de outros &dNós&r. \\n\\nSe for usado num &dNó Instável&r, impede que o &dNó&r perca &eVis&r aleatoriamente e pode até torná-lo estável! \\n\\nA desvantagem é que ele reduz pela metade a taxa de recarga de &eVis&r...",
   ],
-  "task.5325DC34EFAEB150.title": "AllRightsReserved",
+  "task.5325DC34EFAEB150.title": "TodosOsDireitosReservados",
   "quest.4F6D870249CE2F17.quest_desc": [
     "Desculpem, pessoal, temos que seguir a lore, não dá para simplesmente pular e contar como fazer tudo de uma vez. \\n\\nTire um cochilo depois de levar alguns &eCristais&r para casa e você aprenderá com um Sonho o que é &dSalis Mundus&r. \\n\\nOu pelo menos como a gente faz!",
   ],
@@ -410,9 +410,9 @@
   ],
   "quest.4F6D870249CE2F17.title": "Hora do cochilo!",
   "quest.64BC60B57EEC509C.quest_desc": [
-    "Esta Missão foi criada pela &6Equipe AllTheMods&r, ou por um &2Contribuidor da Comunidade&r, para uso nos Modpacks AllTheMods. ",
+    "Esta Missão foi escrita pela &6Equipe AllTheMods&r, ou por um &2Contribuidor da Comunidade&r para uso nos Modpacks AllTheMods. ",
     "",
-    "Como todos os packs &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em packs públicos não lançados pela &6Equipe AllTheMods&r sem permissão explícita. ",
+    "Como todos os packs &6AllTheMods&r são licenciados sob &eTodos os Direitos Reservados&r, esta Missão não pode ser usada em nenhum pack público não lançado pela &6Equipe AllTheMods&r sem permissão explícita. ",
     "",
     "Esta missão está intencionalmente oculta; se você está vendo isso, está no modo de edição.",
   ],
@@ -473,5 +473,5 @@
   "quest.5B698B4F90F859F5.title": "Diferentes &eTubos de Essentia&r",
   "quest.56A0F8E3AE0C8ACF.title": "&dSabão da Sanidade",
   "quest.6F4E1656EE7D9B1F.quest_subtitle": "Vazio",
-  "task.479AF65AFA01FEF4.title": "AllRightsReserved",
+  "task.479AF65AFA01FEF4.title": "TodosOsDireitosReservados",
 }
