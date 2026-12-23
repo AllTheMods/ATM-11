@@ -34,9 +34,9 @@ $ItemEvents.modifyTooltips((allthemods) -> {
       $Text.of("§7███§0█§7█§0█§7█§0█§7███"),
       $Text.of("§5█§7█§5█§0█§7█§6█§7█§0█§5█§7█§5█")
   ])
-  allthemods.add("forbidden_arcanus:growing_edelwood", [
-      $Text.of("§4Obtainable from the Wandering Trader"),
-      $Text.of("§4Or by using a Corrupt Soul on an Oak Sapling")
+  // allthemods.add("forbidden_arcanus:growing_edelwood", [
+  //     $Text.of("§4Obtainable from the Wandering Trader"),
+  //     $Text.of("§4Or by using a Corrupt Soul on an Oak Sapling")
   ])
   allthemods.add("forbidden_arcanus:magnetized_darkstone_pedestal", [
       $Text.of("§7Use Ferrognetic Mixture on the Darkstone Pedestal")
