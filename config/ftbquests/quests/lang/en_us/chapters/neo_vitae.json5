@@ -126,7 +126,6 @@
     "",
     "Start small: one producer, one consumer. Optional.",
   ],
-  "quest.6101AB772B0317F1.title": "A Sense for Anima",
   "quest.5ACB4565C6B2466C.quest_subtitle": "Redstone reverses the tap",
   "quest.36BA45620B2BED5B.quest_desc": [
     "&6Runes of the Orb&r stretch our Anima capacity past what even the Divinus Orb allows.",
@@ -151,7 +150,6 @@
     "Speed Runes shorten every craft; Capacity Runes deepen the basin. The planner site shows the exact numbers.",
   ],
   "quest.1C43D98AB4E51F15.title": "The Incense Altar",
-  "task.2E79DA68A894ADA3.title": "Seat the fourth ring of runes",
   "quest.1CBBEFE4A84ABA45.quest_desc": [
     "A &6Spiritus Conduit&r probes 16 blocks in each cardinal direction and pulls Aura downhill, equalizing chunks without ever draining one dry.",
     "",
@@ -280,7 +278,6 @@
   "quest.02DF776F9A4C9CB1.quest_subtitle": "One of the realm's ten",
   "quest.538E28637FF76912.title": "AllRightsReserved",
   "quest.3F2FE793CE5052F0.quest_subtitle": "Pipes with opinions",
-  "task.1FF3177703E8A956.title": "Seat the third ring of runes",
   "quest.0E3971A4FB822ED0.title": "Master Vitaemancer",
   "quest.459F6257FB16AC47.quest_desc": [
     "The final ring completes the Ara Vitae. Every rune family gets its highest seat.",
@@ -292,7 +289,6 @@
   "quest.07C69759A6163F2D.quest_subtitle": "Pattern makes the ritual",
   "quest.5785D68A5F1ED2D2.title": "The Tau Harvest",
   "quest.54AB11938676D4C7.title": "Alchemy of Ore",
-  "task.73813DADA29F08D1.title": "Complete the fifth ring",
   "quest.63BEB615CC08733D.quest_desc": [
     "A &6Daemonium Fervidis&r prowls the deeper corridors. The fervent one, one of the realm's ten.",
     "Kill one to log it in the ledger. The deeper rooms hide the rarer species.",
@@ -365,7 +361,6 @@
     "",
     "Hands-free way to keep the rituals fed. Optional.",
   ],
-  "quest.6101AB772B0317F1.quest_subtitle": "The soul has a battery",
   "quest.3E563EED3D77FC35.title": "Daemonium Animaris",
   "quest.0BA0AA8A6F07D383.quest_subtitle": "Chalk of power",
   "quest.5A99B71DB0C6A42A.title": "Deeper Locks",
@@ -432,7 +427,6 @@
     "A &6Daemonium Pestis&r prowls the deeper corridors. The plaguebearer, one of the realm's ten.",
     "Kill one to log it in the ledger. The deeper rooms hide the rarer species.",
   ],
-  "task.5C46A937BDD648FB.title": "Loot an Animus Mote",
   "quest.5785D68A5F1ED2D2.quest_desc": [
     "&6Tau&r only grows in the Demon Realm: Weak Tau, Strong Tau and Tau Oil all come from inside.",
     "",
@@ -509,16 +503,10 @@
   ],
   "quest.499B8461225D3E74.title": "Anointments",
   "quest.3CA324BE8531F253.quest_subtitle": "Small shard, big keys",
-  "task.725FB5D93493B696.title": "Forge a Spirit Accumulator in the Athanor",
   "task.6D5BE02E9FAED45C.title": "AllRightsReserved",
   "quest.22D7D3FBACEBE7FB.quest_subtitle": "Employee of the month: the dead",
   "quest.22CB17C102BB6773.title": "Refining the Tau",
   "quest.332F3C08E4014F63.quest_subtitle": "A thousand in the tank",
-  "quest.6101AB772B0317F1.quest_desc": [
-    "Our &6Anima&r is an invisible soul-network that stores EV for everything vitaemantic: sigils, rituals, orbs. When it runs dry, some items draw the cost from our flesh instead.",
-    "",
-    "Put the orb inside a charged altar to move stored blood into our Anima, ten times faster than normal.",
-  ],
   "quest.56DDCB2865CEB9D3.title": "Reading the Aura",
   "quest.7C7C061FC04B89FB.quest_desc": [
     "Refine demonite into &6Hellforged&r parts and ingots: the metal behind the top tools and cells.",

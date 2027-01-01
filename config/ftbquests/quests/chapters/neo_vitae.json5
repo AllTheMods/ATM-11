@@ -133,13 +133,12 @@
         id: "neovitae:throwing_dagger",
         count: 1,
       },
-      x: 1.5,
+      x: 6.0,
       y: -4.5,
       dependencies: [
-        "73391A08D7615C77",
+        "56F4E4845B8F12BB",
       ],
       size: 1.0,
-      optional: true,
       id: "71E0D06EA65172CF",
       tasks: [
         {
@@ -234,58 +233,10 @@
     },
     {
       icon: {
-        id: "neovitae:sigil_divination",
-        count: 1,
-      },
-      x: 5.5,
-      y: 0.0,
-      dependencies: [
-        "73391A08D7615C77",
-      ],
-      size: 1.0,
-      id: "6101AB772B0317F1",
-      tasks: [
-        {
-          id: "4460C9913D995C71",
-          type: "item",
-          item: {
-            id: "neovitae:sigil_divination",
-            count: 1,
-          },
-        },
-        {
-          id: "0C9CA5A7385A0C64",
-          type: "item",
-          optional_task: true,
-          item: {
-            id: "neovitae:sigil_seer",
-            count: 1,
-          },
-        },
-      ],
-      rewards: [
-        {
-          id: "69EF6928B2CA31C4",
-          type: "xp",
-          xp: 20,
-        },
-        {
-          id: "32751E6A1F25CC18",
-          type: "item",
-          item: {
-            id: "minecraft:lapis_lazuli",
-            count: 1,
-          },
-          count: 8,
-        },
-      ],
-    },
-    {
-      icon: {
         id: "neovitae:hellfire_forge",
         count: 1,
       },
-      x: 8.75,
+      x: 7.5,
       y: -3.0,
       shape: "square",
       dependencies: [
@@ -299,14 +250,6 @@
           type: "item",
           item: {
             id: "neovitae:hellfire_forge",
-            count: 1,
-          },
-        },
-        {
-          id: "24C81631BE4C5347",
-          type: "item",
-          item: {
-            id: "neovitae:spiritus_gem_petty",
             count: 1,
           },
         },
@@ -333,10 +276,10 @@
         id: "neovitae:sentient_sword",
         count: 1,
       },
-      x: 10.5,
+      x: 9.5,
       y: -3.0,
       dependencies: [
-        "5C3EA8B4F5949406",
+        "11721D2D8F03C20F",
       ],
       size: 1.0,
       optional: true,
@@ -368,7 +311,7 @@
       y: 0.0,
       shape: "circle",
       dependencies: [
-        "6101AB772B0317F1",
+        "56F4E4845B8F12BB",
       ],
       size: 1.0,
       id: "4EBC5B191A7B12D9",
@@ -401,7 +344,7 @@
     },
     {
       icon: {
-        id: "neovitae:blood_orb_apprentice",
+        id: "neovitae:ara_vitae",
         count: 1,
       },
       x: 10.5,
@@ -415,10 +358,19 @@
       id: "759B0D6F8C0CC1EF",
       tasks: [
         {
-          id: "24FA5D9A38691810",
+          id: "01A999F0B21290DB",
           type: "item",
           item: {
-            id: "neovitae:blood_orb_apprentice",
+            id: "neovitae:rune_blank",
+            count: 1,
+          },
+          count: 8,
+        },
+        {
+          id: "091DC50D4EA6F638",
+          type: "item",
+          item: {
+            id: "neovitae:ara_vitae",
             count: 1,
           },
         },
@@ -497,7 +449,7 @@
         id: "neovitae:alchemy_flask",
         count: 1,
       },
-      x: 9.0,
+      x: 4.5,
       y: 3.0,
       shape: "diamond",
       dependencies: [
@@ -539,7 +491,7 @@
         id: "neovitae:tipped_throwing_dagger",
         count: 1,
       },
-      x: 1.5,
+      x: 6.0,
       y: -6.0,
       shape: "diamond",
       dependencies: [
@@ -608,7 +560,7 @@
     },
     {
       icon: {
-        id: "neovitae:blood_orb_magician",
+        id: "neovitae:blood_stained_glass",
         count: 1,
       },
       x: 13.5,
@@ -622,12 +574,13 @@
       id: "383F7F715C60252B",
       tasks: [
         {
-          id: "1312653071469903",
+          id: "1051A6B04EC43330",
           type: "item",
           item: {
-            id: "neovitae:blood_orb_magician",
+            id: "neovitae:blood_stained_glass",
             count: 1,
           },
+          count: 4,
         },
       ],
       rewards: [
@@ -758,7 +711,7 @@
         id: "neovitae:sentient_plate",
         count: 1,
       },
-      x: 11.5,
+      x: 11.0,
       y: -3.0,
       dependencies: [
         "602884068EC40EDB",
@@ -868,13 +821,13 @@
         id: "neovitae:athanor",
         count: 1,
       },
-      x: 33.0,
-      y: -4.5,
+      x: 18.125,
+      y: -1.875,
       shape: "rsquare",
       dependencies: [
-        "11F6669733F1420B",
+        "1B6642BBDAEB2BD5",
       ],
-      size: 1.5,
+      size: 1.25,
       min_width: 300,
       id: "40C32A4F6DE4B782",
       tasks: [
@@ -919,12 +872,12 @@
         id: "neovitae:weak_blood_shard",
         count: 1,
       },
-      x: 31.5,
-      y: -4.5,
+      x: 21.0,
+      y: 0.0,
       shape: "circle",
       dependencies: [
-        "11F6669733F1420B",
         "40C32A4F6DE4B782",
+        "5785D68A5F1ED2D2",
       ],
       size: 1.0,
       id: "3CA324BE8531F253",
@@ -941,7 +894,7 @@
           id: "744AC50E3E097E75",
           type: "item",
           item: {
-            id: "neovitae:bloodstone",
+            id: "neovitae:bloodstone_brick",
             count: 1,
           },
         },
@@ -967,7 +920,7 @@
         id: "neovitae:blood_orb_master",
         count: 1,
       },
-      x: 33.0,
+      x: 24.0,
       y: 0.0,
       shape: "hexagon",
       dependencies: [
@@ -1065,11 +1018,11 @@
         id: "neovitae:standard_key",
         count: 1,
       },
-      x: 22.5,
+      x: 25.5,
       y: 0.0,
       shape: "hexagon",
       dependencies: [
-        "22CB17C102BB6773",
+        "11F6669733F1420B",
       ],
       size: 1.25,
       min_width: 300,
@@ -1102,7 +1055,7 @@
         id: "neovitae:boss_key",
         count: 1,
       },
-      x: 27.0,
+      x: 30.0,
       y: 0.0,
       shape: "gear",
       dependencies: [
@@ -1133,7 +1086,7 @@
         id: "neovitae:raw_demonite",
         count: 1,
       },
-      x: 28.5,
+      x: 31.5,
       y: 0.0,
       dependencies: [
         "419DB4A2A5A5FC58",
@@ -1163,7 +1116,7 @@
         id: "neovitae:ingot_hellforged",
         count: 1,
       },
-      x: 30.0,
+      x: 33.0,
       y: 0.0,
       dependencies: [
         "4EE580588CC10C4E",
@@ -1269,11 +1222,10 @@
         id: "neovitae:crystallarium_maleficum",
         count: 1,
       },
-      x: 10.5,
+      x: 11.0,
       y: -4.5,
       dependencies: [
-        "71E0D06EA65172CF",
-        "602884068EC40EDB",
+        "11721D2D8F03C20F",
       ],
       size: 1.0,
       id: "2E22A601DC126B7B",
@@ -1283,14 +1235,6 @@
           type: "item",
           item: {
             id: "neovitae:crystallarium_maleficum",
-            count: 1,
-          },
-        },
-        {
-          id: "6A339BB9333C70B2",
-          type: "item",
-          item: {
-            id: "neovitae:raw_spiritus_crystal",
             count: 1,
           },
         },
@@ -1317,8 +1261,8 @@
         id: "neovitae:spiritus_ruina_shard",
         count: 1,
       },
-      x: 18.0,
-      y: -4.5,
+      x: 16.5,
+      y: -5.5,
       shape: "diamond",
       dependencies: [
         "56DDCB2865CEB9D3",
@@ -1386,10 +1330,11 @@
         id: "neovitae:crystallarium_maleficum",
         count: 1,
       },
-      x: 38.0,
-      y: -4.5,
+      x: 24.0,
+      y: -2.0,
       dependencies: [
-        "3CA324BE8531F253",
+        "5ACB4565C6B2466C",
+        "11F6669733F1420B",
       ],
       size: 1.0,
       id: "7B293C32824033F9",
@@ -1429,14 +1374,6 @@
           type: "item",
           item: {
             id: "neovitae:blood_orb_archmage",
-            count: 1,
-          },
-        },
-        {
-          id: "0E2F609978AE3E55",
-          type: "item",
-          item: {
-            id: "neovitae:hellforged_block",
             count: 1,
           },
         },
@@ -1487,14 +1424,6 @@
           type: "item",
           item: {
             id: "neovitae:blood_orb_transcendent",
-            count: 1,
-          },
-        },
-        {
-          id: "48058867A6D39912",
-          type: "item",
-          item: {
-            id: "neovitae:crystal_cluster",
             count: 1,
           },
         },
@@ -1560,7 +1489,7 @@
         id: "neovitae:mine_entrance_key",
         count: 1,
       },
-      x: 25.5,
+      x: 28.5,
       y: 0.0,
       shape: "circle",
       dependencies: [
@@ -1600,7 +1529,7 @@
         id: "neovitae:mine_key",
         count: 1,
       },
-      x: 25.5,
+      x: 28.5,
       y: 1.5,
       shape: "gear",
       dependencies: [
@@ -1640,11 +1569,11 @@
         id: "neovitae:hellforged_parts",
         count: 1,
       },
-      x: 33.0,
-      y: -6.0,
+      x: 30.0,
+      y: 1.5,
       shape: "gear",
       dependencies: [
-        "40C32A4F6DE4B782",
+        "4694863405CFB97B",
       ],
       size: 1.0,
       optional: true,
@@ -1681,12 +1610,13 @@
         id: "neovitae:tau_oil",
         count: 1,
       },
-      x: 21.0,
-      y: 0.0,
+      x: 19.5,
+      y: 1.5,
       dependencies: [
         "5785D68A5F1ED2D2",
       ],
       size: 1.0,
+      optional: true,
       id: "22CB17C102BB6773",
       tasks: [
         {
@@ -1719,10 +1649,10 @@
         id: "neovitae:raw_spiritus_catalyst",
         count: 1,
       },
-      x: 22.0,
+      x: 22.5,
       y: -4.5,
       dependencies: [
-        "298458E916F65407",
+        "56DDCB2865CEB9D3",
       ],
       size: 1.0,
       id: "5ACB4565C6B2466C",
@@ -1757,8 +1687,11 @@
         id: "neovitae:basic_cutting_fluid",
         count: 1,
       },
-      x: 10.5,
-      y: 4.5,
+      x: 6.0,
+      y: 3.0,
+      dependencies: [
+        "0BA0AA8A6F07D383",
+      ],
       size: 1.0,
       optional: true,
       id: "54AB11938676D4C7",
@@ -1803,10 +1736,10 @@
         id: "neovitae:vas_maleficum",
         count: 1,
       },
-      x: 13.5,
+      x: 13.0,
       y: -4.5,
       dependencies: [
-        "11721D2D8F03C20F",
+        "2E22A601DC126B7B",
       ],
       size: 1.0,
       id: "70D2718D54785867",
@@ -1850,7 +1783,7 @@
         id: "minecraft:enchanted_book",
         count: 1,
       },
-      x: 12.0,
+      x: 6.0,
       y: 4.5,
       dependencies: [
         "54AB11938676D4C7",
@@ -1899,8 +1832,8 @@
         id: "neovitae:routing_conduit",
         count: 1,
       },
-      x: 16.5,
-      y: -3.5,
+      x: 7.5,
+      y: -6.0,
       dependencies: [
         "3F2FE793CE5052F0",
       ],
@@ -1954,12 +1887,13 @@
         id: "neovitae:node_router",
         count: 1,
       },
-      x: 15.0,
-      y: -3.5,
+      x: 9.0,
+      y: -6.0,
       dependencies: [
-        "298458E916F65407",
+        "11721D2D8F03C20F",
       ],
       size: 1.0,
+      optional: true,
       id: "3F2FE793CE5052F0",
       tasks: [
         {
@@ -1969,10 +1903,6 @@
             id: "neovitae:node_router",
             count: 1,
           },
-        },
-        {
-          id: "3D5362DEDF61119E",
-          type: "checkmark",
         },
       ],
       rewards: [
@@ -1988,8 +1918,8 @@
         id: "neovitae:master_core",
         count: 1,
       },
-      x: 15.0,
-      y: -2.5,
+      x: 10.5,
+      y: -6.0,
       dependencies: [
         "3F2FE793CE5052F0",
       ],
@@ -2036,10 +1966,10 @@
         id: "neovitae:orb_filling_link",
         count: 1,
       },
-      x: 18.0,
-      y: -3.5,
+      x: 13.5,
+      y: -1.5,
       dependencies: [
-        "24C0619EB4A13CA3",
+        "7AFEB7A91DC8F413",
       ],
       size: 1.0,
       optional: true,
@@ -2162,11 +2092,11 @@
         id: "neovitae:rune_orb",
         count: 1,
       },
-      x: 15.0,
-      y: -1.0,
+      x: 24.0,
+      y: 1.5,
       shape: "hexagon",
       dependencies: [
-        "1B6642BBDAEB2BD5",
+        "11F6669733F1420B",
       ],
       size: 1.0,
       optional: true,
@@ -2191,21 +2121,26 @@
     },
     {
       icon: {
-        id: "neovitae:rune_2_capacity",
+        id: "neovitae:bloodstone_brick",
         count: 1,
       },
-      x: 31.5,
+      x: 22.5,
       y: 0.0,
       shape: "circle",
       dependencies: [
-        "7C7C061FC04B89FB",
+        "3CA324BE8531F253",
       ],
       size: 1.0,
       id: "2355A35C8F4C6A30",
       tasks: [
         {
-          id: "1FF3177703E8A956",
-          type: "checkmark",
+          id: "15B7854875063DCF",
+          type: "item",
+          item: {
+            id: "neovitae:bloodstone_brick",
+            count: 1,
+          },
+          count: 4,
         },
       ],
       rewards: [
@@ -2218,21 +2153,26 @@
     },
     {
       icon: {
-        id: "neovitae:rune_2_capacity",
+        id: "neovitae:hellforged_block",
         count: 1,
       },
       x: 34.5,
       y: 0.0,
       shape: "circle",
       dependencies: [
-        "11F6669733F1420B",
+        "7C7C061FC04B89FB",
       ],
       size: 1.0,
       id: "18CD5EBD9682E855",
       tasks: [
         {
-          id: "2E79DA68A894ADA3",
-          type: "checkmark",
+          id: "269D6D0C56F98E88",
+          type: "item",
+          item: {
+            id: "neovitae:hellforged_block",
+            count: 1,
+          },
+          count: 4,
         },
       ],
       rewards: [
@@ -2245,7 +2185,7 @@
     },
     {
       icon: {
-        id: "neovitae:rune_2_capacity",
+        id: "neovitae:crystal_cluster",
         count: 1,
       },
       x: 37.5,
@@ -2258,8 +2198,13 @@
       id: "459F6257FB16AC47",
       tasks: [
         {
-          id: "73813DADA29F08D1",
-          type: "checkmark",
+          id: "15C4F2D0FB2BE580",
+          type: "item",
+          item: {
+            id: "neovitae:crystal_cluster",
+            count: 1,
+          },
+          count: 4,
         },
       ],
       rewards: [
@@ -2275,11 +2220,12 @@
         id: "neovitae:spiritus_gem_petty",
         count: 1,
       },
-      x: 12.0,
+      x: 9.0,
       y: -4.5,
       shape: "circle",
       dependencies: [
-        "2E22A601DC126B7B",
+        "71E0D06EA65172CF",
+        "5C3EA8B4F5949406",
       ],
       size: 1.0,
       id: "11721D2D8F03C20F",
@@ -2306,8 +2252,8 @@
         id: "neovitae:spira_infernalis",
         count: 1,
       },
-      x: 24.0,
-      y: -4.5,
+      x: 15.0,
+      y: -6.0,
       shape: "hexagon",
       dependencies: [
         "298458E916F65407",
@@ -2338,7 +2284,7 @@
         id: "neovitae:spirit_accumulator",
         count: 1,
       },
-      x: 27.0,
+      x: 24.5,
       y: -4.5,
       shape: "circle",
       dependencies: [
@@ -2349,8 +2295,12 @@
       id: "332F3C08E4014F63",
       tasks: [
         {
-          id: "725FB5D93493B696",
-          type: "checkmark",
+          id: "668800AABBB00BD1",
+          type: "item",
+          item: {
+            id: "neovitae:spirit_accumulator",
+            count: 1,
+          },
         },
       ],
       rewards: [
@@ -2366,12 +2316,12 @@
         id: "neovitae:spiritus_gem_greater",
         count: 1,
       },
-      x: 29.5,
-      y: -4.5,
+      x: 22.5,
+      y: -2.0,
       shape: "hexagon",
       dependencies: [
         "5ACB4565C6B2466C",
-        "3CA324BE8531F253",
+        "2355A35C8F4C6A30",
       ],
       size: 1.0,
       optional: true,
@@ -2423,8 +2373,8 @@
         id: "neovitae:sigil_air",
         count: 1,
       },
-      x: 12.0,
-      y: 3.0,
+      x: 9.0,
+      y: 4.0,
       shape: "hexagon",
       dependencies: [
         "678017C531F68528",
@@ -2455,8 +2405,8 @@
         id: "neovitae:sigil_fast_miner",
         count: 1,
       },
-      x: 13.5,
-      y: 3.0,
+      x: 10.5,
+      y: 4.5,
       shape: "hexagon",
       dependencies: [
         "678017C531F68528",
@@ -2487,8 +2437,8 @@
         id: "neovitae:sigil_holding",
         count: 1,
       },
-      x: 15.0,
-      y: 3.0,
+      x: 12.0,
+      y: 4.0,
       shape: "hexagon",
       dependencies: [
         "678017C531F68528",
@@ -2519,7 +2469,7 @@
         id: "neovitae:sigil_necromancy",
         count: 1,
       },
-      x: 16.5,
+      x: 12.5,
       y: 3.0,
       shape: "hexagon",
       dependencies: [
@@ -2551,8 +2501,8 @@
         id: "neovitae:master_ritual_stone",
         count: 1,
       },
-      x: 19.5,
-      y: 3.0,
+      x: 18.0,
+      y: 4.5,
       shape: "circle",
       dependencies: [
         "46122A9389875512",
@@ -2582,8 +2532,8 @@
         id: "neovitae:ritual_diviner",
         count: 1,
       },
-      x: 21.0,
-      y: 3.0,
+      x: 16.5,
+      y: 4.5,
       shape: "hexagon",
       dependencies: [
         "07C69759A6163F2D",
@@ -2614,8 +2564,8 @@
         id: "neovitae:imperfect_ritual_stone",
         count: 1,
       },
-      x: 22.5,
-      y: 3.0,
+      x: 19.5,
+      y: 4.5,
       shape: "hexagon",
       dependencies: [
         "07C69759A6163F2D",
@@ -2646,7 +2596,7 @@
         id: "neovitae:alchemy_flask",
         count: 1,
       },
-      x: 13.5,
+      x: 7.5,
       y: 4.5,
       shape: "hexagon",
       dependencies: [
@@ -2681,7 +2631,6 @@
         "46122A9389875512",
       ],
       size: 1.0,
-      optional: true,
       id: "0ACA535425EA6A81",
       tasks: [
         {
@@ -2706,8 +2655,8 @@
         id: "neovitae:incense_altar",
         count: 1,
       },
-      x: 4.5,
-      y: -4.5,
+      x: 3.0,
+      y: -1.5,
       shape: "hexagon",
       dependencies: [
         "56F4E4845B8F12BB",
@@ -2738,8 +2687,8 @@
         id: "neovitae:incense_altar",
         count: 1,
       },
-      x: 4.5,
-      y: -6.0,
+      x: 3.0,
+      y: -3.0,
       shape: "hexagon",
       dependencies: [
         "1C43D98AB4E51F15",
@@ -2766,8 +2715,8 @@
         id: "neovitae:teleposer",
         count: 1,
       },
-      x: 25.5,
-      y: 3.0,
+      x: 15.0,
+      y: 4.5,
       shape: "hexagon",
       dependencies: [
         "6171A7D347B9DFF4",
@@ -2826,7 +2775,7 @@
         id: "neovitae:demon_lantern",
         count: 1,
       },
-      x: 24.0,
+      x: 27.0,
       y: 0.0,
       shape: "circle",
       dependencies: [
@@ -2853,8 +2802,8 @@
         id: "neovitae:daemonium_animaris_spawn_egg",
         count: 1,
       },
-      x: 24.0,
-      y: -1.0,
+      x: 27.0,
+      y: 4.5,
       shape: "hexagon",
       dependencies: [
         "3617A216FF8BC06C",
@@ -2883,7 +2832,7 @@
         id: "neovitae:mine_key",
         count: 1,
       },
-      x: 22.5,
+      x: 25.5,
       y: 1.5,
       shape: "hexagon",
       dependencies: [
@@ -2915,19 +2864,22 @@
         id: "neovitae:animus_mote",
         count: 1,
       },
-      x: 27.0,
-      y: -2.5,
+      x: 30.0,
+      y: -4.5,
       shape: "hexagon",
       dependencies: [
         "419DB4A2A5A5FC58",
       ],
       size: 1.0,
-      optional: true,
       id: "3EC65211B94462DA",
       tasks: [
         {
-          id: "5C46A937BDD648FB",
-          type: "checkmark",
+          id: "2DB63341E3A1EE5F",
+          type: "item",
+          item: {
+            id: "neovitae:animus_mote",
+            count: 1,
+          },
         },
       ],
       rewards: [
@@ -2970,8 +2922,8 @@
         id: "neovitae:daemonium_animaris_spawn_egg",
         count: 1,
       },
-      x: 22.0,
-      y: -2.0,
+      x: 25.5,
+      y: 3.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3000,8 +2952,8 @@
         id: "neovitae:daemonium_corrodis_spawn_egg",
         count: 1,
       },
-      x: 23.0,
-      y: -2.0,
+      x: 24.5,
+      y: 4.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3030,8 +2982,8 @@
         id: "neovitae:daemonium_cruoris_spawn_egg",
         count: 1,
       },
-      x: 24.0,
-      y: -2.0,
+      x: 24.5,
+      y: 5.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3060,8 +3012,8 @@
         id: "neovitae:daemonium_doloris_spawn_egg",
         count: 1,
       },
-      x: 25.0,
-      y: -2.0,
+      x: 25.5,
+      y: 6.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3090,8 +3042,8 @@
         id: "neovitae:daemonium_fervidis_spawn_egg",
         count: 1,
       },
-      x: 23.0,
-      y: -3.0,
+      x: 26.5,
+      y: 6.5,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3120,8 +3072,8 @@
         id: "neovitae:daemonium_glaciaris_spawn_egg",
         count: 1,
       },
-      x: 22.0,
-      y: -3.0,
+      x: 27.5,
+      y: 6.5,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3150,8 +3102,8 @@
         id: "neovitae:daemonium_ignis_spawn_egg",
         count: 1,
       },
-      x: 26.0,
-      y: -2.0,
+      x: 28.5,
+      y: 6.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3180,8 +3132,8 @@
         id: "neovitae:daemonium_pestis_spawn_egg",
         count: 1,
       },
-      x: 24.0,
-      y: -3.0,
+      x: 29.5,
+      y: 5.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3210,8 +3162,8 @@
         id: "neovitae:daemonium_rancoris_spawn_egg",
         count: 1,
       },
-      x: 25.0,
-      y: -3.0,
+      x: 29.5,
+      y: 4.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
@@ -3240,8 +3192,8 @@
         id: "neovitae:daemonium_voraxis_spawn_egg",
         count: 1,
       },
-      x: 26.0,
-      y: -3.0,
+      x: 28.5,
+      y: 3.0,
       shape: "hexagon",
       dependencies: [
         "62F71D88F1ED68B8",
