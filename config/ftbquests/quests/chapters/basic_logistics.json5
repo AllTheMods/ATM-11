@@ -1020,6 +1020,7 @@
         "6BB47AD40D1BC376",
       ],
       size: 1.5,
+      optional: true,
       id: "6CD60A9D88227005",
       tasks: [
         {
@@ -1053,6 +1054,7 @@
       y: 5.0,
       size: 1.0,
       invisible: true,
+      optional: true,
       id: "6BB47AD40D1BC376",
       tasks: [
         {
